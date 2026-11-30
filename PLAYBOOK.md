@@ -33,6 +33,6 @@ Hashtag pool (pick 4 to 5): #clothingbrand #streetwearbrand #fashionbusiness #in
 
 ## Growth loop
 
-- Posting slots (IST) rotate for the first 9 posts: day N uses [22:30, 13:00, 19:30][(N-1) % 3] (day 1 was 22:30). After day 9 keep the two slots with the best average views at 48 hours, and test caption and CTA instead.
+- Saksham wants posts between 18:00 and 21:00 IST only. From day 2, slots rotate: day N uses [18:00, 19:30, 21:00][(N-2) % 3] (day 1 went out at 22:45 as a flow test). After day 10 keep the best one or two of these slots by average views at 48 hours, always inside 18:00 to 21:00, and test caption and CTA instead.
 - Each week (days 7, 14, 21, 28): write a short "What's working" note at the top of `log.json` (best slot, best caption variant, best CTA, best pillar by views and by DMs/comments) and use it for the next week's scripts. Lean into the best pillar, keep at least one "Inside ThrdAngl" per week.
 - Frequency stays one Reel a day (ElevenLabs credits limit it). Do not buy followers, run follow/unfollow, or auto-DM.

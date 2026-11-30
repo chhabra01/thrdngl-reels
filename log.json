@@ -6,15 +6,16 @@
    "slug": "day01-tshirt-hisaab",
    "pillar": "Money",
    "hook": "₹1,499 ki tee. Brand ko bachta sirf ₹420?",
-   "posted_ist": "2026-11-30 22:41",
-   "slot": "22:30",
+   "posted_ist": "2026-11-30 22:45",
+   "slot": "22:45 (flow test)",
    "caption_variant": "A",
    "cta": "DM AUDIT",
    "vo_chars": 826,
    "duration_s": 59.5,
    "buffer_reel_id": "6b0dae4dc338cfde970dafd6",
    "buffer_story_id": "6b0dae6186c725e82d48e476",
-   "metrics": {}
+   "metrics": {},
+   "instagram_url": "https://www.instagram.com/reel/DgX6rATslOr/"
   }
  ]
 }
