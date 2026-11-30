@@ -19,7 +19,7 @@ Goal: one explainer Reel a day that gets clothing brand founders to DM "AUDIT" o
 6. Commit spec, MP3, MP4 and story PNG, push, get the commit sha.
 7. Write the caption (see Captions), then create two Buffer posts with `schedulingType: automatic` and `mode: customScheduled` at today's slot:
    - Reel: metadata.instagram {type: reel, shouldShareToFeed: true, isAiGenerated: true}, video asset = jsDelivr URL, thumbnailOffset 0.
-   - Story, 2 hours after the Reel: metadata.instagram {type: story, shouldShareToFeed: false, link: "https://thrdngl.com/fashion"}, image asset = story PNG URL.
+   - Story, 30 to 60 minutes after the Reel: metadata.instagram {type: story, shouldShareToFeed: false, link: "https://thrdngl.com/fashion"}, image asset = story PNG URL.
 8. Pull metrics for earlier posts with `get_aggregated_post_metrics` / `get_post` and update their entries in `log.json` (views, reach, likes, comments, saves, shares, follows if available).
 9. Append today's entry to `log.json`, commit, push. Send Saksham a short report: what posted, when, the caption variant, and yesterday's numbers.
 
@@ -33,6 +33,6 @@ Hashtag pool (pick 4 to 5): #clothingbrand #streetwearbrand #fashionbusiness #in
 
 ## Growth loop
 
-- Posting slots (IST) rotate for the first 9 posts: 13:00, 19:30, 22:30. After day 9 keep the two slots with the best average views at 48 hours, and test caption and CTA instead.
+- Posting slots (IST) rotate for the first 9 posts: day N uses [22:30, 13:00, 19:30][(N-1) % 3] (day 1 was 22:30). After day 9 keep the two slots with the best average views at 48 hours, and test caption and CTA instead.
 - Each week (days 7, 14, 21, 28): write a short "What's working" note at the top of `log.json` (best slot, best caption variant, best CTA, best pillar by views and by DMs/comments) and use it for the next week's scripts. Lean into the best pillar, keep at least one "Inside ThrdAngl" per week.
 - Frequency stays one Reel a day (ElevenLabs credits limit it). Do not buy followers, run follow/unfollow, or auto-DM.
