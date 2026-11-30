@@ -1,0 +1,38 @@
+# Daily run playbook: @thrdngl.explains
+
+Goal: one explainer Reel a day that gets clothing brand founders to DM "AUDIT" or visit thrdngl.com/fashion. Founder: Saksham (ThrdAngl Studio). Read this whole file, `SPEC.md`, `topics.json` and `log.json` before doing anything.
+
+## Fixed facts
+
+- Instagram: @thrdngl.explains, posted through Buffer. Organization "My organization" (id 6b0da4c4cacd91e236d6e34f), Instagram channel id 6b0da9e18541f09ecbf89739. Timezone Asia/Kolkata.
+- VO: ElevenLabs web app (free plan, 10,000 credits a month) in the Claude desktop app's built-in browser on Saksham's Mac. Voice: "Vikas - Natural Indian Male". Type the whole VO as ONE paragraph with " ... " between scenes (pressing Enter breaks the editor). Download Generation 1, then stage it from ~/Downloads.
+- Hosting: commit the MP4 and story PNG to `reels/` in this repo, push, then use `https://cdn.jsdelivr.net/gh/chhabra01/thrdngl-reels@<commit sha>/reels/<file>` as the asset URL in Buffer.
+- Never name real clients. Mark illustrative numbers on screen.
+
+## Steps
+
+1. `git pull`. Pick the lowest day in `topics.json` that is not in `log.json`.
+2. Check credits on the ElevenLabs page. If fewer than the VO length in characters (about 900), stop: post nothing and tell Saksham credits ran out.
+3. Write `specs/dayNN.json` following `SPEC.md` and the day's hook, pillar and CTA. Apply what `log.json` says is working (see Growth loop).
+4. Generate the VO, download it, stage it, copy it to `specs/dayNN.mp3`.
+5. `bash engine/setup.sh`, then render: `cd engine && python3 reel.py ../specs/dayNN.json ../specs/dayNN.mp3 /tmp/outNN`. Check the stderr for "anchor not found" and fix the spec if any. Make a contact sheet with ffmpeg and look at it before posting. Also run `story_frame()` for the story PNG.
+6. Commit spec, MP3, MP4 and story PNG, push, get the commit sha.
+7. Write the caption (see Captions), then create two Buffer posts with `schedulingType: automatic` and `mode: customScheduled` at today's slot:
+   - Reel: metadata.instagram {type: reel, shouldShareToFeed: true, isAiGenerated: true}, video asset = jsDelivr URL, thumbnailOffset 0.
+   - Story, 2 hours after the Reel: metadata.instagram {type: story, shouldShareToFeed: false, link: "https://thrdngl.com/fashion"}, image asset = story PNG URL.
+8. Pull metrics for earlier posts with `get_aggregated_post_metrics` / `get_post` and update their entries in `log.json` (views, reach, likes, comments, saves, shares, follows if available).
+9. Append today's entry to `log.json`, commit, push. Send Saksham a short report: what posted, when, the caption variant, and yesterday's numbers.
+
+## Captions
+
+Rotate variants so we learn what works; record the variant in `log.json`.
+- **A (short):** hook line, one line of value, CTA line, 4 to 5 hashtags.
+- **B (value):** hook line, 3 to 5 short lines that summarise the lesson, CTA line, 4 to 5 hashtags.
+CTA lines rotate between: `DM "AUDIT" for a free brand audit`, `Comment "AUDIT" and we'll DM you`, `Save this for your next drop`.
+Hashtag pool (pick 4 to 5): #clothingbrand #streetwearbrand #fashionbusiness #indianstreetwear #brandbuilding #startyourbrand #fashionmarketing #contentstrategy #clothingbusiness #d2cbrand.
+
+## Growth loop
+
+- Posting slots (IST) rotate for the first 9 posts: 13:00, 19:30, 22:30. After day 9 keep the two slots with the best average views at 48 hours, and test caption and CTA instead.
+- Each week (days 7, 14, 21, 28): write a short "What's working" note at the top of `log.json` (best slot, best caption variant, best CTA, best pillar by views and by DMs/comments) and use it for the next week's scripts. Lean into the best pillar, keep at least one "Inside ThrdAngl" per week.
+- Frequency stays one Reel a day (ElevenLabs credits limit it). Do not buy followers, run follow/unfollow, or auto-DM.

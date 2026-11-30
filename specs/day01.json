@@ -1,0 +1,370 @@
+{
+ "day": 1,
+ "slug": "day01-tshirt-hisaab",
+ "topic": "₹1,499 ki T-shirt pe brand ko bachta sirf ₹420 hai",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹1,499 ki tee. Brand ko bachta sirf ₹420?",
+   "say": "Yeh tee chaudah sau ninyaanve ki bikti hai. Par brand ke haath mein aata hai sirf chaar sau bees. Baaki paisa kahan gaya?",
+   "layout": "phone",
+   "params": {
+    "price": "₹1,499",
+    "product": "Oversized tee, 240 GSM",
+    "phone_at": 0.0,
+    "price_at": "chaudah sau",
+    "pills": [
+     {
+      "text": "Bacha: sirf ₹420?!",
+      "at": "sirf chaar",
+      "color": "red"
+     }
+    ]
+   },
+   "figure": {
+    "label": "",
+    "color": "ink",
+    "poses": [
+     [
+      0,
+      "think"
+     ],
+     [
+      "Baaki",
+      "shock"
+     ]
+    ],
+    "bubbles": [
+     {
+      "text": "Baaki kahan gaya?",
+      "at": "Baaki"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Yeh tee ₹1,499 ki bikti hai",
+     "at": "Yeh tee"
+    },
+    {
+     "text": "Brand ke haath mein sirf ₹420",
+     "at": "Par brand"
+    },
+    {
+     "text": "Baaki paisa kahan gaya?",
+     "at": "Baaki"
+    }
+   ]
+  },
+  {
+   "heading": "Pehle: banane ka kharcha",
+   "say": "Banane ka kharcha: fabric aur silai do sau bees, print assi, packing pachaas. Total saade teen sau.",
+   "source": "Sample numbers for illustration",
+   "layout": "receipt",
+   "params": {
+    "title": "KHARCHA: 1 T-SHIRT",
+    "card_at": 0.1,
+    "rows": [
+     {
+      "label": "Fabric + silai",
+      "value": "₹220",
+      "at": "fabric"
+     },
+     {
+      "label": "Print",
+      "value": "₹80",
+      "at": "print"
+     },
+     {
+      "label": "Packing",
+      "value": "₹50",
+      "at": "packing"
+     }
+    ],
+    "total": {
+     "value": "₹350",
+     "at": "Total"
+    }
+   },
+   "subs": [
+    {
+     "text": "Banane ka kharcha",
+     "at": "Banane"
+    },
+    {
+     "text": "Fabric + silai: ₹220",
+     "at": "fabric"
+    },
+    {
+     "text": "Print: ₹80",
+     "at": "print"
+    },
+    {
+     "text": "Packing: ₹50",
+     "at": "packing"
+    },
+    {
+     "text": "Total: ₹350",
+     "at": "Total"
+    }
+   ]
+  },
+  {
+   "heading": "Ab: bechne ka kharcha",
+   "say": "Bechne ka kharcha: shipping assi, gateway tees. Aur sabse bada: ads. Ek order laane mein saade chaar sau.",
+   "source": "Sample numbers for illustration",
+   "layout": "icons",
+   "params": {
+    "items": [
+     {
+      "icon": "box",
+      "text": "Shipping ₹80",
+      "at": "shipping"
+     },
+     {
+      "icon": "card",
+      "text": "Gateway ₹30",
+      "at": "gateway"
+     },
+     {
+      "icon": "ad",
+      "text": "Ads",
+      "at": "sabse bada",
+      "color": "red"
+     }
+    ],
+    "highlight": {
+     "text": "Ads: ₹450 / order",
+     "at": "saade chaar",
+     "color": "red"
+    }
+   },
+   "no_figure": true,
+   "subs": [
+    {
+     "text": "Bechne ka kharcha",
+     "at": "Bechne"
+    },
+    {
+     "text": "Shipping ₹80, gateway ₹30",
+     "at": "shipping"
+    },
+    {
+     "text": "Sabse bada: ads",
+     "at": "Aur sabse"
+    },
+    {
+     "text": "Ek order laane mein ₹450",
+     "at": "Ek order"
+    }
+   ]
+  },
+  {
+   "heading": "Upar se: returns ka jhatka",
+   "say": "Upar se, har das mein se do order wapas. Har order pe sau rupaye extra.",
+   "source": "Sample numbers for illustration",
+   "layout": "boxes",
+   "params": {
+    "n": 10,
+    "bad": [
+     3,
+     7
+    ],
+    "boxes_at": 0.05,
+    "lift_at": "do order",
+    "top": {
+     "text": "10 mein se 2 wapas",
+     "at": "do order"
+    },
+    "bottom": {
+     "text": "+₹100 har order pe",
+     "at": "sau rupaye",
+     "color": "red"
+    }
+   },
+   "subs": [
+    {
+     "text": "10 mein se 2 order wapas",
+     "at": "Upar se"
+    },
+    {
+     "text": "Har order pe ₹100 extra",
+     "at": "Har order"
+    }
+   ]
+  },
+  {
+   "heading": "Toh haath mein kitna?",
+   "say": "Toh chaudah sau ninyaanve mein se GST sattar, banana saade teen sau, bhejna ek sau das, ads saade chaar sau, returns sau. Bacha: chaar sau bees.",
+   "source": "Sample numbers for illustration",
+   "layout": "equation",
+   "params": {
+    "start": {
+     "label": "Price",
+     "value": 1499,
+     "at": "chaudah"
+    },
+    "coin_at": "chaudah",
+    "minus": [
+     {
+      "label": "GST",
+      "value": 70,
+      "at": "GST"
+     },
+     {
+      "label": "banana",
+      "value": 350,
+      "at": "banana"
+     },
+     {
+      "label": "bhejna",
+      "value": 110,
+      "at": "bhejna"
+     },
+     {
+      "label": "ads",
+      "value": 450,
+      "at": "ads saade"
+     },
+     {
+      "label": "returns",
+      "value": 100,
+      "at": "returns"
+     }
+    ],
+    "result": {
+     "at": "Bacha",
+     "display": "₹420",
+     "small": "lagbhag"
+    },
+    "note": {
+     "text": "sirf 28%",
+     "at": "chaar sau bees+0.4"
+    }
+   },
+   "subs": [
+    {
+     "text": "₹1,499 − GST ₹70",
+     "at": "Toh chaudah"
+    },
+    {
+     "text": "− banana ₹350",
+     "at": "banana"
+    },
+    {
+     "text": "− bhejna ₹110",
+     "at": "bhejna"
+    },
+    {
+     "text": "− ads ₹450",
+     "at": "ads saade"
+    },
+    {
+     "text": "− returns ₹100",
+     "at": "returns"
+    },
+    {
+     "text": "Bacha: ₹420",
+     "at": "Bacha"
+    }
+   ]
+  },
+  {
+   "heading": "Asli leak: ads. Asli fix: content.",
+   "say": "Sabse bada leak ads hai. Aur ads ko sasta karta hai content. Jo ad do second mein scroll rok le, uska order dhai sau mein aa sakta hai.",
+   "source": "Sample numbers for illustration",
+   "layout": "compare",
+   "params": {
+    "a": {
+     "label": "Ad A",
+     "style": "boring",
+     "at": "leak",
+     "price": {
+      "text": "₹450 / order",
+      "at": "ads hai"
+     }
+    },
+    "b": {
+     "label": "Ad B",
+     "style": "hook",
+     "at": "content",
+     "tag": {
+      "text": "2 sec mein scroll ruka",
+      "at": "do second"
+     },
+     "old": {
+      "text": "₹450 / order",
+      "at": "scroll rok"
+     },
+     "new": {
+      "text": "₹250 / order",
+      "at": "dhai sau"
+     }
+    }
+   },
+   "subs": [
+    {
+     "text": "Sabse bada leak: ads",
+     "at": "Sabse bada"
+    },
+    {
+     "text": "Ads ko sasta karta hai content",
+     "at": "Aur ads"
+    },
+    {
+     "text": "2 sec mein scroll rok le",
+     "at": "Jo ad"
+    },
+    {
+     "text": "toh order ₹250 mein",
+     "at": "uska order"
+    }
+   ]
+  },
+  {
+   "heading": "Har tee pe +₹200. Yahi hum karte hain.",
+   "say": "Matlab har tee pe do sau rupaye zyada. Yahi kaam hum karte hain. Follow karo, aur free brand audit ke liye DM karo AUDIT.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Follow",
+    "lines": [
+     {
+      "text": "Content studio for clothing brands",
+      "at": "Yahi kaam"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = free brand audit",
+     "at": "AUDIT"
+    }
+   },
+   "figure": {
+    "bubbles": [
+     {
+      "text": "+₹200 har tee pe!",
+      "at": "Matlab",
+      "until": "Follow"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Har tee pe ₹200 zyada",
+     "at": "Matlab"
+    },
+    {
+     "text": "Yahi kaam hum karte hain",
+     "at": "Yahi"
+    },
+    {
+     "text": "Follow karo",
+     "at": "Follow"
+    },
+    {
+     "text": "Free brand audit: DM \"AUDIT\"",
+     "at": "free brand"
+    }
+   ]
+  }
+ ]
+}
