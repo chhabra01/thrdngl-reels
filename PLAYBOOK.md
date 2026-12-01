@@ -31,6 +31,11 @@ Rotate variants so we learn what works; record the variant in `log.json`.
 CTA lines rotate between: `DM "AUDIT" for a free brand audit`, `Comment "AUDIT" and we'll DM you`, `Save this for your next drop`.
 Hashtag pool (pick 4 to 5): #clothingbrand #streetwearbrand #fashionbusiness #indianstreetwear #brandbuilding #startyourbrand #fashionmarketing #contentstrategy #clothingbusiness #d2cbrand.
 
+## Timing safety
+
+- The run starts at 15:43 IST. If today's slot has already passed or is less than 30 minutes away when the Reel is ready, use the next slot in the 18:00 to 21:00 window; if all of today's slots are gone, post at 21:00 or the next possible time before 21:00, never outside the window.
+- If today's day already has an entry in `log.json` (made by hand), do not make another Reel today.
+
 ## Growth loop
 
 - Saksham wants posts between 18:00 and 21:00 IST only. From day 2, slots rotate: day N uses [18:00, 19:30, 21:00][(N-2) % 3] (day 1 went out at 22:45 as a flow test). After day 10 keep the best one or two of these slots by average views at 48 hours, always inside 18:00 to 21:00, and test caption and CTA instead.

@@ -14,8 +14,26 @@
    "duration_s": 59.5,
    "buffer_reel_id": "6b0dae4dc338cfde970dafd6",
    "buffer_story_id": "6b0dae6186c725e82d48e476",
-   "metrics": {},
+   "metrics": {
+    "note": "Buffer metrics not available yet on 2026-12-01 16:05"
+   },
    "instagram_url": "https://www.instagram.com/reel/DgX6rATslOr/"
+  },
+  {
+   "day": 2,
+   "slug": "day02-followers-no-sales",
+   "pillar": "Mistakes",
+   "hook": "5,000 followers. 0 sales. Kyun?",
+   "posted_ist": "2026-12-01 18:00 (scheduled)",
+   "slot": "18:00",
+   "caption_variant": "B",
+   "cta": "DM AUDIT",
+   "vo_chars": 709,
+   "duration_s": 47.3,
+   "buffer_reel_id": "6b0ea33fce33e0c8b19cbd01",
+   "buffer_story_id": "6b0ea340d5b3e86c01657654",
+   "metrics": {},
+   "note": "Made manually at 16:00 because the 10:47 run was skipped: Mac was not reachable."
   }
  ]
 }
