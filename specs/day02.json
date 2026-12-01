@@ -1,0 +1,66 @@
+{
+ "day": 2,
+ "slug": "day02-followers-no-sales",
+ "topic": "Tumhare brand ke 5,000 followers aur 0 sales kyun hain?",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "5,000 followers. 0 sales. Kyun?",
+   "say": "Paanch hazaar followers. Aur sales? Zero. Yeh kahani bahut saare clothing brands ki hai. Problem followers nahi, content hai.",
+   "layout": "versus",
+   "params": {"left": {"title": "Followers", "value": "5,000", "sub": "har din badh rahe", "at": 0.0, "color": "green"},
+              "right": {"title": "Sales", "value": "0", "sub": "is mahine", "at": "Aur sales", "color": "red"},
+              "result": {"text": "Problem: content", "at": "Problem", "color": "yellow"}},
+   "subs": [{"text": "5,000 followers", "at": "Paanch"}, {"text": "Aur sales? Zero.", "at": "Aur sales"},
+            {"text": "Bahut saare brands ki kahani", "at": "Yeh kahani"}, {"text": "Problem followers nahi, content hai", "at": "Problem"}]
+  },
+  {
+   "heading": "3 galtiyan jo sales rokti hain",
+   "say": "Pehli galti: har post mein sirf product, koi kahani nahi. Doosri: price kabhi dikhate hi nahi. Teesri: koi bolta hi nahi ki khareedna kaise hai.",
+   "layout": "checklist",
+   "params": {"items": [{"text": "Sirf product, koi kahani nahi", "at": "Pehli", "kind": "x"},
+                        {"text": "Price chhupa ke rakhna", "at": "Doosri", "kind": "x"},
+                        {"text": "Kharidne ka raasta clear nahi", "at": "Teesri", "kind": "x"}]},
+   "subs": [{"text": "Galti 1: sirf product, koi kahani nahi", "at": "Pehli"}, {"text": "Galti 2: price dikhate hi nahi", "at": "Doosri"},
+            {"text": "Galti 3: khareedna kaise hai?", "at": "Teesri"}]
+  },
+  {
+   "heading": "Followers se buyers tak",
+   "say": "Socho: paanch hazaar log dekhte hain, chhe sau profile kholte hain, sirf dedh sau website tak jaate hain. Aur wahan koi wajah nahi milti khareedne ki.",
+   "source": "Sample numbers for illustration",
+   "layout": "bars",
+   "params": {"grow_at": "paanch hazaar",
+              "bars": [{"label": "Dekha", "value": 5000, "show": "5,000"}, {"label": "Profile", "value": 600, "show": "600"},
+                       {"label": "Website", "value": 150, "show": "150"}, {"label": "Order", "value": 0, "show": "0"}],
+              "highlight": {"index": 3, "text": "Yahan leak hai", "at": "koi wajah", "color": "red"}},
+   "subs": [{"text": "5,000 log dekhte hain", "at": "Socho"}, {"text": "600 profile kholte hain", "at": "chhe sau"},
+            {"text": "Sirf 150 website tak", "at": "sirf dedh"}, {"text": "Aur khareedne ki wajah nahi milti", "at": "Aur wahan"}]
+  },
+  {
+   "heading": "Fix: content jo bechta hai",
+   "say": "Fix simple hai. Har reel mein ek kahani. Price aur fabric saaf dikhao. Aur har post ke end mein bolo: link bio mein, abhi order karo.",
+   "layout": "checklist",
+   "params": {"items": [{"text": "Har reel mein ek kahani", "at": "Har reel", "kind": "check"},
+                        {"text": "Price + fabric saaf dikhao", "at": "Price aur", "kind": "check"},
+                        {"text": "Har post mein clear CTA", "at": "link bio", "kind": "check"}]},
+   "subs": [{"text": "Fix simple hai", "at": "Fix"}, {"text": "Har reel mein ek kahani", "at": "Har reel"},
+            {"text": "Price aur fabric saaf dikhao", "at": "Price aur"}, {"text": "\"Link bio mein, abhi order karo\"", "at": "Aur har post"}]
+  },
+  {
+   "heading": "Ek line ki seekh",
+   "say": "Followers vanity hain. Buyers business hain.",
+   "layout": "sticky",
+   "params": {"at": 0.1, "lines": [{"text": "Followers vanity hain.", "at": "Followers"}, {"text": "Buyers business hain.", "at": "Buyers"}]},
+   "figure": {"pose": "present", "label": "BRAND"},
+   "subs": [{"text": "Followers vanity hain", "at": "Followers"}, {"text": "Buyers business hain", "at": "Buyers"}]
+  },
+  {
+   "heading": "Tumhare content mein kya galat hai?",
+   "say": "Tumhare brand ka content kya galat kar raha hai? DM karo AUDIT, hum free mein batayenge.",
+   "layout": "cta",
+   "params": {"follow_at": "brand ka content", "lines": [{"text": "Free brand audit, 10 minute mein", "at": "free mein"}],
+              "dm": {"text": "DM \"AUDIT\" = free brand audit", "at": "AUDIT"}},
+   "subs": [{"text": "Tumhara content kya galat kar raha hai?", "at": "Tumhare"}, {"text": "DM \"AUDIT\": free mein batayenge", "at": "DM karo"}]
+  }
+ ]
+}

@@ -514,7 +514,7 @@ def L_versus(ctx, t, P, A, fig):
                 text(ctx, ln, x + 220, 900 + j * 38, 28, (0.4, 0.4, 0.4), align="center", face="Mali Medium", bold=False)
         pop(ctx, t, A(side["at"]), x + 220, 780, card)
     pop(ctx, t, A(P["right"]["at"]) + 0.2, 540, 780, lambda: (
-        ctx.arc(540, 780, 50, 0, 6.283), rgb(ctx, YELLOW), ctx.fill_preserve(), ctx.set_line_width(4), rgb(ctx, INK), ctx.stroke(),
+        ctx.new_path(), ctx.arc(540, 780, 50, 0, 6.283), rgb(ctx, YELLOW), ctx.fill_preserve(), ctx.set_line_width(4), rgb(ctx, INK), ctx.stroke(),
         text(ctx, "VS", 540, 796, 40, align="center")))
     if "result" in P:
         mpill(ctx, t, A(P["result"]["at"]), 540, 1170, P["result"]["text"], 40, P["result"].get("color", "green"))
