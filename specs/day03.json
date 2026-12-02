@@ -1,0 +1,68 @@
+{
+ "day": 3,
+ "slug": "day03-moq",
+ "topic": "MOQ: woh shabd jo naye brands ko pehle drop se pehle maar deta hai",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "MOQ: naye brands ka sabse bada dushman",
+   "say": "Ek T-shirt banwani hai? Factory bolegi: kam se kam teen sau piece. Isko kehte hain MOQ, minimum order quantity.",
+   "layout": "stat",
+   "params": {"at": "Factory", "from": 1, "to": 300, "suffix": " pcs", "count_dur": 1.2, "label": "Factory ka minimum order",
+              "pills": [{"text": "MOQ = Minimum Order Quantity", "at": "MOQ", "color": "yellow"}]},
+   "subs": [{"text": "Ek T-shirt banwani hai?", "at": "Ek T-shirt"}, {"text": "Factory: kam se kam 300 piece", "at": "Factory"},
+            {"text": "MOQ: minimum order quantity", "at": "Isko kehte"}]
+  },
+  {
+   "heading": "300 piece ka hisaab",
+   "say": "Teen sau piece, har piece do sau pachaas ka. Matlab pehle drop mein hi pachhattar hazaar rupaye fas gaye. Aur abhi ek bhi bika nahi.",
+   "source": "Sample numbers for illustration",
+   "layout": "receipt",
+   "params": {"title": "PEHLA DROP", "card_at": 0.1,
+              "rows": [{"label": "Quantity", "value": "300 pcs", "at": "Teen sau"},
+                       {"label": "Per piece", "value": "₹250", "at": "do sau pachaas"}],
+              "total": {"value": "₹75,000", "at": "pachhattar", "color": "red"},
+              "note": {"text": "Bika abhi tak: 0", "at": "ek bhi", "color": "red"}},
+   "subs": [{"text": "300 piece × ₹250", "at": "Teen sau"}, {"text": "₹75,000 pehle drop mein fasa", "at": "Matlab"},
+            {"text": "Aur abhi ek bhi bika nahi", "at": "Aur abhi"}]
+  },
+  {
+   "heading": "Galat size = dead stock",
+   "say": "Aur agar galat size ya colour bana diya, toh woh maal godown mein pada rahega. Isko kehte hain dead stock.",
+   "layout": "icons",
+   "params": {"items": [{"icon": "tee", "text": "Galat size", "at": "galat size", "color": "white"},
+                        {"icon": "box", "text": "Godown mein pada maal", "at": "godown"}],
+              "highlight": {"text": "Dead stock = paisa fasa", "at": "dead stock", "color": "red"}},
+   "no_figure": true,
+   "subs": [{"text": "Galat size ya colour?", "at": "Aur agar"}, {"text": "Maal godown mein pada rahega", "at": "toh woh"},
+            {"text": "Isko kehte hain dead stock", "at": "Isko"}]
+  },
+  {
+   "heading": "Smart brands kya karte hain",
+   "say": "Smart brands pehle sample banwate hain. Phir content se demand check karte hain. Pre-order lete hain. Aur tab bada order dete hain.",
+   "layout": "steps",
+   "params": {"steps": [{"title": "Sample banwao", "sub": "5 to 10 piece", "at": "sample"},
+                        {"title": "Content se demand check", "sub": "reels, stories, polls", "at": "demand"},
+                        {"title": "Pre-order lo", "sub": "paisa pehle aaye", "at": "Pre-order"},
+                        {"title": "Phir bada order", "sub": "jo bikega, wahi banega", "at": "bada order", "color": "green"}]},
+   "subs": [{"text": "Pehle sample banwao", "at": "Smart"}, {"text": "Content se demand check karo", "at": "Phir content"},
+            {"text": "Pre-order lo", "at": "Pre-order"}, {"text": "Tab bada order do", "at": "Aur tab"}]
+  },
+  {
+   "heading": "Ek line ki seekh",
+   "say": "Pehle demand banao, phir maal.",
+   "layout": "sticky",
+   "params": {"at": 0.1, "lines": [{"text": "Pehle demand banao,", "at": "Pehle"}, {"text": "phir maal.", "at": "phir maal"}]},
+   "figure": {"pose": "present", "label": "BRAND"},
+   "subs": [{"text": "Pehle demand banao, phir maal", "at": "Pehle"}]
+  },
+  {
+   "heading": "Pehle drop se pehle save karo",
+   "say": "Isko save karo apne pehle drop ke liye. Aur content se demand banana ho, toh DM karo AUDIT.",
+   "layout": "cta",
+   "params": {"follow_at": "save karo", "lines": [{"text": "Save this for your first drop", "at": "pehle drop"}],
+              "dm": {"text": "DM \"AUDIT\" = free brand audit", "at": "AUDIT"}},
+   "subs": [{"text": "Save karo, pehle drop ke liye", "at": "Isko"}, {"text": "Demand banani hai? DM \"AUDIT\"", "at": "Aur content"}]
+  }
+ ]
+}

@@ -68,6 +68,7 @@ def text_w(ctx, s, size, bold=True, face=FONT):
     return ctx.text_extents(s).x_advance
 
 def text(ctx, s, x, y, size, color=INK, align="left", bold=True, face=FONT, alpha=1.0):
+    ctx.new_path()
     font(ctx, size, bold, face)
     w = ctx.text_extents(s).x_advance
     if align == "center":
@@ -77,6 +78,7 @@ def text(ctx, s, x, y, size, color=INK, align="left", bold=True, face=FONT, alph
     rgb(ctx, color, alpha)
     ctx.move_to(x, y)
     ctx.show_text(s)
+    ctx.new_path()
     return w
 
 def line(ctx, pts, width, color, alpha=1.0):
@@ -342,7 +344,9 @@ def pop(ctx, t, t0, cx, cy, fn, dur=0.42, out_t=None, out_dur=0.25):
     ctx.scale(sc, sc)
     ctx.translate(-cx, -cy)
     ctx.push_group()
+    ctx.new_path()
     fn()
+    ctx.new_path()
     ctx.pop_group_to_source()
     ctx.paint_with_alpha(a)
     ctx.restore()
@@ -355,7 +359,9 @@ def fade(ctx, a, fn):
         fn()
         return
     ctx.push_group()
+    ctx.new_path()
     fn()
+    ctx.new_path()
     ctx.pop_group_to_source()
     ctx.paint_with_alpha(a)
 

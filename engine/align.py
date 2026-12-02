@@ -19,11 +19,16 @@ def duration(wav):
 
 def scene_bounds(wav, scene_texts):
     """Returns list of (speech_start, speech_end) per scene."""
+    K0 = len(scene_texts)
     gaps = speech_gaps(wav)
+    if sum(1 for g in gaps if g[1] - g[0] >= 0.25) < 2 * (K0 - 1):
+        gaps = speech_gaps(wav, d=0.09)
     total = duration(wav)
     t0 = gaps[0][1] if gaps and gaps[0][0] < 0.05 else 0.0
     t1 = gaps[-1][0] if gaps and gaps[-1][1] > total - 0.05 else total
     cands = [g for g in gaps if g[0] > t0 + 0.5 and g[1] < t1 - 0.5 and g[1]-g[0] >= 0.25]
+    if len(cands) < 2 * (K0 - 1):
+        cands = [g for g in gaps if g[0] > t0 + 0.5 and g[1] < t1 - 0.5 and g[1]-g[0] >= 0.09]
     w = [syl(s) + 2*len(re.findall(r'[.,:?!]', s)) for s in scene_texts]
     K = len(w); W = sum(w)
     rate = (t1 - t0) / W
