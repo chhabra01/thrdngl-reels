@@ -24,7 +24,7 @@
    "slug": "day02-followers-no-sales",
    "pillar": "Mistakes",
    "hook": "5,000 followers. 0 sales. Kyun?",
-   "posted_ist": "2026-12-01 18:00 (scheduled)",
+   "posted_ist": "2026-12-01 18:01",
    "slot": "18:00",
    "caption_variant": "B",
    "cta": "DM AUDIT",
@@ -34,6 +34,22 @@
    "buffer_story_id": "6b0ea340d5b3e86c01657654",
    "metrics": {},
    "note": "Made manually at 16:00 because the 10:47 run was skipped: Mac was not reachable."
+  },
+  {
+   "day": 3,
+   "slug": "day03-moq",
+   "pillar": "How brands work",
+   "hook": "MOQ: naye brands ka sabse bada dushman",
+   "posted_ist": "2026-12-02 19:30 (scheduled)",
+   "slot": "19:30",
+   "caption_variant": "A",
+   "cta": "Save this + DM AUDIT",
+   "vo_chars": 626,
+   "duration_s": 47.8,
+   "buffer_reel_id": "6b0ffaefb7370d9bdffc8dbb",
+   "buffer_story_id": "6b0ffaf0b7370d9bdffc8e52",
+   "metrics": {},
+   "note": "Made in chat; the scheduled task was paused (Mac unreachable on Dec 1 10:47) and re-enabled at 16:26 Dec 2, after that day's run time."
   }
  ]
 }
