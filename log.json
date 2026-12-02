@@ -1,5 +1,5 @@
 {
- "whats_working": "Not enough data yet.",
+ "whats_working": "Not enough data yet. Early signal (2 Dec): avg watch time is low (Day 1 13.5s of 59.5s, Day 2 7.2s of 47s), so viewers drop in the first scenes; keep VO near the 120-word floor and land the payoff number early.",
  "posts": [
   {
    "day": 1,
@@ -15,7 +15,22 @@
    "buffer_reel_id": "6b0dae4dc338cfde970dafd6",
    "buffer_story_id": "6b0dae6186c725e82d48e476",
    "metrics": {
-    "note": "Buffer metrics not available yet on 2026-12-01 16:05"
+    "as_of_utc": "2026-12-01T16:44",
+    "hours_after_post": 47,
+    "views": 1069,
+    "reach": 923,
+    "likes": 12,
+    "comments": 2,
+    "saves": 3,
+    "shares": 2,
+    "eng_rate_pct": 2.17,
+    "avg_watch_s": 13.49,
+    "total_watch_min": 216.7,
+    "story": {
+     "views": 5,
+     "reach": 0,
+     "replies": 0
+    }
    },
    "instagram_url": "https://www.instagram.com/reel/DgX6rATslOr/"
   },
@@ -32,7 +47,25 @@
    "duration_s": 47.3,
    "buffer_reel_id": "6b0ea33fce33e0c8b19cbd01",
    "buffer_story_id": "6b0ea340d5b3e86c01657654",
-   "metrics": {},
+   "metrics": {
+    "as_of_utc": "2026-12-01T16:44",
+    "hours_after_post": 4,
+    "views": 118,
+    "reach": 108,
+    "likes": 1,
+    "comments": 0,
+    "saves": 2,
+    "shares": 1,
+    "eng_rate_pct": 4.63,
+    "avg_watch_s": 7.19,
+    "total_watch_min": 13.66,
+    "story": {
+     "views": 5,
+     "reach": 0,
+     "replies": 0
+    },
+    "note": "Buffer had not refreshed this Reel since 4h after posting (checked 2026-12-02 18:45 IST); not yet a 48h number"
+   },
    "note": "Made manually at 16:00 because the 10:47 run was skipped: Mac was not reachable."
   },
   {
@@ -48,9 +81,19 @@
    "duration_s": 47.8,
    "buffer_reel_id": "6b0ffaefb7370d9bdffc8dbb",
    "buffer_story_id": "6b0ffaf0b7370d9bdffc8e52",
-   "metrics": {},
+   "metrics": {
+    "note": "Buffer metrics not available yet on 2026-12-02 18:45 IST"
+   },
    "note": "Made in chat; the scheduled task was paused (Mac unreachable on Dec 1 10:47) and re-enabled at 16:26 Dec 2, after that day's run time.",
    "instagram_url": "https://www.instagram.com/reel/DgcdV16hkVQ/"
+  }
+ ],
+ "runs": [
+  {
+   "date": "2026-12-02",
+   "run_ist": "18:43",
+   "result": "skipped: Day 3 was already posted by hand today at 17:05; one Reel a day",
+   "next": "Day 4 on 2026-12-03 at 21:00 IST slot"
   }
  ]
 }
