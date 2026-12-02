@@ -25,11 +25,14 @@ Goal: one explainer Reel a day that gets clothing brand founders to DM "AUDIT" o
 
 ## Captions
 
+Every caption must work in these words, as text and/or hashtags (Saksham's request, 2 Dec): clothing brand, content, production house, editing, videography, streetwear. Include one line saying ThrdAngl is a production house for clothing brands (videography, editing, content).
+
+
 Rotate variants so we learn what works; record the variant in `log.json`.
 - **A (short):** hook line, one line of value, CTA line, 4 to 5 hashtags.
 - **B (value):** hook line, 3 to 5 short lines that summarise the lesson, CTA line, 4 to 5 hashtags.
 CTA lines rotate between: `DM "AUDIT" for a free brand audit`, `Comment "AUDIT" and we'll DM you`, `Save this for your next drop`.
-Hashtag pool (pick 4 to 5): #clothingbrand #streetwearbrand #fashionbusiness #indianstreetwear #brandbuilding #startyourbrand #fashionmarketing #contentstrategy #clothingbusiness #d2cbrand.
+Always include #clothingbrand #streetwear #content #productionhouse #videography #editing, plus 0 to 2 from the pool: #streetwearbrand #fashionbusiness #indianstreetwear #brandbuilding #startyourbrand #fashionmarketing #contentstrategy #clothingbusiness #d2cbrand.
 
 ## Timing safety
 
