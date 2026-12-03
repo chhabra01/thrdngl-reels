@@ -1,0 +1,68 @@
+{
+ "day": 4,
+ "slug": "day04-5k-vs-50k-reel",
+ "topic": "₹5,000 ki reel vs ₹50,000 ki reel: farak kya hai?",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹5,000 reel vs ₹50,000 reel",
+   "say": "Paanch hazaar ki reel. Pachaas hazaar ki reel. Dono mein same T-shirt. Toh das guna paisa kis cheez ka?",
+   "layout": "versus",
+   "source": "Sample numbers for illustration",
+   "params": {"left": {"title": "Reel A", "value": "₹5,000", "sub": "same T-shirt", "at": 0.0, "color": "red"},
+              "right": {"title": "Reel B", "value": "₹50,000", "sub": "same T-shirt", "at": "Pachaas", "color": "green"},
+              "result": {"text": "10x paisa. Kis cheez ka?", "at": "das guna", "color": "yellow"}},
+   "subs": [{"text": "₹5,000 ki reel", "at": "Paanch"}, {"text": "₹50,000 ki reel", "at": "Pachaas"},
+            {"text": "Dono mein same T-shirt", "at": "Dono"}, {"text": "Toh 10x paisa kis cheez ka?", "at": "Toh das"}]
+  },
+  {
+   "heading": "₹5,000 mein kya milta hai",
+   "say": "Paanch hazaar wali mein: ek phone, ek ghanta, aur koi plan nahi. Shoot karo, trending gaana lagao, post kar do.",
+   "layout": "checklist",
+   "params": {"items": [{"text": "Phone pe shoot", "at": "ek phone", "kind": "x"},
+                        {"text": "1 ghanta, koi plan nahi", "at": "koi plan", "kind": "x"},
+                        {"text": "Trending gaana, post", "at": "trending", "kind": "x"}]},
+   "subs": [{"text": "Ek phone, ek ghanta", "at": "Paanch"}, {"text": "Aur koi plan nahi", "at": "aur koi"},
+            {"text": "Trending gaana, post kar do", "at": "Shoot karo"}]
+  },
+  {
+   "heading": "₹50,000 mein kya jaata hai",
+   "say": "Pachaas hazaar wali mein kaam shoot se pehle shuru hota hai. Concept aur script. Phir lights, camera, model aur styling. Aur end mein editing, sound aur colour.",
+   "layout": "steps",
+   "params": {"steps": [{"title": "Concept + script", "sub": "pehle 2 second ka hook", "at": "Concept"},
+                        {"title": "Lights, camera, styling", "sub": "kapda premium dikhe", "at": "lights"},
+                        {"title": "Editing, sound, colour", "sub": "rhythm jo rok ke rakhe", "at": "editing", "color": "green"}]},
+   "subs": [{"text": "Kaam shoot se pehle shuru", "at": "Pachaas"}, {"text": "Concept aur script", "at": "Concept"},
+            {"text": "Lights, camera, model, styling", "at": "Phir lights"}, {"text": "Editing, sound, colour", "at": "Aur end"}]
+  },
+  {
+   "heading": "Farak dikhta hai watch time mein",
+   "say": "Aur farak dikhta hai watch time mein. Sasti reel pe log do second mein scroll kar dete hain. Achhi reel pe ruk ke dekhte hain, aur khareedte hain.",
+   "source": "Sample numbers for illustration",
+   "layout": "bars",
+   "params": {"grow_at": "watch time",
+              "bars": [{"label": "Reel A", "value": 2, "show": "2 sec", "color": "red"},
+                       {"label": "Reel B", "value": 9, "show": "9 sec", "color": "green"}],
+              "highlight": {"index": 1, "text": "Log rukte hain = log khareedte hain", "at": "khareedte", "color": "green"}},
+   "subs": [{"text": "Farak: watch time", "at": "Aur farak"}, {"text": "Sasti reel: 2 sec mein scroll", "at": "Sasti"},
+            {"text": "Achhi reel: log rukte hain", "at": "Achhi"}, {"text": "Aur khareedte hain", "at": "aur khareedte"}]
+  },
+  {
+   "heading": "Ek line ki seekh",
+   "say": "Paisa camera ka nahi, plan ka lagta hai.",
+   "layout": "sticky",
+   "params": {"at": 0.1, "lines": [{"text": "Paisa camera ka nahi,", "at": "Paisa"}, {"text": "plan ka lagta hai.", "at": "plan ka"}]},
+   "figure": {"pose": "present", "label": "BRAND"},
+   "subs": [{"text": "Paisa camera ka nahi, plan ka", "at": "Paisa"}]
+  },
+  {
+   "heading": "Reels jo bechti hain",
+   "say": "Hum clothing brands ke liye yahi karte hain. Link bio mein hai. Aur free audit chahiye, toh DM karo AUDIT.",
+   "layout": "cta",
+   "params": {"follow_at": "Hum clothing", "lines": [{"text": "thrdngl.com/fashion: link in bio", "at": "Link bio"}],
+              "dm": {"text": "DM \"AUDIT\" = free brand audit", "at": "AUDIT"}},
+   "subs": [{"text": "Clothing brands ke liye yahi karte hain", "at": "Hum"}, {"text": "Link bio mein", "at": "Link bio"},
+            {"text": "Free audit? DM \"AUDIT\"", "at": "Aur free"}]
+  }
+ ]
+}
