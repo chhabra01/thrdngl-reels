@@ -1,0 +1,71 @@
+{
+ "day": 5,
+ "slug": "day05-400-photos-12-final",
+ "topic": "Ek product shoot: 1 din, 400 photos, sirf 12 final. Kyun?",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "1 din. 400 photos. Sirf 12 final.",
+   "say": "Ek din ka shoot. Chaar sau photos. Aur brand ko milti hain sirf baarah. Baaki sab kahan gaye?",
+   "layout": "stat",
+   "source": "Typical shoot day, numbers for illustration",
+   "params": {"at": "Chaar sau", "from": 0, "to": 400, "suffix": " photos", "count_dur": 1.0, "label": "Ek din ka product shoot",
+              "pills": [{"text": "Final: sirf 12", "at": "sirf baarah", "color": "yellow"},
+                        {"text": "Baaki kahan gaye?", "at": "Baaki", "color": "red"}]},
+   "subs": [{"text": "Ek din ka shoot", "at": "Ek din"}, {"text": "400 photos", "at": "Chaar sau"},
+            {"text": "Brand ko milti hain sirf 12", "at": "Aur brand"}, {"text": "Baaki sab kahan gaye?", "at": "Baaki"}]
+  },
+  {
+   "heading": "Shoot day pe kya hota hai",
+   "say": "Subah set aur lights lagti hain. Phir har product ke teen look: model pe, flat lay, aur close-up. Aur har look ke tees se chaalees clicks.",
+   "layout": "steps",
+   "params": {"steps": [{"title": "Set + lights", "sub": "subah sabse pehle", "at": "Subah"},
+                        {"title": "Har product, 3 looks", "sub": "model, flat lay, close-up", "at": "teen look"},
+                        {"title": "Har look: 30-40 clicks", "sub": "taaki ek perfect mile", "at": "har look", "color": "green"}]},
+   "subs": [{"text": "Subah set aur lights", "at": "Subah"}, {"text": "Har product ke 3 look", "at": "Phir har"},
+            {"text": "Model, flat lay, close-up", "at": "model pe"}, {"text": "Har look: 30-40 clicks", "at": "Aur har"}]
+  },
+  {
+   "heading": "400 se 12 tak: selection",
+   "say": "Pehla round: blur, band aankhein, kapde mein silvat. Sab bahar. Doosra round: fit aur pose. Aur final mein bachti hain sirf baarah.",
+   "layout": "bars",
+   "source": "Numbers for illustration",
+   "params": {"grow_at": "Pehla round",
+              "bars": [{"label": "Clicks", "value": 400, "show": "400", "color": "white"},
+                       {"label": "Round 1", "value": 120, "show": "120", "color": "orange"},
+                       {"label": "Round 2", "value": 40, "show": "40", "color": "orange"},
+                       {"label": "Final", "value": 12, "show": "12", "color": "green"}],
+              "highlight": {"index": 3, "text": "Sirf 12 final", "at": "final mein", "color": "green"}},
+   "subs": [{"text": "Round 1: blur, band aankhein", "at": "Pehla"}, {"text": "Kapde mein silvat? Bahar", "at": "kapde"},
+            {"text": "Round 2: fit aur pose", "at": "Doosra"}, {"text": "Final: sirf 12", "at": "Aur final"}]
+  },
+  {
+   "heading": "Phir har photo ka retouch",
+   "say": "Phir har final photo ka retouch. Colour bilkul asli kapde jaisa. Silvat saaf. Background clean. Ek photo pe aadha ghanta.",
+   "layout": "checklist",
+   "params": {"items": [{"text": "Colour = asli kapda", "at": "Colour", "kind": "check"},
+                        {"text": "Silvat saaf", "at": "Silvat saaf", "kind": "check"},
+                        {"text": "Background clean", "at": "Background", "kind": "check"},
+                        {"text": "30 min har photo", "at": "aadha ghanta", "kind": "check"}]},
+   "subs": [{"text": "Har final photo ka retouch", "at": "Phir har"}, {"text": "Colour asli kapde jaisa", "at": "Colour"},
+            {"text": "Silvat saaf, background clean", "at": "Silvat"}, {"text": "1 photo = 30 minute", "at": "Ek photo"}]
+  },
+  {
+   "heading": "Itni mehnat kyun?",
+   "say": "Kyun? Kyunki customer kapda chhoo nahi sakta. Photo hi uska trial room hai.",
+   "layout": "sticky",
+   "params": {"at": 0.1, "lines": [{"text": "Customer kapda chhoo nahi sakta.", "at": "customer"}, {"text": "Photo hi uska trial room hai.", "at": "trial room"}]},
+   "figure": {"pose": "present", "label": "THRDANGL"},
+   "subs": [{"text": "Customer kapda chhoo nahi sakta", "at": "Kyunki"}, {"text": "Photo hi uska trial room hai", "at": "Photo hi"}]
+  },
+  {
+   "heading": "Part 2 aa raha hai",
+   "say": "Part two mein dikhayenge yeh baarah photos ek mahine ka content kaise bante hain. Follow karo. Aur free brand audit chahiye, toh DM karo AUDIT.",
+   "layout": "cta",
+   "params": {"follow_at": "Follow karo", "lines": [{"text": "Part 2: 12 photos = 1 mahine ka content", "at": "Part two"}],
+              "dm": {"text": "DM \"AUDIT\" = free brand audit", "at": "AUDIT"}},
+   "subs": [{"text": "Part 2: 12 photos se", "at": "Part two"}, {"text": "1 mahine ka content", "at": "ek mahine"},
+            {"text": "Follow karo", "at": "Follow"}, {"text": "Free audit? DM \"AUDIT\"", "at": "Aur free"}]
+  }
+ ]
+}
