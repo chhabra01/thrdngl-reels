@@ -141,18 +141,21 @@
    "slug": "day05-400-photos-12-final",
    "pillar": "Inside ThrdAngl",
    "hook": "1 din. 400 photos. Sirf 12 final.",
-   "posted_ist": "2026-12-04 19:30 (scheduled)",
-   "slot": "19:30 (18:00 slot had passed when run started 18:28)",
+   "posted_ist": "2026-12-04 18:40 (posted now on Saksham's request)",
+   "slot": "18:40 (manual; run started 18:28 after the 18:00 slot)",
    "caption_variant": "B+keywords",
    "cta": "Save this + Follow for part 2 + DM AUDIT",
    "vo_chars": 726,
    "duration_s": 44.5,
    "buffer_reel_id": "6b12ba18b4aacbb22058d617",
    "buffer_story_id": "6b12ba20b8335b08b4ff93b6",
-   "story_ist": "2026-12-04 20:10",
+   "story_ist": "2026-12-04 19:15",
    "commit": "5ca4b443cf752b332d487004fb74aa120a75bad1",
    "metrics": {},
-   "note": "Run started 18:28 IST (late), so 18:00 slot was missed; ElevenLabs credits 5,650 before VO (model Eleven v4). Promises a Part 2 (12 photos -> 1 month of content), not yet in topics.json."
+   "note": "Run started 18:28 IST (late), so 18:00 slot was missed; ElevenLabs credits 5,650 before VO (model Eleven v4). Promises a Part 2 (12 photos -> 1 month of content), not yet in topics.json. Saksham flagged that the story looked like 'tap to watch the reel' but linked to thrdngl.com/fashion; Day 5 story re-rendered with 'Tap the link to watch the Reel' and its link sticker now points to the live Reel.",
+   "instagram_url": "https://www.instagram.com/reel/DghxvxZuS_l/",
+   "story_link": "https://www.instagram.com/reel/DghxvxZuS_l/",
+   "story_commit": "72babfb6abc987d99abde70b14422f5bd5838ee5"
   }
  ],
  "runs": [
@@ -171,7 +174,7 @@
   {
    "date": "2026-12-04",
    "run_ist": "18:28",
-   "result": "Day 5 rendered and scheduled: Reel 19:30, story 20:10",
+   "result": "Day 5 Reel posted 18:40 on request (was scheduled 19:30); story 19:15 linking to the Reel",
    "next": "Day 6 on 2026-12-05 at 19:30 IST slot"
   }
  ]
