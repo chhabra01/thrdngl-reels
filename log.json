@@ -1,5 +1,5 @@
 {
- "whats_working": "Not enough data for a weekly call yet (as of 3 Dec). Day 3 (How brands work, caption B+keywords, 'Save this' + DM AUDIT, shortest VO at 626 chars) leads after 26h: 1,496 views, 49 shares, 12 saves, 5.8% eng. Day 1 1,119 views at 93h; Day 2 653 at 49h. Avg watch stays low (9 to 14s), so keep VO near 120 words / ~650 chars, land the payoff number in scene 1-2, and keep one concrete rupee calculation per Reel (it drives shares/saves). Stories get 2-5 views: low priority until followers grow. Day 4 tests 'Comment AUDIT'.",
+ "whats_working": "Not enough data for a weekly call yet (as of 4 Dec). Day 3 (How brands work, caption B+keywords, 'Save this' + DM AUDIT, 626-char VO, one rupee calc) still leads at 49h: 1,505 views, 49 shares, 12 saves, 5.8% eng. Day 1 1,121 at 116h; Day 2 654 at 72h; Day 4 (Content, A+keywords, 'Comment AUDIT', 21:00 slot) is weakest at 21h: 555 views, 1 like, 0 shares, 3 saves, 1.0% eng, although avg watch held at 12.4s. Read: concrete rupee maths drives shares/saves; 'Comment AUDIT' got 0 comments, so go back to DM AUDIT as the main CTA with 'Save this' support. Keep VO near 120 words / ~650-730 chars, payoff number in scene 1-2. Stories get 2-5 views: low priority until followers grow. Day 5 (Inside ThrdAngl) tests 'Save this' + Follow for part 2.",
  "posts": [
   {
    "day": 1,
@@ -15,17 +15,17 @@
    "buffer_reel_id": "6b0dae4dc338cfde970dafd6",
    "buffer_story_id": "6b0dae6186c725e82d48e476",
    "metrics": {
-    "as_of_utc": "2026-12-03T13:53",
-    "hours_after_post": 93,
-    "views": 1119,
+    "as_of_utc": "2026-12-04T12:53",
+    "hours_after_post": 116,
+    "views": 1121,
     "reach": 974,
     "likes": 14,
     "comments": 2,
     "saves": 4,
     "shares": 3,
     "eng_rate_pct": 2.46,
-    "avg_watch_s": 13.63,
-    "total_watch_min": 230.39,
+    "avg_watch_s": 13.61,
+    "total_watch_min": 230.65,
     "story": {
      "views": 5,
      "reach": 0,
@@ -48,17 +48,17 @@
    "buffer_reel_id": "6b0ea33fce33e0c8b19cbd01",
    "buffer_story_id": "6b0ea340d5b3e86c01657654",
    "metrics": {
-    "as_of_utc": "2026-12-03T13:53",
-    "hours_after_post": 49,
-    "views": 653,
-    "reach": 571,
+    "as_of_utc": "2026-12-04T12:53",
+    "hours_after_post": 72,
+    "views": 654,
+    "reach": 572,
     "likes": 4,
     "comments": 0,
     "saves": 10,
     "shares": 9,
     "eng_rate_pct": 4.2,
-    "avg_watch_s": 9.03,
-    "total_watch_min": 87.7,
+    "avg_watch_s": 9.02,
+    "total_watch_min": 87.79,
     "story": {
      "views": 5,
      "reach": 0,
@@ -81,17 +81,17 @@
    "buffer_reel_id": "6b0ffaefb7370d9bdffc8dbb",
    "buffer_story_id": "6b0ffaf0b7370d9bdffc8e52",
    "metrics": {
-    "as_of_utc": "2026-12-03T13:53",
-    "hours_after_post": 26,
-    "views": 1496,
-    "reach": 1273,
+    "as_of_utc": "2026-12-04T12:53",
+    "hours_after_post": 49,
+    "views": 1505,
+    "reach": 1282,
     "likes": 12,
     "comments": 0,
     "saves": 12,
     "shares": 49,
-    "eng_rate_pct": 5.81,
-    "avg_watch_s": 11.97,
-    "total_watch_min": 262.73,
+    "eng_rate_pct": 5.77,
+    "avg_watch_s": 11.93,
+    "total_watch_min": 263.61,
     "story": {
      "views": 2,
      "reach": 0,
@@ -116,8 +116,43 @@
    "buffer_story_id": "6b117a23856820aba05eff74",
    "story_ist": "2026-12-03 21:40",
    "commit": "7b20727abb915816b7f55c89b861892e20a5e220",
-   "metrics": {},
+   "metrics": {
+    "as_of_utc": "2026-12-04T12:53",
+    "hours_after_post": 21,
+    "views": 555,
+    "reach": 488,
+    "likes": 1,
+    "comments": 0,
+    "saves": 3,
+    "shares": 0,
+    "eng_rate_pct": 1.02,
+    "avg_watch_s": 12.35,
+    "total_watch_min": 101.3,
+    "story": {
+     "views": 2,
+     "reach": 0,
+     "replies": 0
+    }
+   },
    "note": "Run started 19:41 IST; Downloads folder access prompt had to be allowed on the Mac before the VO could be staged."
+  },
+  {
+   "day": 5,
+   "slug": "day05-400-photos-12-final",
+   "pillar": "Inside ThrdAngl",
+   "hook": "1 din. 400 photos. Sirf 12 final.",
+   "posted_ist": "2026-12-04 19:30 (scheduled)",
+   "slot": "19:30 (18:00 slot had passed when run started 18:28)",
+   "caption_variant": "B+keywords",
+   "cta": "Save this + Follow for part 2 + DM AUDIT",
+   "vo_chars": 726,
+   "duration_s": 44.5,
+   "buffer_reel_id": "6b12ba18b4aacbb22058d617",
+   "buffer_story_id": "6b12ba20b8335b08b4ff93b6",
+   "story_ist": "2026-12-04 20:10",
+   "commit": "5ca4b443cf752b332d487004fb74aa120a75bad1",
+   "metrics": {},
+   "note": "Run started 18:28 IST (late), so 18:00 slot was missed; ElevenLabs credits 5,650 before VO (model Eleven v4). Promises a Part 2 (12 photos -> 1 month of content), not yet in topics.json."
   }
  ],
  "runs": [
@@ -132,6 +167,12 @@
    "run_ist": "19:41",
    "result": "Day 4 rendered and scheduled: Reel 21:00, story 21:40",
    "next": "Day 5 on 2026-12-04 at 18:00 IST slot"
+  },
+  {
+   "date": "2026-12-04",
+   "run_ist": "18:28",
+   "result": "Day 5 rendered and scheduled: Reel 19:30, story 20:10",
+   "next": "Day 6 on 2026-12-05 at 19:30 IST slot"
   }
  ]
 }
