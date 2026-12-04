@@ -826,8 +826,9 @@ if __name__ == "__main__":
     build(sys.argv[1], sys.argv[2], sys.argv[3])
 
 
-def story_frame(spec_path, out_png):
-    """1080x1920 story image that points to the day's Reel."""
+def story_frame(spec_path, out_png, cta="Tap the link to work with us"):
+    """1080x1920 story image that points to the day's Reel.
+    cta should match where the story link sticker points."""
     spec = json.load(open(spec_path))
     surf = make_bg()
     ctx = cairo.Context(surf)
@@ -840,5 +841,5 @@ def story_frame(spec_path, out_png):
         text(ctx, ln, 540, y, 76, align="center")
         y += 100
     coin(ctx, 540, y + 200, 120, "▶", 90)
-    text(ctx, "Tap the link to work with us", 540, y + 420, 34, (0.3, 0.3, 0.3), align="center")
+    text(ctx, cta, 540, y + 420, 34, (0.3, 0.3, 0.3), align="center")
     surf.write_to_png(out_png)
