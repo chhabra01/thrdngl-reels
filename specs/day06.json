@@ -1,0 +1,308 @@
+{
+ "day": 6,
+ "slug": "day06-roas-profit",
+ "topic": "Ads pe ₹1 lakh lagaye, ₹1.5 lakh aaye. Profit hua?",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹1 lakh ads. ₹1.5 lakh sales. Profit?",
+   "say": "Ads pe ek lakh lagaye. Dedh lakh ki sales aayi. Pachaas hazaar ka profit? Nahi. Pachchees hazaar ka nuksaan.",
+   "layout": "versus",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "left": {
+     "title": "Ads pe lagaye",
+     "value": "₹1L",
+     "sub": "Meta ads",
+     "at": "Ads pe"
+    },
+    "right": {
+     "title": "Sales aayi",
+     "value": "₹1.5L",
+     "sub": "website orders",
+     "at": "Dedh lakh",
+     "color": "green"
+    },
+    "result": {
+     "text": "Profit? Nahi. ₹25,000 loss",
+     "at": "Pachchees",
+     "color": "red"
+    }
+   },
+   "subs": [
+    {
+     "text": "Ads pe ₹1 lakh lagaye",
+     "at": "Ads pe"
+    },
+    {
+     "text": "₹1.5 lakh ki sales aayi",
+     "at": "Dedh lakh"
+    },
+    {
+     "text": "₹50,000 ka profit?",
+     "at": "Pachaas"
+    },
+    {
+     "text": "Nahi. ₹25,000 ka nuksaan",
+     "at": "Nahi"
+    }
+   ]
+  },
+  {
+   "heading": "₹1.5 lakh mein se kya gaya",
+   "say": "Dedh lakh mein se product ka kharcha paintaalis hazaar. Shipping aur packing pandrah hazaar. Returns pandrah hazaar. Aur ads ka ek lakh. Bacha? Minus pachchees hazaar.",
+   "layout": "receipt",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "title": "EK MAHINA",
+    "card_at": 0.1,
+    "rows": [
+     {
+      "label": "Sales",
+      "value": "₹1,50,000",
+      "at": "Dedh lakh"
+     },
+     {
+      "label": "Product",
+      "value": "−₹45,000",
+      "at": "product"
+     },
+     {
+      "label": "Ship + pack",
+      "value": "−₹15,000",
+      "at": "Shipping"
+     },
+     {
+      "label": "Returns",
+      "value": "−₹15,000",
+      "at": "Returns"
+     },
+     {
+      "label": "Ads",
+      "value": "−₹1,00,000",
+      "at": "ads ka"
+     }
+    ],
+    "total": {
+     "label": "BACHA",
+     "value": "−₹25,000",
+     "at": "Minus",
+     "color": "red"
+    }
+   },
+   "subs": [
+    {
+     "text": "₹1.5 lakh mein se:",
+     "at": "Dedh lakh"
+    },
+    {
+     "text": "Product ₹45,000",
+     "at": "product"
+    },
+    {
+     "text": "Shipping + packing ₹15,000",
+     "at": "Shipping"
+    },
+    {
+     "text": "Returns ₹15,000",
+     "at": "Returns"
+    },
+    {
+     "text": "Ads ₹1,00,000",
+     "at": "Aur ads"
+    },
+    {
+     "text": "Bacha: −₹25,000",
+     "at": "Bacha"
+    }
+   ]
+  },
+  {
+   "heading": "Isko kehte hain ROAS",
+   "say": "Ek rupaya ads pe, dedh rupaya wapas. Isko kehte hain ROAS dedh. Sunne mein achha hai.",
+   "layout": "icons",
+   "params": {
+    "items": [
+     {
+      "icon": "ad",
+      "text": "₹1 ads pe",
+      "at": "Ek rupaya"
+     },
+     {
+      "icon": "money",
+      "text": "₹1.5 wapas",
+      "at": "dedh rupaya",
+      "color": "green"
+     }
+    ],
+    "highlight": {
+     "text": "ROAS = 1.5x",
+     "at": "Isko kehte",
+     "color": "yellow"
+    }
+   },
+   "subs": [
+    {
+     "text": "₹1 ads pe, ₹1.5 wapas",
+     "at": "Ek rupaya"
+    },
+    {
+     "text": "Isko kehte hain ROAS: 1.5x",
+     "at": "Isko"
+    },
+    {
+     "text": "Sunne mein achha hai",
+     "at": "Sunne"
+    }
+   ]
+  },
+  {
+   "heading": "Break-even ROAS kitna hai?",
+   "say": "Lekin kharchon ke baad sau rupaye ki sale pe sirf pachaas bachte hain. Toh ads ka ek rupaya nikaalne ke liye do rupaye ki sale chahiye. Yeh hai break-even. Isse neeche, nuksaan.",
+   "layout": "bars",
+   "source": "50% margin assumed, for illustration",
+   "params": {
+    "grow_at": "Toh ads",
+    "bars": [
+     {
+      "label": "Tumhara",
+      "value": 1.5,
+      "show": "1.5x",
+      "color": "red"
+     },
+     {
+      "label": "Break-even",
+      "value": 2,
+      "show": "2x",
+      "color": "white"
+     },
+     {
+      "label": "Profit zone",
+      "value": 3,
+      "show": "3x+",
+      "color": "green"
+     }
+    ],
+    "highlight": {
+     "index": 1,
+     "text": "Break-even = 2x",
+     "at": "Yeh hai",
+     "color": "yellow"
+    }
+   },
+   "subs": [
+    {
+     "text": "Kharche ke baad ₹100 pe ₹50 bache",
+     "at": "Lekin"
+    },
+    {
+     "text": "₹1 ads = ₹2 sale chahiye",
+     "at": "Toh ads"
+    },
+    {
+     "text": "Break-even ROAS = 2x",
+     "at": "Yeh hai"
+    },
+    {
+     "text": "Isse neeche = loss",
+     "at": "Isse"
+    }
+   ]
+  },
+  {
+   "heading": "Ads badhane se pehle yeh karo",
+   "say": "Toh ads badhane se pehle: apna margin nikaalo. Break-even likho. Aur sirf woh ads badhao jo usse upar hain.",
+   "layout": "steps",
+   "params": {
+    "steps": [
+     {
+      "title": "Margin nikaalo",
+      "sub": "har sale pe kitna bachta hai",
+      "at": "margin"
+     },
+     {
+      "title": "Break-even ROAS likho",
+      "sub": "1 ÷ margin (50% = 2x)",
+      "at": "likho"
+     },
+     {
+      "title": "Sirf winners badhao",
+      "sub": "jo break-even se upar hain",
+      "at": "sirf woh",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Pehle apna margin nikaalo",
+     "at": "apna margin"
+    },
+    {
+     "text": "Break-even ROAS likho",
+     "at": "likho"
+    },
+    {
+     "text": "Sirf upar wale ads badhao",
+     "at": "Aur sirf"
+    }
+   ]
+  },
+  {
+   "heading": "Ek line ki seekh",
+   "say": "Sales nahi, margin dekho.",
+   "layout": "sticky",
+   "params": {
+    "at": 0.1,
+    "lines": [
+     {
+      "text": "Sales nahi,",
+      "at": "Sales"
+     },
+     {
+      "text": "margin dekho.",
+      "at": "margin"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "present",
+    "label": "BRAND"
+   },
+   "subs": [
+    {
+     "text": "Sales nahi, margin dekho",
+     "at": "Sales"
+    }
+   ]
+  },
+  {
+   "heading": "Next campaign se pehle save karo",
+   "say": "Free brand audit chahiye? DM karo AUDIT. Aur isko save karo.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "save karo",
+    "lines": [
+     {
+      "text": "Save this before your next campaign",
+      "at": "save karo"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = free brand audit",
+     "at": "AUDIT"
+    }
+   },
+   "subs": [
+    {
+     "text": "Free brand audit? DM \"AUDIT\"",
+     "at": "Free"
+    },
+    {
+     "text": "Aur isko save karo",
+     "at": "Aur isko"
+    }
+   ]
+  }
+ ]
+}
