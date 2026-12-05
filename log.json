@@ -1,5 +1,5 @@
 {
- "whats_working": "Not enough data for a weekly call yet (as of 4 Dec). Day 3 (How brands work, caption B+keywords, 'Save this' + DM AUDIT, 626-char VO, one rupee calc) still leads at 49h: 1,505 views, 49 shares, 12 saves, 5.8% eng. Day 1 1,121 at 116h; Day 2 654 at 72h; Day 4 (Content, A+keywords, 'Comment AUDIT', 21:00 slot) is weakest at 21h: 555 views, 1 like, 0 shares, 3 saves, 1.0% eng, although avg watch held at 12.4s. Read: concrete rupee maths drives shares/saves; 'Comment AUDIT' got 0 comments, so go back to DM AUDIT as the main CTA with 'Save this' support. Keep VO near 120 words / ~650-730 chars, payoff number in scene 1-2. Stories get 2-5 views: low priority until followers grow. Day 5 (Inside ThrdAngl) tests 'Save this' + Follow for part 2.",
+ "whats_working": "Not a weekly-call day yet (as of 5 Dec, 11:53 UTC metrics). Day 3 (How brands work, B+keywords, 'Save this' + DM AUDIT, one rupee calc) still leads: 1,507 views at 72h, 49 shares, 12 saves, 5.8% eng. Day 1 (Money) 1,121 at 139h; Day 2 655 at 95h (10 saves, 9 shares); Day 4 (Content, 'Comment AUDIT', 21:00) 655 at 44h, 1.5% eng; Day 5 (Inside ThrdAngl, 18:40 manual) weakest at 23h: 279 views, 0 shares, 2 saves, 2.5% eng. Read: concrete rupee maths on a founder's own money problem (Day 1, 3) drives views and shares; behind-the-scenes and content-craft topics (Day 4, 5) get watched (~11-12s avg) but not shared. Keep DM AUDIT as the main CTA with 'Save this' support; no comments yet on any CTA. Keep VO ~120-130 words / 650-760 chars with the payoff number in scene 1-2. For Content / Inside ThrdAngl days, frame the topic as a rupee or time calculation for the founder. Stories get 2-5 views: low priority. Day 6 (Money, rupee maths, A+keywords) tests whether the Money pillar repeats Day 1/3.",
  "posts": [
   {
    "day": 1,
@@ -15,8 +15,8 @@
    "buffer_reel_id": "6b0dae4dc338cfde970dafd6",
    "buffer_story_id": "6b0dae6186c725e82d48e476",
    "metrics": {
-    "as_of_utc": "2026-12-04T12:53",
-    "hours_after_post": 116,
+    "as_of_utc": "2026-12-05T11:53",
+    "hours_after_post": 139,
     "views": 1121,
     "reach": 974,
     "likes": 14,
@@ -48,17 +48,17 @@
    "buffer_reel_id": "6b0ea33fce33e0c8b19cbd01",
    "buffer_story_id": "6b0ea340d5b3e86c01657654",
    "metrics": {
-    "as_of_utc": "2026-12-04T12:53",
-    "hours_after_post": 72,
-    "views": 654,
+    "as_of_utc": "2026-12-05T11:53",
+    "hours_after_post": 95,
+    "views": 655,
     "reach": 572,
     "likes": 4,
     "comments": 0,
     "saves": 10,
     "shares": 9,
     "eng_rate_pct": 4.2,
-    "avg_watch_s": 9.02,
-    "total_watch_min": 87.79,
+    "avg_watch_s": 8.99,
+    "total_watch_min": 87.86,
     "story": {
      "views": 5,
      "reach": 0,
@@ -81,17 +81,17 @@
    "buffer_reel_id": "6b0ffaefb7370d9bdffc8dbb",
    "buffer_story_id": "6b0ffaf0b7370d9bdffc8e52",
    "metrics": {
-    "as_of_utc": "2026-12-04T12:53",
-    "hours_after_post": 49,
-    "views": 1505,
-    "reach": 1282,
+    "as_of_utc": "2026-12-05T11:53",
+    "hours_after_post": 72,
+    "views": 1507,
+    "reach": 1284,
     "likes": 12,
     "comments": 0,
     "saves": 12,
     "shares": 49,
-    "eng_rate_pct": 5.77,
-    "avg_watch_s": 11.93,
-    "total_watch_min": 263.61,
+    "eng_rate_pct": 5.76,
+    "avg_watch_s": 11.91,
+    "total_watch_min": 263.87,
     "story": {
      "views": 2,
      "reach": 0,
@@ -117,17 +117,17 @@
    "story_ist": "2026-12-03 21:40",
    "commit": "7b20727abb915816b7f55c89b861892e20a5e220",
    "metrics": {
-    "as_of_utc": "2026-12-04T12:53",
-    "hours_after_post": 21,
-    "views": 555,
-    "reach": 488,
-    "likes": 1,
+    "as_of_utc": "2026-12-05T11:53",
+    "hours_after_post": 44,
+    "views": 655,
+    "reach": 593,
+    "likes": 4,
     "comments": 0,
     "saves": 3,
-    "shares": 0,
-    "eng_rate_pct": 1.02,
-    "avg_watch_s": 12.35,
-    "total_watch_min": 101.3,
+    "shares": 1,
+    "eng_rate_pct": 1.52,
+    "avg_watch_s": 12.34,
+    "total_watch_min": 122.33,
     "story": {
      "views": 2,
      "reach": 0,
@@ -151,11 +151,42 @@
    "buffer_story_id": "6b12ba20b8335b08b4ff93b6",
    "story_ist": "2026-12-04 19:15",
    "commit": "5ca4b443cf752b332d487004fb74aa120a75bad1",
-   "metrics": {},
+   "metrics": {
+    "as_of_utc": "2026-12-05T11:53",
+    "hours_after_post": 23,
+    "views": 279,
+    "reach": 244,
+    "likes": 3,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "eng_rate_pct": 2.46,
+    "avg_watch_s": 10.93,
+    "total_watch_min": 45.74
+   },
    "note": "Run started 18:28 IST (late), so 18:00 slot was missed; ElevenLabs credits 5,650 before VO (model Eleven v4). Promises a Part 2 (12 photos -> 1 month of content), not yet in topics.json. Saksham flagged that the story looked like 'tap to watch the reel' but linked to thrdngl.com/fashion; Day 5 story re-rendered with 'Tap the link to watch the Reel' and its link sticker now points to the live Reel.",
    "instagram_url": "https://www.instagram.com/reel/DghxvxZuS_l/",
    "story_link": "https://www.instagram.com/reel/DghxvxZuS_l/",
    "story_commit": "72babfb6abc987d99abde70b14422f5bd5838ee5"
+  },
+  {
+   "day": 6,
+   "slug": "day06-roas-profit",
+   "pillar": "Money",
+   "hook": "₹1 lakh ads. ₹1.5 lakh sales. Profit?",
+   "posted_ist": "2026-12-06 19:30 (scheduled)",
+   "slot": "19:30 (day 6 rotation slot, moved to next day: run started 21:51 IST after the 18:00-21:00 window)",
+   "caption_variant": "A+keywords",
+   "cta": "DM AUDIT + Save this (on screen)",
+   "vo_chars": 759,
+   "duration_s": 54.1,
+   "buffer_reel_id": "6b143b7e13cbf22499061fa8",
+   "buffer_story_id": "6b143b8713cbf2249906262d",
+   "story_ist": "2026-12-06 20:10",
+   "story_link": "https://thrdngl.com/fashion",
+   "commit": "d25c44e4e4c2f18941ff2e7b316dd1485216a7ac",
+   "metrics": {},
+   "note": "Run started 21:51 IST (very late), so the Reel is scheduled for the next day's 19:30 slot (first real 19:30 test). Rupee maths in scene 1-2 (₹1.5L sales - costs - ads = -₹25,000), break-even ROAS 2x at 50% margin. ElevenLabs credits 4,924 before VO, 4,165 after (Eleven v4). Story says 'Tap the link to work with us' to match its thrdngl.com/fashion link."
   }
  ],
  "runs": [
@@ -176,6 +207,12 @@
    "run_ist": "18:28",
    "result": "Day 5 Reel posted 18:40 on request (was scheduled 19:30); story 19:15 linking to the Reel",
    "next": "Day 6 on 2026-12-05 at 19:30 IST slot"
+  },
+  {
+   "date": "2026-12-05",
+   "run_ist": "21:51",
+   "result": "Day 6 rendered; today's 18:00-21:00 window had passed, so Reel scheduled 2026-12-06 19:30 and story 20:10",
+   "next": "2026-12-06 run: Day 6 already goes out today at 19:30, so do NOT make another Reel (one a day). Day 7 on 2026-12-07 at the 21:00 slot."
   }
  ]
 }
