@@ -58,5 +58,5 @@ Colors: white, red, green, orange, yellow, purple, blue.
 - 120 to 160 words of VO total. Short sentences. Hinglish the way founders actually talk.
 - Every scene should show something moving on the key word. 2 to 4 anchored elements per scene.
 - Never name real clients. Mark illustrative numbers with `source`.
-- Last scene is always `cta`, with the DM "AUDIT" line, unless the topic's CTA says otherwise.
+- Last scene is always `cta`, with the DM "AUDIT" line, unless the topic's CTA says otherwise. From Day 8 the offer is concrete: VO like "DM karo AUDIT, chaubees ghante mein tumhare page ke teen fixes bhejenge." and dm pill `DM "AUDIT" = 3 fixes in 24 hrs`.
 - See `specs/day01.json` for a complete example.

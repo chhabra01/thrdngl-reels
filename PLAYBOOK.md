@@ -31,7 +31,7 @@ Every caption must work in these words, as text and/or hashtags (Saksham's reque
 Rotate variants so we learn what works; record the variant in `log.json`.
 - **A (short):** hook line, one line of value, CTA line, 4 to 5 hashtags.
 - **B (value):** hook line, 3 to 5 short lines that summarise the lesson, CTA line, 4 to 5 hashtags.
-CTA lines rotate between: `DM "AUDIT" for a free brand audit`, `Comment "AUDIT" and we'll DM you`, `Save this for your next drop`.
+Main CTA (from 7 Dec, Saksham approved; 0 DMs on the vague "free brand audit" after ~5,600 views): `DM "AUDIT" and we'll send 3 fixes for your page within 24 hours`. Use it in every caption, and add `Save this for your next drop` as a second line when the topic suits it. Also set `metadata.instagram.firstComment` on the Reel to the same offer line. Do not use "Comment AUDIT" (0 comments so far).
 Always include #clothingbrand #streetwear #content #productionhouse #videography #editing, plus 0 to 2 from the pool: #streetwearbrand #fashionbusiness #indianstreetwear #brandbuilding #startyourbrand #fashionmarketing #contentstrategy #clothingbusiness #d2cbrand.
 
 ## Timing safety
