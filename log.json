@@ -1,5 +1,5 @@
 {
- "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. DM counts are not visible through Buffer: ask Saksham. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO ~750-800 chars / ~55s; lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees.",
+ "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. Saksham confirmed 0 AUDIT DMs as of 6 Dec, so no lead yet from any CTA. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO ~750-800 chars / ~55s; lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees.",
  "posts": [
   {
    "day": 1,
@@ -216,19 +216,19 @@
    "slug": "day07-drop-sold-out-30-days",
    "pillar": "Growth",
    "hook": "200 pieces. 48 ghante. Sold out. Kaise?",
-   "posted_ist": "2026-12-07 21:00 (scheduled)",
-   "slot": "21:00 on 7 Dec (run started 22:43 on 6 Dec, after the window)",
+   "posted_ist": "2026-12-06 22:50 (posted now on Saksham's request)",
+   "slot": "22:50 (manual, outside the 18:00-21:00 window; run started 22:43)",
    "caption_variant": "B+keywords",
    "cta": "Save this + DM AUDIT",
    "vo_chars": 795,
    "duration_s": 56.9,
    "buffer_reel_id": "6b1598f8d2f760b73389d603",
    "buffer_story_id": "6b1598fe584d9bf481df43cc",
-   "story_ist": "2026-12-07 21:40",
+   "story_ist": "2026-12-06 23:25",
    "story_link": "https://thrdngl.com/fashion",
    "commit": "6f6cda15cf3de1f2c579c3122691295c52cb4527",
    "metrics": {},
-   "note": "Run started 22:43 IST on 6 Dec, after the 18:00-21:00 window, so the Reel is scheduled for Day 7's own slot (21:00) on 7 Dec. Growth topic framed as numbers: 200 pieces / 10% waitlist conversion = 2,000 waitlist, then a day 1-30 plan and a stock countdown. ElevenLabs credits 4,165 before VO (Eleven v4, 795 chars)."
+   "note": "Run started 22:43 IST on 6 Dec, after the window; first scheduled for 7 Dec 21:00, then published at 22:50 on 6 Dec on Saksham's request; story moved to 23:25. Growth topic framed as numbers: 200 pieces / 10% waitlist conversion = 2,000 waitlist, then a day 1-30 plan and a stock countdown. ElevenLabs credits 4,165 before VO (Eleven v4, 795 chars)."
   }
  ],
  "runs": [
@@ -259,8 +259,8 @@
   {
    "date": "2026-12-06",
    "run_ist": "22:43",
-   "result": "Day 7 rendered and scheduled for 7 Dec: Reel 21:00, story 21:40 (run was after today's window). Week 1 review written.",
-   "next": "7 Dec run: Day 7 already occupies 7 Dec, so make no Reel; update metrics only. Day 8 on 2026-12-08 at the 18:00 slot."
+   "result": "Day 7 Reel published 22:50 on Saksham's request (was scheduled 7 Dec 21:00); story 23:25. Week 1 review written. 0 AUDIT DMs so far.",
+   "next": "Day 8 on 2026-12-07 at the 18:00 slot"
   }
  ]
 }
