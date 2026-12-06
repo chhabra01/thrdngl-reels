@@ -15,7 +15,7 @@ Add `--preview` to write one PNG per scene instead of rendering.
 | --- | --- |
 | day, slug, topic | day number, file name for the MP4, topic line |
 | subtitles | true to burn in subtitles (keep true) |
-| scenes | 5 to 8 scenes, 45 to 60 s of VO in total |
+| scenes | 4 to 5 scenes, 20 to 30 s of VO in total (hard max 30 s, Saksham, 6 Dec) |
 
 ## Scene
 
@@ -55,7 +55,7 @@ Colors: white, red, green, orange, yellow, purple, blue.
 ## Writing rules
 
 - Hook in the first sentence. Pattern-break: a number, a surprising claim, or a question the viewer wants answered.
-- 120 to 160 words of VO total. Short sentences. Hinglish the way founders actually talk.
+- 55 to 75 words of VO total (about 350 to 450 characters). One idea per scene, short sentences, payoff number in the first 5 seconds. Hinglish the way founders actually talk.
 - Every scene should show something moving on the key word. 2 to 4 anchored elements per scene.
 - Never name real clients. Mark illustrative numbers with `source`.
 - Last scene is always `cta`, with the DM "AUDIT" line, unless the topic's CTA says otherwise. From Day 8 the offer is concrete: VO like "DM karo AUDIT, chaubees ghante mein tumhare page ke teen fixes bhejenge." and dm pill `DM "AUDIT" = 3 fixes in 24 hrs`.

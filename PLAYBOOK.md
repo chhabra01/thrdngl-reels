@@ -12,7 +12,7 @@ Goal: one explainer Reel a day that gets clothing brand founders to DM "AUDIT" o
 ## Steps
 
 1. `git pull`. Pick the lowest day in `topics.json` that is not in `log.json`.
-2. Check credits on the ElevenLabs page. If fewer than the VO length in characters (about 900), stop: post nothing and tell Saksham credits ran out.
+2. Check credits on the ElevenLabs page. If fewer than the VO length in characters (about 450), stop: post nothing and tell Saksham credits ran out.
 3. Write `specs/dayNN.json` following `SPEC.md` and the day's hook, pillar and CTA. Apply what `log.json` says is working (see Growth loop).
 4. Generate the VO, download it, stage it, copy it to `specs/dayNN.mp3`.
 5. `bash engine/setup.sh`, then render: `cd engine && python3 reel.py ../specs/dayNN.json ../specs/dayNN.mp3 /tmp/outNN`. Check the stderr for "anchor not found" and fix the spec if any. Make a contact sheet with ffmpeg and look at it before posting. Also run `story_frame()` for the story PNG.
