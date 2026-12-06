@@ -1,0 +1,29 @@
+/* Base skeleton for every theme. Canvas 1080x1920.
+   Instagram safe area: keep content between y 250 and 1380, x 80 and 960.
+   Subtitles sit at y ~1440-1560. Themes restyle everything below. */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#reel{position:relative;width:1080px;height:1920px;overflow:hidden;--ease:cubic-bezier(.22,1,.36,1);--snap:cubic-bezier(.2,.9,.2,1.15);font-family:'Inter','Noto Sans',sans-serif;color:#fff;background:#111;-webkit-font-smoothing:antialiased}
+#reel em{font-style:normal}
+.bg,.scenes,.scene{position:absolute;inset:0}
+.scene{visibility:hidden;overflow:hidden}
+.scene .inner{position:absolute;left:80px;right:110px;top:250px;bottom:520px;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.el{animation:baseIn .45s var(--ease) var(--d) both}
+@keyframes baseIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+
+.lines{display:flex;flex-direction:column}
+.line{display:block}
+.rows{display:flex;flex-direction:column;gap:18px}
+.row,.total{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
+.cards{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.vs{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.steps{display:flex;flex-direction:column;gap:36px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:16px}
+
+.chrome{position:absolute;inset:0;pointer-events:none}
+.handle{position:absolute;left:80px;top:180px;font-size:28px;opacity:.75}
+.counter{position:absolute;right:120px;top:180px;font-size:28px;opacity:.75}
+.src{position:absolute;left:80px;bottom:420px;font-size:24px;opacity:.6}
+.subs{position:absolute;left:0;right:0;top:1440px;height:140px;display:flex;justify-content:center;align-items:flex-start}
+.sub{position:absolute;max-width:860px;text-align:center;font-size:44px;font-weight:700;line-height:1.2;padding:10px 24px;visibility:hidden}

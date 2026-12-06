@@ -1,0 +1,322 @@
+{
+ "day": 0,
+ "slug": "test-web",
+ "topic": "engine test (Day 6 audio)",
+ "theme": "01-hype-drop",
+ "scenes": [
+  {
+   "layout": "hook",
+   "say": "Ads pe ek lakh lagaye. Dedh lakh ki sales aayi. Pachaas hazaar ka profit? Nahi. Pachchees hazaar ka nuksaan.",
+   "subs": [
+    {
+     "text": "Ads pe ₹1 lakh lagaye",
+     "at": "Ads pe"
+    },
+    {
+     "text": "₹1.5 lakh ki sales aayi",
+     "at": "Dedh lakh"
+    },
+    {
+     "text": "₹50,000 ka profit?",
+     "at": "Pachaas"
+    },
+    {
+     "text": "Nahi. ₹25,000 ka nuksaan",
+     "at": "Nahi"
+    }
+   ],
+   "source": "Sample numbers for illustration",
+   "kicker": {
+    "text": "HISAAB #06",
+    "at": 0.1
+   },
+   "lines": [
+    {
+     "text": "₹1 lakh ads.",
+     "at": "Ads pe"
+    },
+    {
+     "text": "₹1.5 lakh sales.",
+     "at": "Dedh lakh",
+     "accent": true
+    }
+   ],
+   "punch": {
+    "text": "Profit?",
+    "at": "Pachaas"
+   }
+  },
+  {
+   "layout": "list",
+   "say": "Dedh lakh mein se product ka kharcha paintaalis hazaar. Shipping aur packing pandrah hazaar. Returns pandrah hazaar. Aur ads ka ek lakh. Bacha? Minus pachchees hazaar.",
+   "subs": [
+    {
+     "text": "₹1.5 lakh mein se:",
+     "at": "Dedh lakh"
+    },
+    {
+     "text": "Product ₹45,000",
+     "at": "product"
+    },
+    {
+     "text": "Shipping + packing ₹15,000",
+     "at": "Shipping"
+    },
+    {
+     "text": "Returns ₹15,000",
+     "at": "Returns"
+    },
+    {
+     "text": "Ads ₹1,00,000",
+     "at": "Aur ads"
+    },
+    {
+     "text": "Bacha: −₹25,000",
+     "at": "Bacha"
+    }
+   ],
+   "source": "Sample numbers for illustration",
+   "title": {
+    "text": "Bacha kya?",
+    "at": 0.1
+   },
+   "rows": [
+    {
+     "label": "Sales",
+     "value": "₹1,50,000",
+     "at": "Dedh lakh",
+     "accent": true
+    },
+    {
+     "label": "Product",
+     "value": "−45,000",
+     "at": "product"
+    },
+    {
+     "label": "Ship + pack",
+     "value": "−15,000",
+     "at": "Shipping"
+    },
+    {
+     "label": "Returns",
+     "value": "−15,000",
+     "at": "Returns"
+    },
+    {
+     "label": "Ads",
+     "value": "−1,00,000",
+     "at": "ads ka"
+    }
+   ],
+   "total": {
+    "label": "Bacha",
+    "value": "−₹25,000",
+    "at": "Minus"
+   },
+   "stamp": {
+    "text": "LOSS",
+    "at": "Minus+0.4"
+   }
+  },
+  {
+   "layout": "stat",
+   "say": "Ek rupaya ads pe, dedh rupaya wapas. Isko kehte hain ROAS dedh. Sunne mein achha hai.",
+   "subs": [
+    {
+     "text": "₹1 ads pe, ₹1.5 wapas",
+     "at": "Ek rupaya"
+    },
+    {
+     "text": "Isko kehte hain ROAS: 1.5x",
+     "at": "Isko"
+    },
+    {
+     "text": "Sunne mein achha hai",
+     "at": "Sunne"
+    }
+   ],
+   "kicker": {
+    "text": "Isko kehte hain",
+    "at": 0.1
+   },
+   "value": {
+    "text": "1.5x",
+    "at": "Isko kehte",
+    "count": {
+     "from": 0,
+     "to": 1.5,
+     "decimals": 1,
+     "suffix": "x"
+    }
+   },
+   "label": {
+    "text": "₹1 ads pe → ₹1.5 wapas",
+    "at": "Ek rupaya+0.3"
+   },
+   "pills": [
+    {
+     "text": "ROAS",
+     "at": "ROAS"
+    },
+    {
+     "text": "Sunne mein achha",
+     "at": "Sunne"
+    }
+   ]
+  },
+  {
+   "layout": "versus",
+   "say": "Lekin kharchon ke baad sau rupaye ki sale pe sirf pachaas bachte hain. Toh ads ka ek rupaya nikaalne ke liye do rupaye ki sale chahiye. Yeh hai break-even. Isse neeche, nuksaan.",
+   "subs": [
+    {
+     "text": "Kharche ke baad ₹100 pe ₹50 bache",
+     "at": "Lekin"
+    },
+    {
+     "text": "₹1 ads = ₹2 sale chahiye",
+     "at": "Toh ads"
+    },
+    {
+     "text": "Break-even ROAS = 2x",
+     "at": "Yeh hai"
+    },
+    {
+     "text": "Isse neeche = loss",
+     "at": "Isse"
+    }
+   ],
+   "source": "50% margin assumed, for illustration",
+   "title": {
+    "text": "Break-even kitna?",
+    "at": 0.1
+   },
+   "left": {
+    "title": "Tumhara",
+    "value": "1.5x",
+    "sub": "ROAS",
+    "at": "Lekin"
+   },
+   "right": {
+    "title": "Break-even",
+    "value": "2x",
+    "sub": "at 50% margin",
+    "at": "Yeh hai",
+    "accent": true
+   },
+   "result": {
+    "text": "Isse neeche = loss",
+    "at": "Isse"
+   }
+  },
+  {
+   "layout": "steps",
+   "say": "Toh ads badhane se pehle: apna margin nikaalo. Break-even likho. Aur sirf woh ads badhao jo usse upar hain.",
+   "subs": [
+    {
+     "text": "Pehle apna margin nikaalo",
+     "at": "apna margin"
+    },
+    {
+     "text": "Break-even ROAS likho",
+     "at": "likho"
+    },
+    {
+     "text": "Sirf upar wale ads badhao",
+     "at": "Aur sirf"
+    }
+   ],
+   "title": {
+    "text": "Ads badhane se pehle",
+    "at": 0.1
+   },
+   "steps": [
+    {
+     "title": "Margin nikaalo",
+     "sub": "har sale pe kitna bachta hai",
+     "at": "margin"
+    },
+    {
+     "title": "Break-even likho",
+     "sub": "1 ÷ margin",
+     "at": "likho"
+    },
+    {
+     "title": "Sirf winners badhao",
+     "sub": "jo break-even se upar hain",
+     "at": "sirf woh"
+    }
+   ]
+  },
+  {
+   "layout": "lesson",
+   "say": "Sales nahi, margin dekho.",
+   "subs": [
+    {
+     "text": "Sales nahi, margin dekho",
+     "at": "Sales"
+    }
+   ],
+   "kicker": {
+    "text": "Ek line ki seekh",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "Sales nahi,",
+     "at": "Sales"
+    },
+    {
+     "text": "*margin* dekho.",
+     "at": "margin"
+    }
+   ],
+   "note": {
+    "text": "Break-even ROAS = 1 ÷ margin",
+    "at": "dekho+0.3"
+   }
+  },
+  {
+   "layout": "cta",
+   "say": "Free brand audit chahiye? DM karo AUDIT. Aur isko save karo.",
+   "subs": [
+    {
+     "text": "Free brand audit? DM \"AUDIT\"",
+     "at": "Free"
+    },
+    {
+     "text": "Aur isko save karo",
+     "at": "Aur isko"
+    }
+   ],
+   "kicker": {
+    "text": "Free brand audit?",
+    "at": "Free"
+   },
+   "dm": {
+    "text": "DM",
+    "at": "DM karo"
+   },
+   "word": {
+    "text": "AUDIT",
+    "at": "AUDIT"
+   },
+   "offer": {
+    "text": "3 fixes for your page. In 24 hours.",
+    "at": "AUDIT+0.4"
+   },
+   "follow": {
+    "text": "Follow @thrdngl.explains",
+    "at": "save karo"
+   }
+  }
+ ],
+ "story": {
+  "kicker": "NAYA REEL",
+  "lines": [
+   "₹1L ads.",
+   "₹1.5L sales.",
+   "*Profit?*"
+  ],
+  "cta": "Tap the link"
+ }
+}
