@@ -6,7 +6,7 @@ Goal: one explainer Reel a day that gets clothing brand founders to DM "AUDIT" o
 
 - Instagram: @thrdngl.explains, posted through Buffer. Organization "My organization" (id 6b0da4c4cacd91e236d6e34f), Instagram channel id 6b0da9e18541f09ecbf89739. Timezone Asia/Kolkata.
 - VO: ElevenLabs web app (free plan, 10,000 credits a month) in the Claude desktop app's built-in browser on Saksham's Mac. Voice: "Vikas - Natural Indian Male". Type the whole VO as ONE paragraph with " ... " between scenes (pressing Enter breaks the editor). Download Generation 1, then stage it from ~/Downloads.
-- Hosting: commit the MP4 and story PNG to `reels/` in this repo, push, then use `https://cdn.jsdelivr.net/gh/chhabra01/thrdngl-reels@<commit sha>/reels/<file>` as the asset URL in Buffer.
+- Hosting: commit the MP4 and story PNG to `reels/` in this repo, push, then use `https://cdn.jsdelivr.net/gh/chhabra01/thrdngl-reels@<commit sha>/reels/<file>` as the asset URL in Buffer. jsDelivr refuses files over 20 MB, so keep the MP4 under 20 MB (web.py caps the bitrate; check with `ls -l`).
 - Never name real clients. Mark illustrative numbers on screen.
 
 ## Steps

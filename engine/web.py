@@ -79,7 +79,7 @@ def worker(data, frames, fps, path):
     with sync_playwright() as pw:
         b, pg, _ = open_page(pw, data)
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-",
-                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(fps), path],
+                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "4500k", "-bufsize", "9000k", "-pix_fmt", "yuv420p", "-r", str(fps), path],
                               stdin=subprocess.PIPE)
         for i in frames:
             pg.evaluate(f"seek({i / fps:.4f})")
