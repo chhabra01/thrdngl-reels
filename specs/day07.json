@@ -1,0 +1,319 @@
+{
+ "day": 7,
+ "slug": "day07-drop-sold-out-30-days",
+ "topic": "Ek drop sold out kaise hota hai: 30 din ka plan",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "200 pieces. 48 ghante. Sold out. Kaise?",
+   "say": "Do sau pieces. Adtalees ghante mein sold out. Luck nahi, tees din ka plan.",
+   "layout": "stat",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 200,
+    "count_dur": 1.2,
+    "label": "pieces ka drop",
+    "pills": [
+     {
+      "text": "48 ghante mein SOLD OUT",
+      "at": "Adtalees",
+      "color": "red"
+     },
+     {
+      "text": "Luck nahi. 30 din ka plan.",
+      "at": "Luck",
+      "color": "yellow"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "200 pieces",
+     "at": "Do sau"
+    },
+    {
+     "text": "48 ghante mein sold out",
+     "at": "Adtalees"
+    },
+    {
+     "text": "Luck nahi, 30 din ka plan",
+     "at": "Luck"
+    }
+   ]
+  },
+  {
+   "heading": "Pehle hisaab: kitne log chahiye?",
+   "say": "Pehle hisaab. Do sau pieces bechne hain. Waitlist mein se aam taur pe das mein se ek khareedta hai. Matlab do hazaar log waitlist pe chahiye.",
+   "layout": "receipt",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "title": "DROP KA HISAAB",
+    "card_at": 0.1,
+    "rows": [
+     {
+      "label": "Pieces",
+      "value": "200",
+      "at": "Do sau"
+     },
+     {
+      "label": "Waitlist -> buy",
+      "value": "1 in 10",
+      "at": "das mein"
+     }
+    ],
+    "total": {
+     "label": "WAITLIST",
+     "value": "2,000 log",
+     "at": "do hazaar",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "200 pieces bechne hain",
+     "at": "Do sau"
+    },
+    {
+     "text": "Waitlist mein 10 mein se 1",
+     "at": "Waitlist"
+    },
+    {
+     "text": "khareedta hai",
+     "at": "khareedta"
+    },
+    {
+     "text": "Matlab 2,000 log chahiye",
+     "at": "Matlab"
+    }
+   ]
+  },
+  {
+   "heading": "Din 1 se 29: hype banao",
+   "say": "Din ek se chaudah: teaser. Product poora mat dikhao. Fabric, stitching, shoot ke behind the scenes. Din pandrah se pachchees: waitlist kholo, early access sirf unke liye. Aakhri chaar din: countdown aur try-on reels.",
+   "layout": "steps",
+   "params": {
+    "steps": [
+     {
+      "title": "Din 1-14: Teaser",
+      "sub": "fabric, stitching, shoot BTS",
+      "at": "Din ek",
+      "num": "1"
+     },
+     {
+      "title": "Din 15-25: Waitlist",
+      "sub": "early access sirf unke liye",
+      "at": "pandrah",
+      "num": "2",
+      "color": "purple"
+     },
+     {
+      "title": "Din 26-29: Countdown",
+      "sub": "try-on reels, timer stories",
+      "at": "Aakhri",
+      "num": "3",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Din 1-14: teaser",
+     "at": "Din ek"
+    },
+    {
+     "text": "Product poora mat dikhao",
+     "at": "Product"
+    },
+    {
+     "text": "Fabric, stitching, BTS",
+     "at": "Fabric"
+    },
+    {
+     "text": "Din 15-25: waitlist kholo",
+     "at": "pandrah"
+    },
+    {
+     "text": "Early access sirf unke liye",
+     "at": "early access"
+    },
+    {
+     "text": "Last 4 din: countdown + try-on",
+     "at": "Aakhri"
+    }
+   ]
+  },
+  {
+   "heading": "Din 30: launch day",
+   "say": "Din tees: launch. Ek time, ek link. Stock live dikhao. Sau bache. Pachaas bache. Das bache. Phir sold out.",
+   "layout": "bars",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "grow_at": "Stock live",
+    "bars": [
+     {
+      "label": "Launch",
+      "value": 200,
+      "show": "200"
+     },
+     {
+      "label": "+2 ghante",
+      "value": 100,
+      "show": "100"
+     },
+     {
+      "label": "+8 ghante",
+      "value": 50,
+      "show": "50"
+     },
+     {
+      "label": "+30 ghante",
+      "value": 10,
+      "show": "10",
+      "color": "orange"
+     },
+     {
+      "label": "+48 ghante",
+      "value": 4,
+      "show": "0"
+     }
+    ],
+    "highlight": {
+     "index": 4,
+     "text": "SOLD OUT",
+     "at": "Phir sold",
+     "color": "red"
+    }
+   },
+   "subs": [
+    {
+     "text": "Din 30: launch",
+     "at": "Din tees"
+    },
+    {
+     "text": "Ek time, ek link",
+     "at": "Ek time"
+    },
+    {
+     "text": "Stock live dikhao",
+     "at": "Stock live"
+    },
+    {
+     "text": "100 bache... 50... 10...",
+     "at": "Sau bache"
+    },
+    {
+     "text": "Phir sold out",
+     "at": "Phir sold"
+    }
+   ]
+  },
+  {
+   "heading": "Sold out ke baad kya?",
+   "say": "Sold out ke baad discount mat do. Restock waitlist kholo. Jo miss kar gaye, woh agle drop ke pehle buyers hain.",
+   "layout": "checklist",
+   "params": {
+    "items": [
+     {
+      "text": "Discount dena",
+      "at": "discount",
+      "kind": "x"
+     },
+     {
+      "text": "Restock waitlist kholo",
+      "at": "Restock",
+      "kind": "check"
+     },
+     {
+      "text": "Jo miss kar gaye = next drop ke pehle buyers",
+      "at": "miss kar",
+      "kind": "check"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Sold out ke baad discount nahi",
+     "at": "Sold out"
+    },
+    {
+     "text": "Restock waitlist kholo",
+     "at": "Restock"
+    },
+    {
+     "text": "Jo miss kar gaye...",
+     "at": "Jo miss"
+    },
+    {
+     "text": "woh next drop ke pehle buyers",
+     "at": "woh agle"
+    }
+   ]
+  },
+  {
+   "heading": "Ek line ki seekh",
+   "say": "Drop launch ke din nahi, launch se pehle bikta hai.",
+   "layout": "sticky",
+   "params": {
+    "at": 0.1,
+    "lines": [
+     {
+      "text": "Drop launch ke din nahi,",
+      "at": "Drop"
+     },
+     {
+      "text": "launch se pehle bikta hai.",
+      "at": "launch se"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "present",
+    "label": "BRAND"
+   },
+   "subs": [
+    {
+     "text": "Drop launch ke din nahi,",
+     "at": "Drop"
+    },
+    {
+     "text": "launch se pehle bikta hai",
+     "at": "launch se"
+    }
+   ]
+  },
+  {
+   "heading": "Next drop se pehle save karo",
+   "say": "Apne next drop ka plan chahiye? DM karo AUDIT. Aur isko save karo.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "save karo",
+    "lines": [
+     {
+      "text": "Save this before your next drop",
+      "at": "save karo"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = free brand audit",
+     "at": "AUDIT"
+    }
+   },
+   "subs": [
+    {
+     "text": "Next drop ka plan chahiye?",
+     "at": "Apne"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "Aur isko save karo",
+     "at": "Aur isko"
+    }
+   ]
+  }
+ ]
+}
