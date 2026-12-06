@@ -1,5 +1,5 @@
 {
- "whats_working": "Not a weekly-call day yet (as of 5 Dec, 11:53 UTC metrics). Day 3 (How brands work, B+keywords, 'Save this' + DM AUDIT, one rupee calc) still leads: 1,507 views at 72h, 49 shares, 12 saves, 5.8% eng. Day 1 (Money) 1,121 at 139h; Day 2 655 at 95h (10 saves, 9 shares); Day 4 (Content, 'Comment AUDIT', 21:00) 655 at 44h, 1.5% eng; Day 5 (Inside ThrdAngl, 18:40 manual) weakest at 23h: 279 views, 0 shares, 2 saves, 2.5% eng. Read: concrete rupee maths on a founder's own money problem (Day 1, 3) drives views and shares; behind-the-scenes and content-craft topics (Day 4, 5) get watched (~11-12s avg) but not shared. Keep DM AUDIT as the main CTA with 'Save this' support; no comments yet on any CTA. Keep VO ~120-130 words / 650-760 chars with the payoff number in scene 1-2. For Content / Inside ThrdAngl days, frame the topic as a rupee or time calculation for the founder. Stories get 2-5 views: low priority. Day 6 (Money, rupee maths, A+keywords) tests whether the Money pillar repeats Day 1/3.",
+ "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. DM counts are not visible through Buffer: ask Saksham. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO ~750-800 chars / ~55s; lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees.",
  "posts": [
   {
    "day": 1,
@@ -15,8 +15,8 @@
    "buffer_reel_id": "6b0dae4dc338cfde970dafd6",
    "buffer_story_id": "6b0dae6186c725e82d48e476",
    "metrics": {
-    "as_of_utc": "2026-12-05T11:53",
-    "hours_after_post": 139,
+    "as_of_utc": "2026-12-06T16:46",
+    "hours_after_post": 143.5,
     "views": 1121,
     "reach": 974,
     "likes": 14,
@@ -48,17 +48,17 @@
    "buffer_reel_id": "6b0ea33fce33e0c8b19cbd01",
    "buffer_story_id": "6b0ea340d5b3e86c01657654",
    "metrics": {
-    "as_of_utc": "2026-12-05T11:53",
-    "hours_after_post": 95,
-    "views": 655,
-    "reach": 572,
+    "as_of_utc": "2026-12-06T16:46",
+    "hours_after_post": 124,
+    "views": 658,
+    "reach": 573,
     "likes": 4,
     "comments": 0,
     "saves": 10,
     "shares": 9,
-    "eng_rate_pct": 4.2,
+    "eng_rate_pct": 4.19,
     "avg_watch_s": 8.99,
-    "total_watch_min": 87.86,
+    "total_watch_min": 88.1,
     "story": {
      "views": 5,
      "reach": 0,
@@ -81,17 +81,17 @@
    "buffer_reel_id": "6b0ffaefb7370d9bdffc8dbb",
    "buffer_story_id": "6b0ffaf0b7370d9bdffc8e52",
    "metrics": {
-    "as_of_utc": "2026-12-05T11:53",
-    "hours_after_post": 72,
-    "views": 1507,
-    "reach": 1284,
+    "as_of_utc": "2026-12-06T16:46",
+    "hours_after_post": 101,
+    "views": 1510,
+    "reach": 1286,
     "likes": 12,
     "comments": 0,
-    "saves": 12,
+    "saves": 13,
     "shares": 49,
-    "eng_rate_pct": 5.76,
-    "avg_watch_s": 11.91,
-    "total_watch_min": 263.87,
+    "eng_rate_pct": 5.83,
+    "avg_watch_s": 11.93,
+    "total_watch_min": 264.75,
     "story": {
      "views": 2,
      "reach": 0,
@@ -117,8 +117,8 @@
    "story_ist": "2026-12-03 21:40",
    "commit": "7b20727abb915816b7f55c89b861892e20a5e220",
    "metrics": {
-    "as_of_utc": "2026-12-05T11:53",
-    "hours_after_post": 44,
+    "as_of_utc": "2026-12-06T16:46",
+    "hours_after_post": 75,
     "views": 655,
     "reach": 593,
     "likes": 4,
@@ -126,7 +126,7 @@
     "saves": 3,
     "shares": 1,
     "eng_rate_pct": 1.52,
-    "avg_watch_s": 12.34,
+    "avg_watch_s": 12.32,
     "total_watch_min": 122.33,
     "story": {
      "views": 2,
@@ -152,17 +152,22 @@
    "story_ist": "2026-12-04 19:15",
    "commit": "5ca4b443cf752b332d487004fb74aa120a75bad1",
    "metrics": {
-    "as_of_utc": "2026-12-05T11:53",
-    "hours_after_post": 23,
-    "views": 279,
-    "reach": 244,
+    "as_of_utc": "2026-12-06T16:46",
+    "hours_after_post": 51.5,
+    "views": 282,
+    "reach": 247,
     "likes": 3,
     "comments": 0,
     "saves": 2,
     "shares": 0,
-    "eng_rate_pct": 2.46,
-    "avg_watch_s": 10.93,
-    "total_watch_min": 45.74
+    "eng_rate_pct": 2.43,
+    "avg_watch_s": 10.89,
+    "total_watch_min": 46.48,
+    "story": {
+     "views": 1,
+     "reach": 0,
+     "replies": 0
+    }
    },
    "note": "Run started 18:28 IST (late), so 18:00 slot was missed; ElevenLabs credits 5,650 before VO (model Eleven v4). Promises a Part 2 (12 photos -> 1 month of content), not yet in topics.json. Saksham flagged that the story looked like 'tap to watch the reel' but linked to thrdngl.com/fashion; Day 5 story re-rendered with 'Tap the link to watch the Reel' and its link sticker now points to the live Reel.",
    "instagram_url": "https://www.instagram.com/reel/DghxvxZuS_l/",
@@ -185,9 +190,45 @@
    "story_ist": "2026-12-05 22:35",
    "story_link": "https://thrdngl.com/fashion",
    "commit": "d25c44e4e4c2f18941ff2e7b316dd1485216a7ac",
-   "metrics": {},
+   "metrics": {
+    "as_of_utc": "2026-12-06T16:46",
+    "hours_after_post": 24,
+    "views": 1380,
+    "reach": 1232,
+    "likes": 18,
+    "comments": 0,
+    "saves": 11,
+    "shares": 5,
+    "eng_rate_pct": 2.92,
+    "avg_watch_s": 12.34,
+    "total_watch_min": 256.02,
+    "story": {
+     "views": 4,
+     "reach": 0,
+     "replies": 0
+    }
+   },
    "note": "Run started 21:51 IST (very late), first scheduled for 6 Dec 19:30, then published at 21:59 on 5 Dec on Saksham's request; story moved to 22:35. Rupee maths in scene 1-2 (₹1.5L sales - costs - ads = -₹25,000), break-even ROAS 2x at 50% margin. ElevenLabs credits 4,924 before VO, 4,165 after (Eleven v4). Story says 'Tap the link to work with us' to match its thrdngl.com/fashion link.",
    "instagram_url": "https://www.instagram.com/reel/DgktmSyh4Fp/"
+  },
+  {
+   "day": 7,
+   "slug": "day07-drop-sold-out-30-days",
+   "pillar": "Growth",
+   "hook": "200 pieces. 48 ghante. Sold out. Kaise?",
+   "posted_ist": "2026-12-07 21:00 (scheduled)",
+   "slot": "21:00 on 7 Dec (run started 22:43 on 6 Dec, after the window)",
+   "caption_variant": "B+keywords",
+   "cta": "Save this + DM AUDIT",
+   "vo_chars": 795,
+   "duration_s": 56.9,
+   "buffer_reel_id": "6b1598f8d2f760b73389d603",
+   "buffer_story_id": "6b1598fe584d9bf481df43cc",
+   "story_ist": "2026-12-07 21:40",
+   "story_link": "https://thrdngl.com/fashion",
+   "commit": "6f6cda15cf3de1f2c579c3122691295c52cb4527",
+   "metrics": {},
+   "note": "Run started 22:43 IST on 6 Dec, after the 18:00-21:00 window, so the Reel is scheduled for Day 7's own slot (21:00) on 7 Dec. Growth topic framed as numbers: 200 pieces / 10% waitlist conversion = 2,000 waitlist, then a day 1-30 plan and a stock countdown. ElevenLabs credits 4,165 before VO (Eleven v4, 795 chars)."
   }
  ],
  "runs": [
@@ -214,6 +255,12 @@
    "run_ist": "21:51",
    "result": "Day 6 Reel published 21:59 on Saksham's request (was scheduled 6 Dec 19:30); story 22:35",
    "next": "Day 7 on 2026-12-06 at the 21:00 slot"
+  },
+  {
+   "date": "2026-12-06",
+   "run_ist": "22:43",
+   "result": "Day 7 rendered and scheduled for 7 Dec: Reel 21:00, story 21:40 (run was after today's window). Week 1 review written.",
+   "next": "7 Dec run: Day 7 already occupies 7 Dec, so make no Reel; update metrics only. Day 8 on 2026-12-08 at the 18:00 slot."
   }
  ]
 }

@@ -38,6 +38,7 @@ Always include #clothingbrand #streetwear #content #productionhouse #videography
 
 - The run starts at 15:43 IST. If today's slot has already passed or is less than 30 minutes away when the Reel is ready, use the next slot in the 18:00 to 21:00 window; if all of today's slots are gone, post at 21:00 or the next possible time before 21:00, never outside the window.
 - If today's day already has an entry in `log.json` (made by hand), do not make another Reel today.
+- If a late run scheduled its Reel for the next day, that day is taken: check `list_posts` (status scheduled) and the last `runs[].next` in `log.json`. If a Reel is already scheduled for today, make no new Reel; just update metrics and log the run.
 
 ## Growth loop
 
