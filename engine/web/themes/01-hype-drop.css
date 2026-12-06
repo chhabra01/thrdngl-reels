@@ -94,4 +94,4 @@
 
 /* subtitles */
 .sub{background:var(--paper);color:var(--ink);font-family:'Space Mono','Noto Sans',monospace;font-size:42px;font-weight:700}
-.L-lesson ~ .subs .sub{background:var(--ink);color:var(--lime)}
+#reel[data-layout="lesson"] .sub{background:var(--ink);color:var(--lime)}

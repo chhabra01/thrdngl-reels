@@ -24,6 +24,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .chrome{position:absolute;inset:0;pointer-events:none}
 .handle{position:absolute;left:80px;top:180px;font-size:28px;opacity:.75}
 .counter{position:absolute;right:120px;top:180px;font-size:28px;opacity:.75}
-.src{position:absolute;left:80px;bottom:420px;font-size:24px;opacity:.6}
+.src{position:absolute;left:80px;top:1394px;font-size:24px;opacity:.6}
 .subs{position:absolute;left:0;right:0;top:1440px;height:140px;display:flex;justify-content:center;align-items:flex-start}
 .sub{position:absolute;max-width:860px;text-align:center;font-size:44px;font-weight:700;line-height:1.2;padding:10px 24px;visibility:hidden}
+.L-story .counter{display:none}

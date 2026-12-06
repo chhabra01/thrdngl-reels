@@ -1,0 +1,135 @@
+/* 04 Kinetic Color: solid colour plate per beat, one phrase at a time filling the screen, scale-pop entries, whip-wipes. */
+#reel{background:#111;color:#fff;font-family:'Archivo Variable','Noto Sans',sans-serif;
+  --blue:#2B3BFF;--orange:#FF5A1F;--lime:#C8FF2E;--ink:#111111;--white:#FFFFFF;
+  --pop:cubic-bezier(.2,.9,.25,1.25);--whip:cubic-bezier(.8,0,.2,1);--out:cubic-bezier(.16,1,.3,1)}
+.bg{background:var(--ink)}
+.scene{background:var(--plate,var(--blue))}
+.scene[data-plate=lime],.scene[data-plate=white]{color:var(--ink)}
+.scene .inner{gap:24px}
+.cond,.title,.L-hook .line,.punch,.L-stat .value,.vvalue,.stitle,.L-lesson .line,.dm,.word,.L-story .line,.total .value,.stamp,.vs,.num{
+  font-family:'Archivo Variable','Noto Sans',sans-serif;font-weight:900;font-stretch:62%;text-transform:uppercase;line-height:.84;letter-spacing:-.5px}
+
+/* plates + whip */
+.kn-plate{position:absolute;inset:0;animation:knPlate .26s var(--whip) var(--d) both}
+@keyframes knPlate{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.kn-whip{position:absolute;inset:0;z-index:4;animation:knWhip .3s var(--whip) calc(var(--e) - .3s) both}
+@keyframes knWhip{from{transform:translateX(-118%) skewX(-8deg)}to{transform:translateX(0) skewX(0)}}
+.scene:last-child .kn-whip{display:none}
+
+/* chrome follows the plate */
+.handle{font-weight:800;font-size:28px;letter-spacing:1.5px;text-transform:uppercase;opacity:1;color:#fff}
+.counter{font-weight:800;font-size:28px;letter-spacing:1.5px;opacity:1}
+.L-story .counter{display:none}
+.src{top:1394px;bottom:auto;font-weight:600;font-size:24px;opacity:.85}
+#reel[data-tone=light] .handle,#reel[data-tone=light] .counter,#reel[data-tone=light] .src{color:var(--ink)}
+#reel[data-tone=dark] .counter,#reel[data-tone=dark] .src{color:#fff}
+.L-hook .kicker{background:#fff;color:var(--ink)}
+
+/* entries: scale-pop */
+.el{animation:knPop .38s var(--pop) var(--d) both}
+@keyframes knPop{0%{opacity:0;transform:scale(1.22);filter:blur(10px)}55%{opacity:1;filter:blur(0)}100%{opacity:1;transform:none;filter:none}}
+@keyframes knUp{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes knWipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes knOut{to{opacity:0;visibility:hidden}}
+
+.kicker{align-self:flex-start;font-weight:800;font-size:40px;letter-spacing:1px;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:10px 26px;border-radius:999px}
+.title{font-size:150px}
+#reel em{font-style:normal}
+
+/* ---------- hook: one phrase per beat ---------- */
+.L-hook .inner{justify-content:flex-start}
+.L-hook .lines{position:absolute;left:0;right:0;top:120px;bottom:0}
+.L-hook .line,.L-hook .punch{position:absolute;left:0;right:0;top:0;bottom:0;margin:auto 0;height:fit-content;font-size:300px;line-height:.84}
+.L-hook .punch{top:120px}
+.kn-exit{animation:knPop .38s var(--pop) var(--d) both,knOut .01s linear var(--x) forwards}
+.L-hook .line em{color:var(--lime)}
+
+/* ---------- list: pills + giant remainder ---------- */
+.L-list .title{font-family:'Archivo Variable','Noto Sans',sans-serif;font-stretch:100%;font-size:52px;font-weight:800;line-height:1.05;color:var(--ink)}
+.L-list .card{display:flex;flex-direction:column;gap:40px}
+.L-list .rows{flex-direction:row;flex-wrap:wrap;gap:16px}
+.row{display:inline-flex;gap:14px;align-items:baseline;background:var(--ink);color:#fff;font-weight:800;font-size:40px;text-transform:uppercase;
+  padding:16px 30px;border-radius:999px}
+.row .value{font-variant-numeric:tabular-nums}
+.row.accent{background:#fff;color:var(--ink)}
+.total{flex-direction:column;align-items:flex-start;gap:6px}
+.total .label{font-weight:800;font-size:46px;text-transform:uppercase;color:var(--ink)}
+.total .value{display:block;width:100%;color:#fff;font-size:300px;line-height:.86}
+.L-list .total{animation:knSlam .42s var(--pop) var(--d) both}
+@keyframes knSlam{0%{opacity:0;transform:scale(1.5) translateY(-30px);filter:blur(12px)}60%{opacity:1;transform:scale(.97);filter:none}100%{opacity:1;transform:none}}
+.stamp{align-self:flex-start;background:var(--ink);color:var(--lime);font-size:120px;padding:18px 40px 10px;border-radius:24px;
+  animation:knStamp .4s var(--pop) var(--d) both}
+@keyframes knStamp{0%{opacity:0;transform:scale(2) rotate(-12deg)}60%{opacity:1;transform:scale(.94) rotate(-4deg)}100%{opacity:1;transform:rotate(-5deg)}}
+
+/* ---------- stat ---------- */
+.L-stat .kicker{background:#fff;color:var(--blue)}
+.L-stat .value{display:block;width:100%;color:#fff;font-size:520px;line-height:.82;letter-spacing:-4px;font-variant-numeric:tabular-nums}
+.L-stat .label{font-weight:800;font-size:56px;line-height:1.15;color:#fff}
+.L-stat .pills{margin-top:10px}
+.pill{font-weight:800;font-size:40px;text-transform:uppercase;padding:16px 30px;border-radius:999px;background:var(--lime);color:var(--ink)}
+.pill:nth-child(2n){background:transparent;color:#fff;box-shadow:inset 0 0 0 5px #fff}
+.pill.accent{background:var(--orange);color:#fff;box-shadow:none}
+
+/* ---------- versus ---------- */
+.L-versus .title{color:#fff;font-size:140px}
+.L-versus .cards{gap:28px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.vcard{border-radius:36px;padding:44px 36px 48px;display:flex;flex-direction:column;gap:12px;min-height:520px;justify-content:flex-end;background:var(--orange);color:#fff}
+.vcard.left{padding-right:92px}.vcard.right{padding-left:92px;background:#fff;color:var(--ink)}
+.vcard.accent{background:var(--lime);color:var(--ink)}
+.vtitle{font-weight:800;font-size:36px;text-transform:uppercase;line-height:1.1}
+.vvalue{font-size:250px;line-height:.84}
+.vsub{font-weight:700;font-size:32px;line-height:1.2;opacity:.85}
+.L-versus .vs{width:150px;height:150px;border-radius:50%;background:var(--blue);color:#fff;font-size:72px;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 0 12px var(--ink);padding-top:6px;animation:knVs .4s var(--pop) var(--d) both}
+@keyframes knVs{from{opacity:0;transform:translate(-50%,-50%) scale(2.4) rotate(-40deg)}to{opacity:1;transform:translate(-50%,-50%) rotate(-8deg)}}
+.L-versus .result{align-self:stretch;background:var(--blue);color:#fff;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:104px;line-height:.9;
+  padding:30px 40px 24px;border-radius:28px;animation:knWipe .34s var(--whip) var(--d) both}
+
+/* ---------- steps ---------- */
+.L-steps .title{color:var(--ink);font-size:140px;margin-bottom:20px}
+.L-steps .steps{gap:40px}
+.step{grid-template-columns:140px 1fr;gap:34px}
+.num{width:140px;height:140px;border-radius:50%;background:var(--blue);color:#fff;font-size:96px;display:flex;align-items:center;justify-content:center;padding-top:8px}
+.step.accent .num,.step:last-child .num{background:var(--orange)}
+.stitle{font-size:104px;color:var(--ink)}
+.ssub{font-weight:700;font-size:34px;color:#5A5A5A;margin-top:12px;line-height:1.2}
+.step{animation:knStep .4s var(--out) var(--d) both}
+@keyframes knStep{from{opacity:0;transform:translateX(-120px)}to{opacity:1;transform:none}}
+
+/* ---------- lesson: cross what's wrong, tick what's right ---------- */
+.L-lesson .kicker{background:var(--blue);color:#fff}
+.L-lesson .lines{gap:22px}
+.L-lesson .line{font-size:200px;color:var(--ink);line-height:.86}
+.L-lesson .line em{color:var(--blue)}
+.kn-mark{display:inline-block;width:.42em;height:.42em;margin-right:.14em;vertical-align:.06em}
+.kn-no{text-decoration:line-through transparent;text-decoration-thickness:.09em;
+  animation:knPop .38s var(--pop) var(--d) both,knStrike .3s var(--out) var(--x) forwards}
+@keyframes knStrike{to{color:#C9C9C9;text-decoration-color:var(--orange)}}
+.kn-no em{color:inherit}
+.kn-yes{animation:knPop .38s var(--pop) var(--d) both,knJump .5s ease-in-out calc(var(--d) + .4s) 2}
+@keyframes knJump{0%,100%{transform:none}50%{transform:translateY(-22px)}}
+.note{align-self:flex-start;margin-top:30px;background:var(--lime);color:var(--ink);font-weight:800;font-size:46px;line-height:1.25;padding:28px 34px;border-radius:20px;
+  animation:knWipe .34s var(--whip) var(--d) both}
+
+/* ---------- cta ---------- */
+.L-cta .inner{gap:16px}
+.L-cta .kicker{background:var(--ink);color:#fff}
+.dm{display:block;width:100%;color:var(--ink);font-size:500px;line-height:.8;margin-top:10px}
+.word{display:block;width:100%;color:var(--blue);font-size:320px;line-height:.86}
+.offer{font-weight:800;font-size:62px;line-height:1.15;color:var(--ink);margin-top:20px}
+.follow{margin-top:40px;background:var(--ink);color:#fff;text-align:center;font-weight:800;font-size:42px;text-transform:uppercase;padding:30px;border-radius:999px;
+  animation:knWipe .34s var(--whip) var(--d) both}
+
+/* ---------- story ---------- */
+.L-story .inner{justify-content:center;gap:30px}
+.L-story .line{color:#fff;font-size:220px;line-height:.86}
+.L-story .line em{color:var(--lime)}
+.L-story .lines{gap:10px}
+.tap{align-self:center;margin-top:70px;background:#fff;color:var(--ink);font-weight:800;font-size:46px;text-transform:uppercase;padding:30px 60px;border-radius:999px}
+
+/* ---------- subtitles ---------- */
+.sub{background:var(--ink);color:#fff;font-family:'Archivo Variable','Noto Sans',sans-serif;font-weight:800;font-size:44px;line-height:1.2;padding:12px 28px;border-radius:16px}
+.sub em{color:var(--lime)}
+
+/* layout measuring pass (theme JS) */
+.fit-measure,.fit-measure *{transform:none!important}

@@ -1,62 +1,51 @@
-# Reel spec format
+# Reel spec format (v2, HTML engine, from Day 8)
 
-A day's Reel is one JSON file in `specs/`, rendered with:
+A day's Reel is one JSON file in `specs/`, rendered by the HTML engine in one of 10 themes:
 
 ```
-bash engine/setup.sh
-cd engine && python3 reel.py ../specs/dayNN.json ../specs/dayNN.mp3 /tmp/out_dayNN
+bash engine/setup.sh                      # once per session (Whisper model for VO sync)
+cd engine
+python3 web.py ../specs/dayNN.json ../specs/dayNN.mp3 /tmp/outNN --stills    # contact sheet: /tmp/outNN/sheet.png
+python3 web.py ../specs/dayNN.json ../specs/dayNN.mp3 /tmp/outNN             # full MP4 (~1 min per 30 s)
+python3 web.py ../specs/dayNN.json - /tmp/outNN --story ../reels/dayNN-story.png
 ```
 
-Add `--preview` to write one PNG per scene instead of rendering.
+The theme comes from the spec's `theme` field (or `--theme`). Themes live in `engine/web/themes/` (`NN-name.css/.js/.json`):
+01-hype-drop, 02-hisaab-receipt, 03-editorial, 04-kinetic-color, 05-studio-tag, 06-noir-luxe, 07-liquid-chrome, 08-aurora-glass, 09-split-flap, 10-runway-film.
+`web/test/test-web.json` (with `specs/day06.mp3`) is a test spec that uses every layout.
+The old cairo engine (`reel.py`, spec v1 in `specs/day01-07.json`) is kept as a fallback only.
 
 ## Top level
 
 | key | meaning |
 | --- | --- |
 | day, slug, topic | day number, file name for the MP4, topic line |
-| subtitles | true to burn in subtitles (keep true) |
+| theme | theme id, e.g. `"03-editorial"` |
 | scenes | 4 to 5 scenes, 20 to 30 s of VO in total (hard max 30 s, Saksham, 6 Dec) |
+| story | `{"kicker": "NAYA REEL", "lines": ["₹1L ads.", "₹1.5L sales.", "*Profit?*"], "cta": "Tap the link"}` for the story PNG; cta must match where the story link points |
 
 ## Scene
 
-| key | meaning |
-| --- | --- |
-| heading | yellow-highlighted heading, max ~45 characters. Scene 1 heading = the hook, shown from frame 1 |
-| say | the VO for this scene, Hinglish in Roman script. Write ALL numbers as spoken words ("chaudah sau ninyaanve"), never digits |
-| subs | subtitle lines: [{"text": "Yeh tee ₹1,499 ki bikti hai", "at": "Yeh tee"}]. Use ₹ and digits here. One line per phrase, max ~32 characters |
-| layout | one of the layouts below |
-| params | layout parameters |
-| source | small grey line at the bottom, e.g. "Sample numbers for illustration" (use whenever numbers are illustrative) |
-| figure | optional stick figure: {"label": "BRAND", "color": "orange"/"ink", "poses": [[anchor, pose]], "bubbles": [{"text", "at", "until"}]} . Poses: idle, think, shock, point, cheer, hold, facepalm, wave, present |
-| no_figure | true to hide the figure |
+Every scene has `layout`, `say` (VO, Hinglish in Roman script, ALL numbers as spoken words), `subs` (subtitle lines `[{"text", "at"}]`, ₹ and digits, max ~32 characters each), and optional `source` (small grey line, use whenever numbers are illustrative). The rest depends on the layout. Any text item is `{"text": "...", "at": "<anchor>"}`; `"accent": true` highlights it; `*word*` inside text is styled as the theme's accent.
+
+| layout | fields | use for |
+| --- | --- | --- |
+| hook | kicker, lines [items], punch {text, at} | scene 1, the hook, shown from frame 1 (anchor the first line at 0.1) |
+| list | title, rows [{label, value, at, accent?}], total {label, value, at}, stamp {text, at} | money breakdowns |
+| stat | kicker, value {text, at, count?: {from, to, prefix, suffix, decimals}}, label, pills [items] | one big number |
+| versus | title, left {title, value, sub, at}, right {…, accent}, result {text, at} | A vs B |
+| steps | title, steps [{title, sub, at}] (max 4) | processes |
+| lesson | kicker, lines [items], note {text, at} | the one-line lesson |
+| cta | kicker, dm {text: "DM", at}, word {text: "AUDIT", at}, offer {text, at}, follow {text, at} | last scene, always |
 
 ## Anchors ("at")
 
-Every `at` is a phrase copied exactly from that scene's `say` (case-insensitive), optionally with an offset like `"Total+0.3"`, or a number of seconds from scene start. The engine finds when that phrase is spoken and pops the element in on that word.
-
-## Layouts
-
-- **phone**: product post on a phone. params: price, product, phone_at, price_at, pills [{text, at, color}]. Good for hooks.
-- **receipt**: cost card. params: title, card_at, rows [{label, value, at}], total {value, at, color}, note {text, at}.
-- **icons**: up to 4 rows of icon + pill. params: items [{icon, text, at, color}], highlight {text, at, color}. Icons: box, card, ad, reel, tee, phone, calendar, camera, chart, bank, people, clock, megaphone, money, store.
-- **equation**: price minus costs into a coin that counts down. params: start {label, value, at}, coin_at, minus [{label, value, at}] (max 5), result {at, display, small}, note {text, at}.
-- **bars**: bar chart on the ground line. params: bars [{label, value, show, color}] (max 6), grow_at, highlight {index, text, at, color}.
-- **compare**: two ad tiles A vs B. params: a {label, style: boring|hook, at, price {text, at}}, b {label, style, at, tag {text, at}, old {text, at}, new {text, at}}, result {text, at}.
-- **boxes**: 10 parcels, some fly back. params: n, bad [indices], boxes_at, lift_at, top {text, at}, labels [{text, at}], bottom {text, at, color}.
-- **checklist**: up to 5 cards with a tick or cross. params: items [{text, at, kind: check|x}]. Good for mistakes and tips.
-- **steps**: vertical timeline, up to 5 steps. params: steps [{title, sub, at, num, color}]. Good for processes.
-- **sticky**: yellow sticky note. params: at, lines [{text, at}]. Good for the one-line lesson.
-- **versus**: two cards with a VS badge. params: left/right {title, value, sub, at, color}, result {text, at, color}.
-- **stat**: one big counting number in a coin. params: at, from, to, prefix, suffix, rupee (bool), count_dur, label, pills [{text, at, color}].
-- **cta**: closing scene. params: follow_at, follow (default "Follow @thrdngl.explains"), lines [{text, at}], dm {text, at}.
-
-Colors: white, red, green, orange, yellow, purple, blue.
+Every `at` is a phrase copied exactly from that scene's `say` (case-insensitive), optionally with an offset like `"Total+0.3"`, or a number of seconds from scene start. The engine finds when that phrase is spoken and animates the element in on that word. Check stderr for "anchor not found".
 
 ## Writing rules
 
-- Hook in the first sentence. Pattern-break: a number, a surprising claim, or a question the viewer wants answered.
-- 55 to 75 words of VO total (about 350 to 450 characters). One idea per scene, short sentences, payoff number in the first 5 seconds. Hinglish the way founders actually talk.
-- Every scene should show something moving on the key word. 2 to 4 anchored elements per scene.
+- Hook in the first sentence with the payoff number in the first 5 seconds. Pattern-break: a number, a surprising claim, or a question.
+- 55 to 75 words of VO total (about 350 to 450 characters). One idea per scene, short sentences. Hinglish the way founders actually talk.
+- 2 to 4 anchored elements per scene; leave at least 0.8 s between the last element of a scene and the next scene.
 - Never name real clients. Mark illustrative numbers with `source`.
-- Last scene is always `cta`, with the DM "AUDIT" line, unless the topic's CTA says otherwise. From Day 8 the offer is concrete: VO like "DM karo AUDIT, chaubees ghante mein tumhare page ke teen fixes bhejenge." and dm pill `DM "AUDIT" = 3 fixes in 24 hrs`.
-- See `specs/day01.json` for a complete example.
+- Last scene is always `cta`: VO like "DM karo AUDIT, chaubees ghante mein tumhare page ke teen fixes bhejenge.", offer text `3 fixes for your page. In 24 hours.`

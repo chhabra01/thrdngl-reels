@@ -146,6 +146,7 @@
       const on = t >= sc.s && (t < sc.e || k === D.scenes.length - 1);
       n.style.visibility = on ? 'visible' : 'hidden';
       n.classList.toggle('on', on);
+      if (on) document.getElementById('reel').dataset.layout = sc.layout;
     });
     subsEl.forEach((n) => { const s = n._s; n.style.visibility = (t >= s.d && t < s.e) ? 'visible' : 'hidden'; });
     counters.forEach((c) => {
