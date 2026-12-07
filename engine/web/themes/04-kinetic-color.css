@@ -53,7 +53,7 @@
 .row .value{font-variant-numeric:tabular-nums}
 .row.accent{background:#fff;color:var(--ink)}
 .total{flex-direction:column;align-items:flex-start;gap:6px}
-.total .label{font-weight:800;font-size:46px;text-transform:uppercase;color:var(--ink)}
+.total .label{font-weight:800;font-size:46px;text-transform:uppercase;color:var(--lime)}
 .total .value{display:block;width:100%;color:#fff;font-size:300px;line-height:.86}
 .L-list .total{animation:knSlam .42s var(--pop) var(--d) both}
 @keyframes knSlam{0%{opacity:0;transform:scale(1.5) translateY(-30px);filter:blur(12px)}60%{opacity:1;transform:scale(.97);filter:none}100%{opacity:1;transform:none}}
