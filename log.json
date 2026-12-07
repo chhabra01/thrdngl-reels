@@ -1,5 +1,5 @@
 {
- "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. Saksham confirmed 0 AUDIT DMs as of 6 Dec, so no lead yet from any CTA. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO 350-450 chars / max 30s (Saksham, 6 Dec; avg watch is only 9-13s); lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees. CTA CHANGE (6 Dec, Saksham approved): from Day 8 the offer is 'DM \"AUDIT\" and we'll send 3 fixes for your page within 24 hours' in the last scene, the caption and the Reel's first comment. Track DMs against it. THEME TEST (7 Dec, Saksham): from Day 8 Reels use the new HTML engine (engine/web.py) and rotate the 10 approved themes one per day (Day 8 = 01-hype-drop … Day 17 = 10-runway-film); log the theme per post and rank them after Day 17.",
+ "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. Saksham confirmed 0 AUDIT DMs as of 6 Dec, so no lead yet from any CTA. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO 350-450 chars / max 30s (Saksham, 6 Dec; avg watch is only 9-13s); lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees. CTA CHANGE (6 Dec, Saksham approved): from Day 8 the offer is 'DM \"AUDIT\" and we'll send 3 fixes for your page within 24 hours' in the last scene, the caption and the Reel's first comment. Track DMs against it. THEME TEST (7 Dec, Saksham): from Day 8 Reels use the new HTML engine (engine/web.py) and rotate the 10 approved themes one per day (Day 8 = 01-hype-drop … Day 17 = 10-runway-film); log the theme per post and rank them after Day 17. 7 Dec: Saksham did not like 01 Hype Drop; Day 8 posted twice (05 Hanging Tag 20:15, 04 Bold Blue 21:00), both in Inter Tight: a clean theme A/B on the same script. He wants a Helvetica-style font and a premium look; keep all 10 themes in the test.",
  "posts": [
   {
    "day": 1,
@@ -233,9 +233,31 @@
   },
   {
    "day": 8,
-   "slug": "day08-discount-profit",
+   "slug": "day08-discount-profit-tag",
    "pillar": "Mistakes",
-   "theme": "01-hype-drop",
+   "theme": "05-studio-tag (Hanging Tag, Inter Tight)",
+   "engine": "web",
+   "hook": "20% discount. Profit −40%.",
+   "posted_ist": "2026-12-07 20:15 (scheduled)",
+   "slot": "20:15 (extra post on request)",
+   "caption_variant": "B+keywords",
+   "cta": "DM AUDIT, 3 fixes in 24 hrs + Save this",
+   "vo_chars": 444,
+   "duration_s": 31.1,
+   "buffer_reel_id": "6b16bfb1784f31f9487d780e",
+   "buffer_story_id": null,
+   "story_ist": null,
+   "story_link": null,
+   "commit": "1314daf7e7bce5a73b38919827fba5d69149aab4",
+   "metrics": {},
+   "note": "Same script and VO as the Bold Blue post (A/B of theme on one topic, on Saksham's request). No separate story.",
+   "story_theme": null
+  },
+  {
+   "day": 8,
+   "slug": "day08-discount-profit-blue",
+   "pillar": "Mistakes",
+   "theme": "04-kinetic-color (Bold Blue, Inter Tight)",
    "engine": "web",
    "hook": "20% discount. Profit −40%.",
    "posted_ist": "2026-12-07 21:00 (scheduled)",
@@ -248,9 +270,10 @@
    "buffer_story_id": "6b16bd8b3eda5ce7611431d2",
    "story_ist": "2026-12-07 21:40",
    "story_link": "https://thrdngl.com/fashion",
-   "commit": "0f83b469dbbb9c1b1b6c9452b0ce75dc84d08fb7",
+   "commit": "1314daf7e7bce5a73b38919827fba5d69149aab4",
    "metrics": {},
-   "note": "First Reel on the HTML engine (theme 01) and first at the 30s cap. Rupee maths: ₹1,499 tee, ₹750 profit, 20% off = ₹300, ₹450 left (−40%), +67% orders for same profit. ElevenLabs credits 3,370 before VO. The 15:43 run could not reach the Mac or Chrome; finished in chat once the Mac was back. Buffer refused the first comment (paid plan only)."
+   "note": "First Reel on the HTML engine (theme 01) and first at the 30s cap. Rupee maths: ₹1,499 tee, ₹750 profit, 20% off = ₹300, ₹450 left (−40%), +67% orders for same profit. ElevenLabs credits 3,370 before VO. The 15:43 run could not reach the Mac or Chrome; finished in chat once the Mac was back. Buffer refused the first comment (paid plan only). Saksham disliked 01 Hype Drop, so it was not posted; he asked to post Day 8 in both Hanging Tag (05) and Bold Blue (04), with a Helvetica-style font (Inter Tight). This entry is the Bold Blue post.",
+   "story_theme": "04-kinetic-color"
   }
  ],
  "runs": [
@@ -287,7 +310,7 @@
   {
    "date": "2026-12-07",
    "run_ist": "14:58 / 19:31",
-   "result": "14:58: Mac and Chrome unreachable, spec and story prepared. 19:31: Mac back, Day 8 rendered and scheduled: Reel 21:00, story 21:40.",
+   "result": "14:58: Mac and Chrome unreachable, spec and story prepared. 19:31: Mac back, Day 8 rendered and scheduled: Reel 21:00, story 21:40. Then re-rendered on request: Hype Drop dropped; Hanging Tag Reel 20:15 + Bold Blue Reel 21:00, story 21:40 (Bold Blue).",
    "next": "Day 9 on 2026-12-08 at the 19:30 slot, theme 02-hisaab-receipt"
   }
  ]
