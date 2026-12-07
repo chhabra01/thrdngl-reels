@@ -230,6 +230,27 @@
    "metrics": {},
    "note": "Run started 22:43 IST on 6 Dec, after the window; first scheduled for 7 Dec 21:00, then published at 22:50 on 6 Dec on Saksham's request; story moved to 23:25. Growth topic framed as numbers: 200 pieces / 10% waitlist conversion = 2,000 waitlist, then a day 1-30 plan and a stock countdown. ElevenLabs credits 4,165 before VO (Eleven v4, 795 chars).",
    "instagram_url": "https://www.instagram.com/reel/DgnYH2Wufl9/"
+  },
+  {
+   "day": 8,
+   "slug": "day08-discount-profit",
+   "pillar": "Mistakes",
+   "theme": "01-hype-drop",
+   "engine": "web",
+   "hook": "20% discount. Profit −40%.",
+   "posted_ist": "2026-12-07 21:00 (scheduled)",
+   "slot": "21:00 (18:00 and 19:30 missed: Mac offline until ~19:30)",
+   "caption_variant": "A+keywords",
+   "cta": "DM AUDIT, 3 fixes in 24 hrs",
+   "vo_chars": 444,
+   "duration_s": 31.1,
+   "buffer_reel_id": "6b16bd952c080d45f814318d",
+   "buffer_story_id": "6b16bd8b3eda5ce7611431d2",
+   "story_ist": "2026-12-07 21:40",
+   "story_link": "https://thrdngl.com/fashion",
+   "commit": "0f83b469dbbb9c1b1b6c9452b0ce75dc84d08fb7",
+   "metrics": {},
+   "note": "First Reel on the HTML engine (theme 01) and first at the 30s cap. Rupee maths: ₹1,499 tee, ₹750 profit, 20% off = ₹300, ₹450 left (−40%), +67% orders for same profit. ElevenLabs credits 3,370 before VO. The 15:43 run could not reach the Mac or Chrome; finished in chat once the Mac was back. Buffer refused the first comment (paid plan only)."
   }
  ],
  "runs": [
@@ -262,6 +283,12 @@
    "run_ist": "22:43",
    "result": "Day 7 Reel published 22:50 on Saksham's request (was scheduled 7 Dec 21:00); story 23:25. Week 1 review written. 0 AUDIT DMs so far.",
    "next": "Day 8 on 2026-12-07 at the 18:00 slot, theme 01-hype-drop, max 30 s"
+  },
+  {
+   "date": "2026-12-07",
+   "run_ist": "14:58 / 19:31",
+   "result": "14:58: Mac and Chrome unreachable, spec and story prepared. 19:31: Mac back, Day 8 rendered and scheduled: Reel 21:00, story 21:40.",
+   "next": "Day 9 on 2026-12-08 at the 19:30 slot, theme 02-hisaab-receipt"
   }
  ]
 }
