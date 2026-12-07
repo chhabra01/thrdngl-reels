@@ -45,11 +45,11 @@
 .total{margin-top:26px;font-family:'Anton','Noto Sans',sans-serif;font-size:96px;text-transform:uppercase;animation-name:hdPunch2}
 .total .value{color:var(--red)}
 @keyframes hdPunch2{0%{opacity:0;transform:scale(1.5)}60%{opacity:1;transform:scale(.96)}100%{opacity:1;transform:none}}
-.stamp{position:absolute;right:10px;bottom:-60px;font-family:'Anton',sans-serif;font-size:130px;line-height:1;color:var(--ink);background:var(--red);padding:16px 40px;border:10px solid var(--ink);box-shadow:22px 22px 0 var(--lime);animation:hdSlam .45s var(--snap) var(--d) both}
+.stamp{position:relative;align-self:flex-end;margin:20px 20px 0 0;font-family:'Anton',sans-serif;font-size:130px;line-height:1;color:var(--ink);background:var(--red);padding:16px 40px;border:10px solid var(--ink);box-shadow:22px 22px 0 var(--lime);animation:hdSlam .45s var(--snap) var(--d) both}
 @keyframes hdSlam{0%{opacity:0;transform:scale(2.6) rotate(14deg)}60%{opacity:1;transform:scale(.9) rotate(-8deg)}100%{opacity:1;transform:rotate(-6deg)}}
 
 /* stat */
-.L-stat .value{font-family:'Anton','Noto Sans',sans-serif;font-size:420px;line-height:.9;color:var(--lime);animation-name:hdPunch2}
+.L-stat .value{font-family:'Anton','Noto Sans',sans-serif;font-size:330px;line-height:.9;color:var(--lime);animation-name:hdPunch2}
 .L-stat .label{font-size:52px;font-weight:700}
 .pill{font-weight:700;font-size:40px;padding:14px 30px;border:4px solid var(--lime);color:var(--lime);border-radius:999px}
 .pill:nth-child(2n){background:var(--lime);color:var(--ink)}
