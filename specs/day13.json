@@ -2,7 +2,7 @@
  "day": 13,
  "slug": "day13-1000-visitors-10-orders",
  "topic": "Website pe 1,000 log aaye, 10 ne khareeda. Baaki 990 kahan gaye?",
- "theme": "02-hisaab-receipt",
+ "theme": "09-split-flap",
  "scenes": [
   {
    "layout": "hook",

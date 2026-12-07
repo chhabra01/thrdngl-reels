@@ -2,7 +2,7 @@
  "day": 10,
  "slug": "day10-reels-flop",
  "topic": "Reels flop? 3 galtiyan jo zyaadatar clothing brands karte hain",
- "theme": "03-editorial",
+ "theme": "09-split-flap",
  "scenes": [
   {
    "layout": "hook",
@@ -14,13 +14,17 @@
    },
    "lines": [
     {
-     "text": "100 log reel kholte hain.",
+     "text": "100 log.",
      "at": 0.1
+    },
+    {
+     "text": "2 second.",
+     "at": "Do second"
     }
    ],
    "punch": {
-    "text": "2 second mein 80 gaye.",
-    "at": "Do second"
+    "text": "80 gaye.",
+    "at": "assi"
    },
    "subs": [
     {
