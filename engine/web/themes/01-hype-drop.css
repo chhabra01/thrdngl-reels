@@ -95,3 +95,5 @@
 /* subtitles */
 .sub{background:var(--paper);color:var(--ink);font-family:'Space Mono','Noto Sans',monospace;font-size:42px;font-weight:700}
 #reel[data-layout="lesson"] .sub{background:var(--ink);color:var(--lime)}
+.L-story .kicker{display:none}
+.L-story .tape{top:260px}.L-story .inner{padding-top:160px}

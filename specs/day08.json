@@ -1,0 +1,84 @@
+{
+ "day": 8,
+ "slug": "day08-discount-profit",
+ "topic": "Discount dena band karo. Yeh karo.",
+ "theme": "01-hype-drop",
+ "scenes": [
+  {
+   "layout": "hook",
+   "say": "Bees percent discount diya. Aur profit chaalees percent gir gaya.",
+   "source": "Sample numbers for illustration",
+   "kicker": {"text": "DISCOUNT KA HISAAB", "at": 0.05},
+   "lines": [
+    {"text": "20% discount.", "at": 0.1},
+    {"text": "Profit gaya", "at": "Aur profit", "accent": true}
+   ],
+   "punch": {"text": "−40%", "at": "chaalees"},
+   "subs": [
+    {"text": "20% discount diya", "at": "Bees"},
+    {"text": "Profit 40% gir gaya", "at": "Aur profit"}
+   ]
+  },
+  {
+   "layout": "list",
+   "say": "Tee chaudah sau ninyaanve ki. Bachat saade saat sau. Bees percent off, matlab teen sau kam. Ab bachte sirf saade chaar sau.",
+   "source": "Sample numbers for illustration",
+   "title": {"text": "Ek tee ka hisaab", "at": 0.1},
+   "rows": [
+    {"label": "Price", "value": "₹1,499", "at": "chaudah sau"},
+    {"label": "Profit", "value": "₹750", "at": "saade saat", "accent": true},
+    {"label": "20% off", "value": "−₹300", "at": "teen sau"}
+   ],
+   "total": {"label": "Ab bacha", "value": "₹450", "at": "sirf"},
+   "stamp": {"text": "−40%", "at": "sirf+0.5"},
+   "subs": [
+    {"text": "Tee ₹1,499 ki", "at": "Tee"},
+    {"text": "Bachat ₹750", "at": "Bachat"},
+    {"text": "20% off = ₹300 kam", "at": "Bees percent"},
+    {"text": "Ab bachte sirf ₹450", "at": "Ab bachte"}
+   ]
+  },
+  {
+   "layout": "stat",
+   "say": "Utna hi kamaane ke liye ab sarsath percent zyada orders chahiye.",
+   "kicker": {"text": "Same profit ke liye", "at": 0.05},
+   "value": {"text": "+67%", "at": "Utna", "count": {"from": 0, "to": 67, "prefix": "+", "suffix": "%"}},
+   "label": {"text": "zyada orders chahiye", "at": "zyada orders"},
+   "subs": [
+    {"text": "Utna hi kamaane ke liye", "at": "Utna"},
+    {"text": "67% zyada orders chahiye", "at": "sarsath"}
+   ]
+  },
+  {
+   "layout": "steps",
+   "say": "Discount ki jagah: free gift do, early access do, ya do pieces pe free shipping.",
+   "title": {"text": "Discount ki jagah", "at": 0.05},
+   "steps": [
+    {"title": "Free gift", "sub": "sticker, tote, thank-you card", "at": "free gift"},
+    {"title": "Early access", "sub": "waitlist walon ko pehle", "at": "early access"},
+    {"title": "Free shipping", "sub": "2 pieces pe", "at": "do pieces"}
+   ],
+   "subs": [
+    {"text": "Discount ki jagah:", "at": "Discount"},
+    {"text": "Free gift do", "at": "free gift"},
+    {"text": "Early access do", "at": "early access"},
+    {"text": "2 pieces pe free shipping", "at": "do pieces"}
+   ]
+  },
+  {
+   "layout": "cta",
+   "say": "Apna asli margin jaanna hai? DM karo AUDIT. Chaubees ghante mein tumhare page ke teen fixes.",
+   "kicker": {"text": "Apna asli margin jaano", "at": 0.05},
+   "dm": {"text": "DM", "at": "DM karo"},
+   "word": {"text": "AUDIT", "at": "AUDIT"},
+   "offer": {"text": "3 fixes for your page. In 24 hours.", "at": "Chaubees"},
+   "follow": {"text": "Follow @thrdngl.explains", "at": "teen fixes"},
+   "subs": [
+    {"text": "Apna asli margin jaanna hai?", "at": "Apna"},
+    {"text": "DM \"AUDIT\"", "at": "DM karo"},
+    {"text": "24 hrs mein 3 page fixes", "at": "Chaubees"}
+   ]
+  }
+ ],
+ "story": {"kicker": "NAYA REEL", "lines": ["20% discount.", "*Profit −40%?*"], "cta": "Tap the link"}
+}
