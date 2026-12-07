@@ -18,7 +18,8 @@ def load(path):
     if not os.path.exists(path):
         return None
     if not path.endswith(".wav"):
-        tmp = path + ".48k.wav"
+        import tempfile, hashlib
+        tmp = os.path.join(tempfile.gettempdir(), "kitmix_" + hashlib.md5(os.path.abspath(path).encode()).hexdigest() + ".wav")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-ac", "2", "-ar", str(SR), tmp], check=True)
         path = tmp
     w = wave.open(path)
