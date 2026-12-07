@@ -63,6 +63,14 @@ def env_follow(x, attack=0.01, release=0.35):
 
 
 def mix(kit, vo_path, starts, events, total, out_wav, impacts=()):
+    import json
+    cfg = {}
+    if os.path.exists(os.path.join(kit, "kit.json")):
+        cfg = json.load(open(os.path.join(kit, "kit.json")))
+    roles = {r: ([v] if isinstance(v, str) else v) for r, v in ROLE_SOUND.items()}
+    roles.update(cfg.get("roles", {}))
+    gains = {**GAIN, **cfg.get("gain", {})}
+    maxl = {**MAXLEN, **cfg.get("maxlen", {})}
     n = int((total + 0.4) * SR)
     vo = load(vo_path)
     music = np.zeros((n, 2), np.float32)
@@ -87,29 +95,33 @@ def mix(kit, vo_path, starts, events, total, out_wav, impacts=()):
                 t += len(B)
             f = int(0.03 * SR)
             music[i - f:i + f] *= np.concatenate([np.linspace(1, .3, f), np.linspace(.3, 1, f)])[:, None]
+    fi = cfg.get("fade_in")
+    if fi:
+        k = int(fi * SR); music[:k] *= np.linspace(0, 1, k)[:, None]
+    fo = int(1.2 * SR); e = min(n, int(total * SR))
+    music[max(0, e - fo):e] *= np.linspace(1, 0.15, e - max(0, e - fo))[:, None]
     # intro: filtered/quiet until the first impact, then the drop hits
-    if impacts:
+    if impacts and cfg.get("drop", True):
         first = impacts[0]
         k = int(first * SR)
         g = np.ones(n, np.float32); g[:k] = 0.45
         music *= g[:, None]
     # tape-stop style gap right before the CTA impact (last scene start)
-    if len(starts) > 1:
+    if len(starts) > 1 and cfg.get("stopgap", True):
         c = int(starts[-1] * SR); gap = int(0.28 * SR)
         music[max(0, c - gap):c] *= 0.08
     fx = np.zeros((n, 2), np.float32)
-    snd = {k: find(kit, k) for k in set(ROLE_SOUND.values()) | {"riser"}}
+    names = {x for v in roles.values() for x in v} | {"riser"}
+    snd = {k: find(kit, k) for k in names}
     last = {}
     for t, role in sorted(events):
-        s = ROLE_SOUND.get(role)
-        if not s or snd.get(s) is None:
-            continue
-        if t - last.get(s, -9) < 0.12:
-            continue
-        last[s] = t
-        lead = 0.12 if s == "whoosh" else 0.0
-        place(fx, snd[s], t - lead, GAIN.get(s, .5), MAXLEN.get(s))
-    if snd.get("riser") is not None and len(starts) > 1:
+        for s in roles.get(role, []):
+            if snd.get(s) is None or t - last.get(s, -9) < 0.12:
+                continue
+            last[s] = t
+            lead = 0.12 if s == "whoosh" else 0.0
+            place(fx, snd[s], t - lead, gains.get(s, .5), maxl.get(s))
+    if snd.get("riser") is not None and len(starts) > 1 and cfg.get("riser", True):
         R = snd["riser"]; use = min(len(R), int(3.2 * SR))
         seg = R[len(R) - use:].copy()
         seg *= np.linspace(0.2, 1, use)[:, None]
@@ -120,7 +132,7 @@ def mix(kit, vo_path, starts, events, total, out_wav, impacts=()):
         voe = np.pad(voe, (0, n - len(voe)))
         duck = 1 - 0.55 * np.clip(voe / 0.12, 0, 1)
         music *= duck[:, None]
-    out = music * 0.42 + fx * 0.8
+    out = music * cfg.get("music_gain", 0.42) + fx * 0.8
     if vo is not None:
         v = vo / max(1e-6, np.abs(vo).max()) * 0.9
         out[: len(v)] += v

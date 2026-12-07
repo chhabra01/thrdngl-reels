@@ -176,3 +176,22 @@
 .sub{color:#fff;background:rgba(29,29,31,.88);border-left:0;border-radius:22px;font-size:48px;padding:14px 32px;box-shadow:0 12px 30px rgba(0,0,0,.15)}
 #reel[data-layout="lesson"] .sub{background:rgba(29,29,31,.88);color:#fff}
 #reel[data-layout="lesson"] .handle,#reel[data-layout="lesson"] .live{color:var(--mute)}
+
+/* ===== Smooth & simple motion (Saksham, 7 Dec) ===== */
+.scene{animation:sfSoft .7s cubic-bezier(.22,1,.36,1) var(--s) both}
+.scene:first-child{animation:none}
+@keyframes sfSoft{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+.scan{display:none}
+.live i{animation:none}
+.el{animation:sfRise .6s cubic-bezier(.22,1,.36,1) var(--d) both}
+@keyframes sfRise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.tiled.el{animation:none}
+.t{animation:sfFlipSoft .6s cubic-bezier(.22,1,.36,1) var(--d) both}
+@keyframes sfFlipSoft{from{opacity:0;transform:perspective(700px) rotateX(-80deg) translateY(-8px)}to{opacity:1;transform:perspective(700px) rotateX(0)}}
+.t::after{display:none}
+.t::before{display:none}
+.vcard{animation:sfRise .7s cubic-bezier(.22,1,.36,1) var(--d) both}
+.vs{animation:sfVsSoft .6s cubic-bezier(.22,1,.36,1) calc(var(--d) + .15s) both}
+@keyframes sfVsSoft{from{opacity:0;transform:translate(-50%,-50%) scale(.8)}to{opacity:1;transform:translate(-50%,-50%)}}
+.L-lesson .line{animation:sfRise .7s cubic-bezier(.22,1,.36,1) var(--d) both}
+.L-hook .inner,.L-cta .inner,.L-stat .inner{justify-content:center}

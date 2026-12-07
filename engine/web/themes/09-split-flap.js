@@ -5,7 +5,7 @@
   const DIG = '0123456789', ABC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
   const mk = (tag, cls, html) => { const n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; };
   const tiles = [];
-  let root = null, lastLayout = '';
+  let root = null, lastLayout = '', SMOOTH = true;
 
   // collect [char, accent] from an element (text inside <em> = accent)
   function chars(el) {
@@ -39,7 +39,7 @@
       w.forEach(([ch, acc]) => {
         const t = wn.appendChild(mk('span', 't' + (acc || o.accent ? ' a' : '')));
         const d = o.d + i * stag;
-        const pool = /\d/.test(ch) ? DIG : /[a-z]/i.test(ch) ? ABC : '';
+        const pool = SMOOTH ? '' : /\d/.test(ch) ? DIG : /[a-z]/i.test(ch) ? ABC : '';
         const nt = pool ? (o.n0 || 3) + ((i * 7 + 3) % (o.nr || 4)) : 1;
         t.style.setProperty('--d', d.toFixed(3) + 's');
         t.style.setProperty('--n', nt);
@@ -53,14 +53,15 @@
   const D = (it, fb) => (it && it.d != null ? it.d : fb);
 
   window.THEME = {
-    scene(n, sc, k) {
+    scene(n, sc, k, data) {
+      SMOOTH = !(data && data.fx && data.fx.style === 'punchy');
       const inner = n.querySelector('.inner');
       const q = (s) => inner.querySelector(s), qa = (s) => [...inner.querySelectorAll(s)];
       n.appendChild(mk('div', 'scan'));
       const L = sc.layout;
       if (L === 'hook') {
-        qa('.line').forEach((el, i) => tileify(el, { d: D(sc.lines[i], sc.s), W: 880, T: 96, accent: (sc.lines[i] || {}).accent }));
-        const p = tileify(q('.punch'), { d: D(sc.punch, sc.s), W: 880, T: 130, n0: 4, nr: 4 });
+        qa('.line').forEach((el, i) => tileify(el, { d: D(sc.lines[i], sc.s), W: 880, T: 100, accent: (sc.lines[i] || {}).accent }));
+        const p = tileify(q('.punch'), { d: D(sc.punch, sc.s), W: 880, T: 118, n0: 4, nr: 4 });
         if (p) p.classList.add('amb');
       }
       if (L === 'story') {

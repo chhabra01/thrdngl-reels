@@ -147,6 +147,18 @@
     const F = D.fx; if (!F || !fxStage) return;
     const En = F.energy == null ? 1 : F.energy;
     if (!En) { fxStage.style.transform = ''; fxStage.style.filter = ''; fxFlash.style.opacity = 0; return; }
+    if (F.style !== 'punchy') {  // smooth: soft settle-in on cuts, gentle push on key moments, nothing else
+      const eo = (k) => 1 - Math.pow(1 - k, 3);
+      let zs = 0, ys = 0;
+      for (const ci of [0].concat(F.cuts || [])) { const dt = t - ci; if (dt >= 0 && dt < 0.9) { const k = 1 - eo(dt / 0.9); zs += 0.04 * k * En; ys += 18 * k * En; } }
+      for (const im of F.impacts || []) {
+        const ti = Array.isArray(im) ? im[0] : im, st = Array.isArray(im) ? im[1] : 1;
+        const dt = t - ti; if (dt >= 0 && dt < 0.8) zs += 0.018 * Math.sin(Math.PI * Math.min(1, dt / 0.8)) * st * En;
+      }
+      fxStage.style.transform = `translateY(${ys.toFixed(1)}px) scale(${(1 + zs).toFixed(4)})`;
+      fxStage.style.filter = ''; fxFlash.style.opacity = 0;
+      return;
+    }
     const per = 60 / (F.bpm || 120);
     let z = Math.exp(-((t % per) / per) * 9) * 0.012 * En, x = 0, y = 0, r = 0, flash = 0, rgb = 0;
     for (const im of F.impacts || []) {

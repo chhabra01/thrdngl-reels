@@ -152,6 +152,7 @@ def main():
     ap.add_argument("--fps", type=int, default=30); ap.add_argument("--story")
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--kit", help="sound kit folder (music_a, music_b, whoosh, impact, riser, pop, print, stamp, kaching)")
+    ap.add_argument("--motion", choices=["smooth", "punchy"], help="camera style (default spec.motion or smooth)")
     ap.add_argument("--energy", type=float, help="camera energy 0-2 (beat pulse, impact shake, cut zoom); default spec.energy or 1")
     a = ap.parse_args()
     spec = json.load(open(a.spec))
@@ -167,7 +168,7 @@ def main():
     impacts = sorted([[0.05, 1.0]] + [[tm.starts[k] + t, 1.0 if r in IMPACT_ROLES else 0.45] for k, v in sfx_ev.items()
                      for t, r in v if r in IMPACT_ROLES or (r in ("line", "row", "step") and k == 0)])
     energy = a.energy if a.energy is not None else spec.get("energy", 1.0)
-    fx = {"bpm": 120, "energy": energy, "impacts": impacts, "cuts": list(tm.starts[1:])}
+    fx = {"bpm": 120, "energy": energy, "style": a.motion or spec.get("motion", "smooth"), "impacts": impacts, "cuts": list(tm.starts[1:])}
     data = {"theme": theme, "handle": spec.get("handle", "@thrdngl.explains"), "total": total, "scenes": scenes, "subs": subs, "fx": fx}
     json.dump(data, open(f"{a.out}/timeline.json", "w"), ensure_ascii=False, indent=1)
     print("theme", theme, "| scene starts", [round(s, 2) for s in tm.starts], "| total", round(total, 2))
