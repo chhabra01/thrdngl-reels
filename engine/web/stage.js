@@ -136,7 +136,36 @@
     add(chrome, E('div', 'handle', esc(data.handle || '@thrdngl.explains')));
     const subs = add(root, E('div', 'subs'));
     subsEl = (data.subs || []).map((s) => { const n = add(subs, E('div', 'sub', rich(s.text))); n._s = s; return n; });
+    fxFlash = add(root, E('div', 'fx-flash'));
+    fxStage = stage;
     if (window.THEME && THEME.frame) THEME.frame(root, data, bg, chrome);
+  }
+
+  // camera energy layer: beat pulse, impact punch + shake + flash + RGB split, zoom-in on every cut
+  let fxFlash = null, fxStage = null;
+  function camera(t) {
+    const F = D.fx; if (!F || !fxStage) return;
+    const En = F.energy == null ? 1 : F.energy;
+    if (!En) { fxStage.style.transform = ''; fxStage.style.filter = ''; fxFlash.style.opacity = 0; return; }
+    const per = 60 / (F.bpm || 120);
+    let z = Math.exp(-((t % per) / per) * 9) * 0.012 * En, x = 0, y = 0, r = 0, flash = 0, rgb = 0;
+    for (const im of F.impacts || []) {
+      const ti = Array.isArray(im) ? im[0] : im, st = Array.isArray(im) ? im[1] : 1;
+      const dt = t - ti; if (dt < 0 || dt > 0.5) continue;
+      const a = Math.pow(1 - dt / 0.5, 2) * st;
+      x += Math.sin(t * 91) * 24 * a * En; y += Math.cos(t * 77) * 18 * a * En; r += Math.sin(t * 63) * 1.1 * a * En;
+      z += 0.075 * a * En; flash = Math.max(flash, Math.max(0, 1 - dt / 0.12) * 0.32 * En);
+      if (dt < 0.2) rgb = Math.max(rgb, (1 - dt / 0.2) * 12 * En);
+    }
+    for (const ci of F.cuts || []) {
+      const dt = t - ci; if (dt < 0 || dt > 0.45) continue;
+      const a = Math.pow(1 - dt / 0.45, 3);
+      z += 0.11 * a * En; r += -1.6 * a * En;
+    }
+    if (x || y || r) z = Math.max(z, 0.035 * En);
+    fxStage.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${(1 + z).toFixed(4)}) rotate(${r.toFixed(2)}deg)`;
+    fxStage.style.filter = rgb > 0.5 ? `drop-shadow(${rgb.toFixed(1)}px 0 0 rgba(255,0,90,.55)) drop-shadow(${(-rgb).toFixed(1)}px 0 0 rgba(0,210,255,.55))` : '';
+    fxFlash.style.opacity = flash.toFixed(3);
   }
 
   function seek(t) {
@@ -155,6 +184,7 @@
       const v = (c.from || 0) + ((c.to || 0) - (c.from || 0)) * e;
       c.node.innerHTML = esc((c.prefix || '') + (c.decimals ? v.toFixed(c.decimals) : inr(v)) + (c.suffix || ''));
     });
+    camera(t);
     if (window.THEME && THEME.seek) THEME.seek(t, D);
   }
 

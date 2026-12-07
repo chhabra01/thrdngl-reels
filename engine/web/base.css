@@ -28,3 +28,5 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .subs{position:absolute;left:0;right:0;top:1440px;height:140px;display:flex;justify-content:center;align-items:flex-start}
 .sub{position:absolute;max-width:860px;text-align:center;font-size:44px;font-weight:700;line-height:1.2;padding:10px 24px;visibility:hidden}
 .L-story .counter{display:none}
+.fx-flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:50}
+.scenes{transform-origin:50% 45%;will-change:transform}

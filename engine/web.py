@@ -17,6 +17,9 @@ SFX_ROLE = {"line": "pop", "punch": "bigpop", "row": "key", "total": "chaching",
             "offer": "pop", "follow": "ding", "note": "tick", "label": "tick"}
 
 
+IMPACT_ROLES = {"punch", "total", "stamp", "result", "word", "value"}
+
+
 def theme_meta(theme):
     p = os.path.join(HERE, "web", "themes", theme + ".json")
     return json.load(open(p)) if os.path.exists(p) else {}
@@ -148,6 +151,8 @@ def main():
     ap.add_argument("--theme"); ap.add_argument("--stills", action="store_true")
     ap.add_argument("--fps", type=int, default=30); ap.add_argument("--story")
     ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--kit", help="sound kit folder (music_a, music_b, whoosh, impact, riser, pop, print, stamp, kaching)")
+    ap.add_argument("--energy", type=float, help="camera energy 0-2 (beat pulse, impact shake, cut zoom); default spec.energy or 1")
     a = ap.parse_args()
     spec = json.load(open(a.spec))
     theme = a.theme or spec.get("theme")
@@ -159,7 +164,11 @@ def main():
     tm, scenes, subs, sfx_ev = resolve(spec, wav)
     total = sum(tm.durs)
     meta = theme_meta(theme)
-    data = {"theme": theme, "handle": spec.get("handle", "@thrdngl.explains"), "total": total, "scenes": scenes, "subs": subs}
+    impacts = sorted([[0.05, 1.0]] + [[tm.starts[k] + t, 1.0 if r in IMPACT_ROLES else 0.45] for k, v in sfx_ev.items()
+                     for t, r in v if r in IMPACT_ROLES or (r in ("line", "row", "step") and k == 0)])
+    energy = a.energy if a.energy is not None else spec.get("energy", 1.0)
+    fx = {"bpm": 120, "energy": energy, "impacts": impacts, "cuts": list(tm.starts[1:])}
+    data = {"theme": theme, "handle": spec.get("handle", "@thrdngl.explains"), "total": total, "scenes": scenes, "subs": subs, "fx": fx}
     json.dump(data, open(f"{a.out}/timeline.json", "w"), ensure_ascii=False, indent=1)
     print("theme", theme, "| scene starts", [round(s, 2) for s in tm.starts], "| total", round(total, 2))
     if a.stills:
@@ -182,6 +191,20 @@ def main():
         f.writelines(f"file '{os.path.basename(s)}'\n" for s in segs)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{a.out}/segs.txt", "-c", "copy", f"{a.out}/joined.mp4"], check=True)
     sys.path.insert(0, HERE)
+    if a.kit:
+        import kitmix
+        ev = [(tm.starts[k] + t, r) for k, v in sfx_ev.items() for t, r in v]
+        kitmix.mix(a.kit, a.vo, list(tm.starts), ev, total, f"{a.out}/kitmix.wav", [i[0] for i in impacts if i[1] >= 1])
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{a.out}/kitmix.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", f"{a.out}/mix.wav"], check=True)
+    else:
+        mix_synth(a, tm, sfx_ev, meta, total)
+    final = f"{a.out}/{spec.get('slug', 'reel')}.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{a.out}/joined.mp4", "-i", f"{a.out}/mix.wav", "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final], check=True)
+    print("FINAL", final, round(total, 2))
+
+
+def mix_synth(a, tm, sfx_ev, meta, total):
     import sfx
     roles = {**SFX_ROLE, "scene": "whoosh", **meta.get("sfx", {})}
     E = {k: [(t, roles[r]) for t, r in v if roles.get(r) in sfx.SOUNDS] for k, v in sfx_ev.items()}
@@ -192,10 +215,6 @@ def main():
                     f"[2:a]volume={mg}[mus];[mus][key]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[duck];"
                     f"[1:a]volume={fg}[fx];[vo][fx][duck]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
                     "-map", "[a]", "-ar", "48000", f"{a.out}/mix.wav"], check=True)
-    final = f"{a.out}/{spec.get('slug', 'reel')}.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{a.out}/joined.mp4", "-i", f"{a.out}/mix.wav", "-map", "0:v", "-map", "1:a",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final], check=True)
-    print("FINAL", final, round(total, 2))
 
 
 if __name__ == "__main__":

@@ -8,18 +8,18 @@
    "layout": "hook",
    "say": "Same blank tee. Ek brand chaar sau ninyaanve mein bechta hai, doosra chaubees sau ninyaanve mein. Kyun?",
    "source": "Sample prices for illustration",
-   "kicker": {
-    "text": "SAME TEE",
-    "at": 0.05
-   },
    "lines": [
     {
+     "text": "Same tee.",
+     "at": 0.05
+    },
+    {
      "text": "₹499",
-     "at": 0.1
+     "at": "chaar sau"
     },
     {
      "text": "vs ₹2,499",
-     "at": "chaubees sau",
+     "at": "chaubees",
      "accent": true
     }
    ],
