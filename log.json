@@ -335,6 +335,12 @@
    "run_ist": "19:56",
    "result": "Scheduled run (fired late). Day 8 already scheduled today (Hanging Tag Reel 20:15, Bold Blue Reel 21:00, story 21:40), so no new Reel. Metrics updated for Days 1-7.",
    "next": "Day 9 on 2026-12-08 at the 19:30 slot, theme 02-hisaab-receipt"
+  },
+  {
+   "date": "2026-12-07",
+   "run_ist": "20:10",
+   "result": "VO batch: specs + ElevenLabs VOs for Days 9-15 made and committed (themes 02, 03, 06, 07, 08, 09, 10). Day 9 VO sped up 1.17x to stay near 30 s. ElevenLabs credits 2,926 -> 732 left.",
+   "next": "Day 9 on 2026-12-08 at the 19:30 slot, theme 02-hisaab-receipt, pre-made VO (no Mac needed). Next VO batch needs more ElevenLabs credits (732 left; free plan resets monthly)."
   }
  ]
 }

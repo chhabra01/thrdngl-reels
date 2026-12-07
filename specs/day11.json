@@ -1,0 +1,183 @@
+{
+ "day": 11,
+ "slug": "day11-50k-launch-budget",
+ "topic": "Clothing brand shuru karne ka asli kharcha: ₹50k mein kya milta hai",
+ "theme": "06-noir-luxe",
+ "scenes": [
+  {
+   "layout": "hook",
+   "say": "Pachaas hazaar mein clothing brand shuru ho sakta hai? Haan. Aise.",
+   "source": "Sample budget for illustration",
+   "kicker": {
+    "text": "LAUNCH BUDGET",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "₹50,000 mein",
+     "at": 0.1
+    },
+    {
+     "text": "clothing brand?",
+     "at": "clothing brand",
+     "accent": true
+    }
+   ],
+   "punch": {
+    "text": "Haan.",
+    "at": "Haan"
+   },
+   "subs": [
+    {
+     "text": "₹50,000 mein clothing brand?",
+     "at": "Pachaas"
+    },
+    {
+     "text": "Haan. Aise.",
+     "at": "Haan"
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "say": "Samples, saat hazaar. Pehla batch, sau tees, sattais hazaar. Packaging aur tags, chaar hazaar. Shoot aur content, aath hazaar. Bache chaar hazaar, launch ads ke liye.",
+   "source": "Sample budget for illustration",
+   "title": {
+    "text": "₹50,000 ka hisaab",
+    "at": 0.05
+   },
+   "rows": [
+    {
+     "label": "Samples",
+     "value": "₹7,000",
+     "at": "Samples"
+    },
+    {
+     "label": "100 tees",
+     "value": "₹27,000",
+     "at": "Pehla batch"
+    },
+    {
+     "label": "Packaging + tags",
+     "value": "₹4,000",
+     "at": "Packaging"
+    },
+    {
+     "label": "Shoot + content",
+     "value": "₹8,000",
+     "at": "Shoot"
+    }
+   ],
+   "total": {
+    "label": "Launch ads",
+    "value": "₹4,000",
+    "at": "Bache"
+   },
+   "subs": [
+    {
+     "text": "Samples ₹7,000",
+     "at": "Samples"
+    },
+    {
+     "text": "100 tees ₹27,000",
+     "at": "Pehla"
+    },
+    {
+     "text": "Packaging + tags ₹4,000",
+     "at": "Packaging"
+    },
+    {
+     "text": "Shoot + content ₹8,000",
+     "at": "Shoot"
+    },
+    {
+     "text": "Ads ke liye ₹4,000",
+     "at": "Bache"
+    }
+   ]
+  },
+  {
+   "layout": "lesson",
+   "say": "Sabse badi galti? Saara paisa maal mein, content ke liye zero.",
+   "kicker": {
+    "text": "Sabse badi galti",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "Saara paisa maal mein,",
+     "at": "Saara"
+    },
+    {
+     "text": "*content* ke liye zero.",
+     "at": "content"
+    }
+   ],
+   "note": {
+    "text": "Bina content ke 100 tees bhi nahi biktein",
+    "at": "zero+0.3"
+   },
+   "subs": [
+    {
+     "text": "Sabse badi galti?",
+     "at": "Sabse"
+    },
+    {
+     "text": "Saara paisa maal mein",
+     "at": "Saara"
+    },
+    {
+     "text": "content ke liye zero",
+     "at": "content"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "say": "Apna launch budget check karwana hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "kicker": {
+    "text": "Launch budget check karwao",
+    "at": 0.05
+   },
+   "dm": {
+    "text": "DM",
+    "at": "DM karo"
+   },
+   "word": {
+    "text": "AUDIT",
+    "at": "AUDIT"
+   },
+   "offer": {
+    "text": "3 fixes for your page. In 24 hours.",
+    "at": "Chaubees"
+   },
+   "follow": {
+    "text": "Follow @thrdngl.explains",
+    "at": "teen fixes"
+   },
+   "subs": [
+    {
+     "text": "Launch budget check karwao",
+     "at": "Apna"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "kicker": "NAYA REEL",
+  "cta": "Tap the link",
+  "lines": [
+   "₹50,000 mein",
+   "clothing brand?",
+   "*Haan.*"
+  ]
+ }
+}

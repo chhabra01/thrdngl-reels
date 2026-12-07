@@ -1,0 +1,172 @@
+{
+ "day": 15,
+ "slug": "day15-one-shoot-30-days",
+ "topic": "Ek shoot se 30 din ka content: kaise?",
+ "theme": "10-runway-film",
+ "scenes": [
+  {
+   "layout": "hook",
+   "say": "Ek shoot. Tees din ka content.",
+   "kicker": {
+    "text": "PART 2",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "1 shoot.",
+     "at": 0.1
+    }
+   ],
+   "punch": {
+    "text": "30 din.",
+    "at": "Tees din"
+   },
+   "subs": [
+    {
+     "text": "1 shoot",
+     "at": "Ek shoot"
+    },
+    {
+     "text": "30 din ka content",
+     "at": "Tees din"
+    }
+   ]
+  },
+  {
+   "layout": "list",
+   "say": "Aath feed posts. Chhe carousels. Das stories. Aur B-roll se chhe reels. Total tees.",
+   "source": "Sample plan for illustration",
+   "title": {
+    "text": "1 shoot se",
+    "at": 0.05
+   },
+   "rows": [
+    {
+     "label": "Feed posts",
+     "value": "8",
+     "at": "Aath"
+    },
+    {
+     "label": "Carousels",
+     "value": "6",
+     "at": "carousels"
+    },
+    {
+     "label": "Stories",
+     "value": "10",
+     "at": "stories"
+    },
+    {
+     "label": "Reels (B-roll)",
+     "value": "6",
+     "at": "B-roll"
+    }
+   ],
+   "total": {
+    "label": "Total",
+    "value": "30",
+    "at": "Total"
+   },
+   "subs": [
+    {
+     "text": "8 feed posts",
+     "at": "Aath"
+    },
+    {
+     "text": "6 carousels",
+     "at": "Chhe carousels"
+    },
+    {
+     "text": "10 stories",
+     "at": "Das"
+    },
+    {
+     "text": "B-roll se 6 reels",
+     "at": "Aur B-roll"
+    },
+    {
+     "text": "Total 30",
+     "at": "Total"
+    }
+   ]
+  },
+  {
+   "layout": "lesson",
+   "say": "Shoot ek din ka hai. Plan tees din ka banao.",
+   "kicker": {
+    "text": "Director's note",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "Shoot 1 din ka,",
+     "at": "Shoot"
+    },
+    {
+     "text": "*plan* 30 din ka.",
+     "at": "Plan"
+    }
+   ],
+   "note": {
+    "text": "Shot list pehle likho: har shot ka kaam fixed",
+    "at": "banao"
+   },
+   "subs": [
+    {
+     "text": "Shoot 1 din ka hai",
+     "at": "Shoot"
+    },
+    {
+     "text": "Plan 30 din ka banao",
+     "at": "Plan"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "say": "Apne next shoot ka plan chahiye? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "kicker": {
+    "text": "Next shoot ka plan chahiye?",
+    "at": 0.05
+   },
+   "dm": {
+    "text": "DM",
+    "at": "DM karo"
+   },
+   "word": {
+    "text": "AUDIT",
+    "at": "AUDIT"
+   },
+   "offer": {
+    "text": "3 fixes for your page. In 24 hours.",
+    "at": "Chaubees"
+   },
+   "follow": {
+    "text": "Follow @thrdngl.explains",
+    "at": "teen fixes"
+   },
+   "subs": [
+    {
+     "text": "Next shoot ka plan chahiye?",
+     "at": "Apne"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "kicker": "NAYA REEL",
+  "cta": "Tap the link",
+  "lines": [
+   "1 shoot.",
+   "*30 din ka content.*"
+  ]
+ }
+}

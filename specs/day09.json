@@ -1,0 +1,204 @@
+{
+ "day": 9,
+ "slug": "day09-logo-vs-story",
+ "topic": "Brand ka logo nahi bikta. Yeh bikta hai.",
+ "theme": "02-hisaab-receipt",
+ "scenes": [
+  {
+   "layout": "hook",
+   "say": "Same blank tee. Ek brand chaar sau ninyaanve mein bechta hai, doosra chaubees sau ninyaanve mein. Kyun?",
+   "source": "Sample prices for illustration",
+   "kicker": {
+    "text": "SAME TEE",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "₹499",
+     "at": 0.1
+    },
+    {
+     "text": "vs ₹2,499",
+     "at": "chaubees sau",
+     "accent": true
+    }
+   ],
+   "punch": {
+    "text": "Kyun?",
+    "at": "Kyun"
+   },
+   "subs": [
+    {
+     "text": "Same blank tee",
+     "at": "Same"
+    },
+    {
+     "text": "Ek ₹499, doosra ₹2,499",
+     "at": "Ek brand"
+    },
+    {
+     "text": "Kyun?",
+     "at": "Kyun"
+    }
+   ]
+  },
+  {
+   "layout": "versus",
+   "say": "Pehla sirf logo bechta hai. Doosra ek duniya bechta hai. Paanch guna daam, wahi kapda.",
+   "source": "Sample prices for illustration",
+   "title": {
+    "text": "Farak kya hai?",
+    "at": 0.05
+   },
+   "left": {
+    "title": "Logo brand",
+    "value": "₹499",
+    "sub": "sirf print",
+    "at": "Pehla"
+   },
+   "right": {
+    "title": "Story brand",
+    "value": "₹2,499",
+    "sub": "ek duniya",
+    "at": "Doosra",
+    "accent": true
+   },
+   "result": {
+    "text": "5x daam, wahi kapda",
+    "at": "Paanch guna"
+   },
+   "subs": [
+    {
+     "text": "Pehla sirf logo bechta hai",
+     "at": "Pehla"
+    },
+    {
+     "text": "Doosra ek duniya bechta hai",
+     "at": "Doosra"
+    },
+    {
+     "text": "5x daam, wahi kapda",
+     "at": "Paanch"
+    }
+   ]
+  },
+  {
+   "layout": "steps",
+   "say": "Brand world ke teen hisse. Ek customer, jiske liye banaya. Ek kahani, jo har drop mein chale. Aur ek look, jo har post mein dikhe.",
+   "title": {
+    "text": "Brand world ke 3 hisse",
+    "at": 0.05
+   },
+   "steps": [
+    {
+     "title": "Ek customer",
+     "sub": "jiske liye banaya",
+     "at": "Ek customer"
+    },
+    {
+     "title": "Ek kahani",
+     "sub": "jo har drop mein chale",
+     "at": "Ek kahani"
+    },
+    {
+     "title": "Ek look",
+     "sub": "jo har post mein dikhe",
+     "at": "ek look"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Brand world ke 3 hisse",
+     "at": "Brand"
+    },
+    {
+     "text": "Ek customer",
+     "at": "Ek customer"
+    },
+    {
+     "text": "Ek kahani",
+     "at": "Ek kahani"
+    },
+    {
+     "text": "Ek look",
+     "at": "Aur ek look"
+    }
+   ]
+  },
+  {
+   "layout": "lesson",
+   "say": "Log kapda nahi, apni pehchaan khareedte hain.",
+   "kicker": {
+    "text": "Ek line ki seekh",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "Log kapda nahi,",
+     "at": "Log"
+    },
+    {
+     "text": "apni *pehchaan* khareedte hain.",
+     "at": "apni"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Log kapda nahi,",
+     "at": "Log"
+    },
+    {
+     "text": "apni pehchaan khareedte hain",
+     "at": "apni"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "say": "Tumhare brand ki kahani kitni clear hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "kicker": {
+    "text": "Brand ki kahani clear hai?",
+    "at": 0.05
+   },
+   "dm": {
+    "text": "DM",
+    "at": "DM karo"
+   },
+   "word": {
+    "text": "AUDIT",
+    "at": "AUDIT"
+   },
+   "offer": {
+    "text": "3 fixes for your page. In 24 hours.",
+    "at": "Chaubees"
+   },
+   "follow": {
+    "text": "Follow @thrdngl.explains",
+    "at": "teen fixes"
+   },
+   "subs": [
+    {
+     "text": "Brand ki kahani clear hai?",
+     "at": "Tumhare"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "kicker": "NAYA REEL",
+  "cta": "Tap the link",
+  "lines": [
+   "Same tee.",
+   "₹499 vs ₹2,499.",
+   "*Kyun?*"
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "day": 10,
+ "slug": "day10-reels-flop",
+ "topic": "Reels flop? 3 galtiyan jo zyaadatar clothing brands karte hain",
+ "theme": "03-editorial",
+ "scenes": [
+  {
+   "layout": "hook",
+   "say": "Sau log tumhari reel kholte hain. Do second mein assi chale jaate hain.",
+   "source": "Illustrative numbers",
+   "kicker": {
+    "text": "REELS FLOP?",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "100 log reel kholte hain.",
+     "at": 0.1
+    }
+   ],
+   "punch": {
+    "text": "2 second mein 80 gaye.",
+    "at": "Do second"
+   },
+   "subs": [
+    {
+     "text": "100 log reel kholte hain",
+     "at": "Sau"
+    },
+    {
+     "text": "2 second mein 80 chale gaye",
+     "at": "Do second"
+    }
+   ]
+  },
+  {
+   "layout": "steps",
+   "say": "Teen galtiyan. Pehle frame mein logo, sawaal nahi. Kapda bina insaan ke, catalogue jaisa. Aur posting ka koi rhythm nahi.",
+   "title": {
+    "text": "3 galtiyan",
+    "at": 0.05
+   },
+   "steps": [
+    {
+     "title": "Pehle frame mein logo",
+     "sub": "fix: number ya sawaal se shuru",
+     "at": "Pehle frame"
+    },
+    {
+     "title": "Catalogue jaisa content",
+     "sub": "fix: kapda kisi insaan pe, kahani mein",
+     "at": "Kapda bina"
+    },
+    {
+     "title": "Koi rhythm nahi",
+     "sub": "fix: hafte mein 3 reels, fixed din",
+     "at": "rhythm"
+    }
+   ],
+   "subs": [
+    {
+     "text": "3 galtiyan",
+     "at": "Teen"
+    },
+    {
+     "text": "Pehle frame mein logo",
+     "at": "Pehle frame"
+    },
+    {
+     "text": "Catalogue jaisa content",
+     "at": "Kapda"
+    },
+    {
+     "text": "Posting ka koi rhythm nahi",
+     "at": "Aur posting"
+    }
+   ]
+  },
+  {
+   "layout": "lesson",
+   "say": "Pehle do second hi poori reel hain.",
+   "kicker": {
+    "text": "Ek line ki seekh",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "Pehle 2 second",
+     "at": "Pehle"
+    },
+    {
+     "text": "hi *poori reel* hain.",
+     "at": "poori"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Pehle 2 second hi poori reel hain",
+     "at": "Pehle"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "say": "Tumhari reels kyun flop ho rahi hain? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "kicker": {
+    "text": "Reels flop ho rahi hain?",
+    "at": 0.05
+   },
+   "dm": {
+    "text": "DM",
+    "at": "DM karo"
+   },
+   "word": {
+    "text": "AUDIT",
+    "at": "AUDIT"
+   },
+   "offer": {
+    "text": "3 fixes for your page. In 24 hours.",
+    "at": "Chaubees"
+   },
+   "follow": {
+    "text": "Follow @thrdngl.explains",
+    "at": "teen fixes"
+   },
+   "subs": [
+    {
+     "text": "Reels flop ho rahi hain?",
+     "at": "Tumhari"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "kicker": "NAYA REEL",
+  "cta": "Tap the link",
+  "lines": [
+   "100 log.",
+   "2 second.",
+   "*80 gaye.*"
+  ]
+ }
+}

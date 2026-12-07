@@ -1,0 +1,167 @@
+{
+ "day": 14,
+ "slug": "day14-product-photos",
+ "topic": "Tumhare product photos tumhari sales gira rahe hain",
+ "theme": "09-split-flap",
+ "scenes": [
+  {
+   "layout": "hook",
+   "say": "Same tee, do photos. Ek se teen guna zyada sales.",
+   "source": "Illustrative conversion rates",
+   "kicker": {
+    "text": "PRODUCT PHOTOS",
+    "at": 0.05
+   },
+   "lines": [
+    {
+     "text": "Same tee.",
+     "at": 0.1
+    },
+    {
+     "text": "Do photos.",
+     "at": "do photos"
+    }
+   ],
+   "punch": {
+    "text": "3x sales",
+    "at": "teen guna"
+   },
+   "subs": [
+    {
+     "text": "Same tee, do photos",
+     "at": "Same"
+    },
+    {
+     "text": "Ek se 3x zyada sales",
+     "at": "Ek se"
+    }
+   ]
+  },
+  {
+   "layout": "versus",
+   "say": "Flat lay pe sau mein se ek kharidta hai. Model pe, sau mein se teen.",
+   "source": "Illustrative conversion rates",
+   "title": {
+    "text": "Flat lay vs model",
+    "at": 0.05
+   },
+   "left": {
+    "title": "Flat lay",
+    "value": "1%",
+    "sub": "100 mein 1",
+    "at": "Flat lay"
+   },
+   "right": {
+    "title": "Model pe",
+    "value": "3%",
+    "sub": "100 mein 3",
+    "at": "Model pe",
+    "accent": true
+   },
+   "result": {
+    "text": "Same kapda, 3x orders",
+    "at": "sau mein se teen"
+   },
+   "subs": [
+    {
+     "text": "Flat lay: 100 mein se 1",
+     "at": "Flat lay"
+    },
+    {
+     "text": "Model pe: 100 mein se 3",
+     "at": "Model pe"
+    }
+   ]
+  },
+  {
+   "layout": "steps",
+   "say": "Har product ke liye teen photos. Model pe fit, kapde ka close-up, aur size ke saath model ki height.",
+   "title": {
+    "text": "Har product, 3 photos",
+    "at": 0.05
+   },
+   "steps": [
+    {
+     "title": "Model pe fit",
+     "sub": "aage, peeche, side",
+     "at": "Model pe fit"
+    },
+    {
+     "title": "Fabric close-up",
+     "sub": "stitching, texture",
+     "at": "close-up"
+    },
+    {
+     "title": "Size + height",
+     "sub": "model 5'10\", wears M",
+     "at": "size ke saath"
+    }
+   ],
+   "subs": [
+    {
+     "text": "Har product, 3 photos",
+     "at": "Har product"
+    },
+    {
+     "text": "Model pe fit",
+     "at": "Model pe fit"
+    },
+    {
+     "text": "Fabric close-up",
+     "at": "kapde"
+    },
+    {
+     "text": "Size + model height",
+     "at": "aur size"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "say": "Tumhari photos sales gira rahi hain? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "kicker": {
+    "text": "Photos sales gira rahi hain?",
+    "at": 0.05
+   },
+   "dm": {
+    "text": "DM",
+    "at": "DM karo"
+   },
+   "word": {
+    "text": "AUDIT",
+    "at": "AUDIT"
+   },
+   "offer": {
+    "text": "3 fixes for your page. In 24 hours.",
+    "at": "Chaubees"
+   },
+   "follow": {
+    "text": "Follow @thrdngl.explains",
+    "at": "teen fixes"
+   },
+   "subs": [
+    {
+     "text": "Photos sales gira rahi hain?",
+     "at": "Tumhari"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "kicker": "NAYA REEL",
+  "cta": "Tap the link",
+  "lines": [
+   "Same tee.",
+   "Do photos.",
+   "*3x sales.*"
+  ]
+ }
+}
