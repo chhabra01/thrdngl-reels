@@ -1,7 +1,7 @@
 /* 05 Studio Tag: garment world. Fabric weave, hang tags on strings from a rail, care label, stitched lines, measuring tape, size chips. */
-#reel{background:#E6DED0;color:#1E1B18;font-family:'Space Grotesk','Noto Sans',sans-serif;
+#reel{background:#E6DED0;color:#1E1B18;font-family:'Inter Tight','Noto Sans',sans-serif;
   --fab:#E6DED0;--ink:#1E1B18;--kraft:#D9B58C;--rust:#B4532A;--paper:#FBF8F2;--tape:#E8C547;--mute:#5E574D;--cream:#F2ECE2;--seam:#9C8F7D;
-  --mono:'JetBrains Mono','Noto Sans',monospace;--sew:cubic-bezier(.3,.8,.3,1)}
+  --mono:'Inter Tight','Noto Sans',sans-serif;--sew:cubic-bezier(.3,.8,.3,1)}
 .bg{background-color:#E6DED0;
   background-image:radial-gradient(120% 80% at 50% 30%,rgba(255,255,255,.28),rgba(255,255,255,0) 70%),
     repeating-linear-gradient(0deg,rgba(30,27,24,.045) 0 2px,transparent 2px 7px),repeating-linear-gradient(90deg,rgba(30,27,24,.04) 0 2px,transparent 2px 7px)}
@@ -166,7 +166,7 @@
 .tap{position:absolute;left:0;right:0;top:calc(100% + 80px);margin:0 auto;width:fit-content;background:var(--ink);color:var(--cream);font-weight:700;font-size:42px;padding:28px 60px;border-radius:999px}
 
 /* ---------- subtitles ---------- */
-.sub{font-family:'Space Grotesk','Noto Sans',sans-serif;font-weight:700;font-size:42px;color:var(--cream);background:var(--ink);padding:16px 34px;outline:2px dashed var(--kraft);outline-offset:-8px}
+.sub{font-family:'Inter Tight','Noto Sans',sans-serif;font-weight:700;font-size:42px;color:var(--cream);background:var(--ink);padding:16px 34px;outline:2px dashed var(--kraft);outline-offset:-8px}
 .sub em{color:var(--kraft)}
 #reel[data-cur="lesson"] .sub{background:var(--kraft);color:var(--ink);outline-color:var(--ink)}
 

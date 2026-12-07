@@ -1,9 +1,9 @@
 // 04 Kinetic Color: full-bleed colour plates per beat, one phrase at a time, whip-wipe into the next scene's colour,
 // auto-fit giant condensed type, tick/cross marks on lessons, chrome tone follows the plate under it.
 (function () {
-  const COL = { blue: '#2B3BFF', orange: '#FF5A1F', lime: '#C8FF2E', ink: '#111111', white: '#FFFFFF' };
+  const COL = { blue: '#1E3BFF', orange: '#070B33', lime: '#C8FF2E', ink: '#111111', white: '#FFFFFF' };
   // text colour on each plate (beats) and chrome tone (light text = 'dark' plate)
-  const BEAT_TEXT = { blue: '#FFFFFF', ink: '#C8FF2E', orange: '#111111', lime: '#111111', white: '#111111' };
+  const BEAT_TEXT = { blue: '#FFFFFF', ink: '#C8FF2E', orange: '#FFFFFF', lime: '#111111', white: '#111111' };
   const TONE = { blue: 'dark', orange: 'dark', ink: 'dark', lime: 'light', white: 'light' };
   const BASE = { hook: 'blue', list: 'orange', stat: 'blue', versus: 'ink', steps: 'white', lesson: 'white', cta: 'lime', story: 'blue' };
   const BEATS = ['blue', 'ink', 'orange', 'lime', 'blue', 'ink'];

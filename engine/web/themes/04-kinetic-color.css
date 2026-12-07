@@ -1,13 +1,13 @@
 /* 04 Kinetic Color: solid colour plate per beat, one phrase at a time filling the screen, scale-pop entries, whip-wipes. */
-#reel{background:#111;color:#fff;font-family:'Archivo Variable','Noto Sans',sans-serif;
-  --blue:#2B3BFF;--orange:#FF5A1F;--lime:#C8FF2E;--ink:#111111;--white:#FFFFFF;
+#reel{background:#111;color:#fff;font-family:'Inter Tight','Noto Sans',sans-serif;
+  --blue:#1E3BFF;--orange:#070B33;--lime:#C8FF2E;--ink:#111111;--white:#FFFFFF;
   --pop:cubic-bezier(.2,.9,.25,1.25);--whip:cubic-bezier(.8,0,.2,1);--out:cubic-bezier(.16,1,.3,1)}
 .bg{background:var(--ink)}
 .scene{background:var(--plate,var(--blue))}
 .scene[data-plate=lime],.scene[data-plate=white]{color:var(--ink)}
 .scene .inner{gap:24px}
 .cond,.title,.L-hook .line,.punch,.L-stat .value,.vvalue,.stitle,.L-lesson .line,.dm,.word,.L-story .line,.total .value,.stamp,.vs,.num{
-  font-family:'Archivo Variable','Noto Sans',sans-serif;font-weight:900;font-stretch:62%;text-transform:uppercase;line-height:.84;letter-spacing:-.5px}
+  font-family:'Inter Tight','Noto Sans',sans-serif;font-weight:800;text-transform:none;line-height:.9;letter-spacing:-.045em}
 
 /* plates + whip */
 .kn-plate{position:absolute;inset:0;animation:knPlate .26s var(--whip) var(--d) both}
@@ -45,7 +45,7 @@
 .L-hook .line em{color:var(--lime)}
 
 /* ---------- list: pills + giant remainder ---------- */
-.L-list .title{font-family:'Archivo Variable','Noto Sans',sans-serif;font-stretch:100%;font-size:52px;font-weight:800;line-height:1.05;color:var(--ink)}
+.L-list .title{font-family:'Inter Tight','Noto Sans',sans-serif;font-size:52px;font-weight:800;line-height:1.05;color:#fff}
 .L-list .card{display:flex;flex-direction:column;gap:40px}
 .L-list .rows{flex-direction:row;flex-wrap:wrap;gap:16px}
 .row{display:inline-flex;gap:14px;align-items:baseline;background:var(--ink);color:#fff;font-weight:800;font-size:40px;text-transform:uppercase;
@@ -82,7 +82,7 @@
 .L-versus .vs{width:150px;height:150px;border-radius:50%;background:var(--blue);color:#fff;font-size:72px;display:flex;align-items:center;justify-content:center;
   box-shadow:0 0 0 12px var(--ink);padding-top:6px;animation:knVs .4s var(--pop) var(--d) both}
 @keyframes knVs{from{opacity:0;transform:translate(-50%,-50%) scale(2.4) rotate(-40deg)}to{opacity:1;transform:translate(-50%,-50%) rotate(-8deg)}}
-.L-versus .result{align-self:stretch;background:var(--blue);color:#fff;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:104px;line-height:.9;
+.L-versus .result{align-self:stretch;background:var(--blue);color:#fff;font-weight:900;text-transform:uppercase;font-size:104px;line-height:.9;
   padding:30px 40px 24px;border-radius:28px;animation:knWipe .34s var(--whip) var(--d) both}
 
 /* ---------- steps ---------- */
@@ -128,7 +128,7 @@
 .tap{align-self:center;margin-top:70px;background:#fff;color:var(--ink);font-weight:800;font-size:46px;text-transform:uppercase;padding:30px 60px;border-radius:999px}
 
 /* ---------- subtitles ---------- */
-.sub{background:var(--ink);color:#fff;font-family:'Archivo Variable','Noto Sans',sans-serif;font-weight:800;font-size:44px;line-height:1.2;padding:12px 28px;border-radius:16px}
+.sub{background:var(--ink);color:#fff;font-family:'Inter Tight','Noto Sans',sans-serif;font-weight:800;font-size:44px;line-height:1.2;padding:12px 28px;border-radius:16px}
 .sub em{color:var(--lime)}
 
 /* layout measuring pass (theme JS) */
