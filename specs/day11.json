@@ -10,12 +10,12 @@
    "source": "Sample budget for illustration",
    "kicker": {
     "text": "LAUNCH BUDGET",
-    "at": 0.05
+    "at": 0
    },
    "lines": [
     {
      "text": "₹50,000 mein",
-     "at": 0.1
+     "at": 0
     },
     {
      "text": "clothing brand?",
