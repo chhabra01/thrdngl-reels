@@ -435,15 +435,15 @@
    "theme": null,
    "engine": "cairo",
    "hook": "1 campaign film. Sirf 10 din.",
-   "posted_ist": "2026-12-12 21:00 (scheduled)",
-   "slot": "21:00 (19:30 had passed when the Reel was ready at ~19:30)",
+   "posted_ist": "2026-12-12 19:33 (published now on Saksham's request; was scheduled 21:00)",
+   "slot": "19:33 (manual, inside the 18:00-21:00 window)",
    "caption_variant": "A+keywords",
    "cta": "DM AUDIT, 3 fixes in 24 hrs + Save this",
    "vo_chars": 304,
    "duration_s": 22.7,
    "buffer_reel_id": "6b1d52cb6424bceeb21de08d",
    "buffer_story_id": "6b1d52cc6424bceeb21de0f7",
-   "story_ist": "2026-12-12 21:40",
+   "story_ist": "2026-12-12 20:10",
    "story_link": "https://thrdngl.com/fashion",
    "commit": "470c149229a9e6ca43cc0ce79d114c165d9e7c64",
    "thumbnail_offset_ms": 2600,
@@ -527,7 +527,7 @@
   {
    "date": "2026-12-12",
    "run_ist": "19:22 (in chat)",
-   "result": "Saksham: 'stick to previous video style only'. PLAYBOOK/SPEC switched to cairo only. Scheduled task had been on hold since 11 Dec (computer not connected); no Reel on 11 Dec. Day 12 made in cairo and scheduled: Reel 21:00, story 21:40.",
+   "result": "Saksham: 'stick to previous video style only'. PLAYBOOK/SPEC switched to cairo only. Scheduled task had been on hold since 11 Dec (computer not connected); no Reel on 11 Dec. Day 12 made in cairo and scheduled: Reel 21:00, story 21:40; then published now at 19:33 on his request, story moved to 20:10.",
    "next": "Day 13 on 2026-12-13 at the 21:00 slot: convert the pre-made v2 spec to v1, re-render in cairo from specs/day13.mp3 (do NOT post the Split-Flap file)"
   }
  ]
