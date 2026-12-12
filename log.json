@@ -435,8 +435,8 @@
    "theme": null,
    "engine": "cairo",
    "hook": "1 campaign film. Sirf 10 din.",
-   "posted_ist": "2026-12-12 19:33 (published now on Saksham's request; was scheduled 21:00)",
-   "slot": "19:33 (manual, inside the 18:00-21:00 window)",
+   "posted_ist": "2026-12-12 19:37 (published now on Saksham's request; was scheduled 21:00)",
+   "slot": "19:37 (manual, inside the 18:00-21:00 window)",
    "caption_variant": "A+keywords",
    "cta": "DM AUDIT, 3 fixes in 24 hrs + Save this",
    "vo_chars": 304,
@@ -448,7 +448,8 @@
    "commit": "470c149229a9e6ca43cc0ce79d114c165d9e7c64",
    "thumbnail_offset_ms": 2600,
    "metrics": {},
-   "note": "First Reel back in the old cairo style on Saksham's request (12 Dec, in chat). Pre-made VO (7 Dec batch); spec rewritten from v2 to v1 with the same say text. Cover at 2.6 s (coin at 10, both pills in)."
+   "note": "First Reel back in the old cairo style on Saksham's request (12 Dec, in chat). Pre-made VO (7 Dec batch); spec rewritten from v2 to v1 with the same say text. Cover at 2.6 s (coin at 10, both pills in).",
+   "instagram_url": "https://www.instagram.com/reel/Dg2emVmAJIM/"
   }
  ],
  "runs": [
