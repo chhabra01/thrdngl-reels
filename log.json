@@ -1,5 +1,5 @@
 {
- "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. Saksham confirmed 0 AUDIT DMs as of 6 Dec, so no lead yet from any CTA. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO 350-450 chars / max 30s (Saksham, 6 Dec; avg watch is only 9-13s); lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees. CTA CHANGE (6 Dec, Saksham approved): from Day 8 the offer is 'DM \"AUDIT\" and we'll send 3 fixes for your page within 24 hours' in the last scene, the caption and the Reel's first comment. Track DMs against it. THEME TEST (7 Dec, Saksham): from Day 8 Reels use the new HTML engine (engine/web.py) and rotate the 10 approved themes one per day (Day 8 = 01-hype-drop … Day 17 = 10-runway-film); log the theme per post and rank them after Day 17. 7 Dec: Saksham did not like 01 Hype Drop; Day 8 posted twice (05 Hanging Tag 20:15, 04 Bold Blue 21:00), both in Inter Tight: a clean theme A/B on the same script. He wants a Helvetica-style font and a premium look; keep all 10 themes in the test. 7 DEC UPDATE (metrics 09:53 UTC): Day 7 Growth/drop plan hit 1,443 views in only 16.5h with the best saves (27), avg watch (18.2s, first above 14s) and 5.0% eng, despite being 57s. A numbered day-by-day plan opened by a rupee/number calc is the strongest save driver so far; reuse that 'hisaab + steps' shape (Day 11 launch budget, Day 12 brief-to-delivery, Day 13 conversion). Day 6 settled at 1,383 views at 41h. Older posts are flat. Still 0 comments; DMs not visible via Buffer. 7 Dec (later): Saksham likes only 02 Hisaab Receipt, 03 Editorial, 04 Kinetic (Bold Blue), 05 Studio Tag (Hanging Tag) and 09 Split-Flap (now white/Apple-like); the other five themes are out. Days 11-15 re-themed: 11=04, 12=05, 13=02, 14=09, 15=03. Later on 7 Dec: Split-Flap (white) goes 2-3 times a week in place of Editorial; Days 10, 13 and 15 now Split-Flap, Day 14 Hisaab Receipt. 7 Dec: Saksham approved the white Split-Flap sample (smooth motion, calm Epidemic Sound music): use it at least twice a week. Days 10, 13 and 15 are pre-rendered in that style (reels/ day10, day13, day15) and should be posted as is. 8 DEC (metrics 08:54 UTC): Day 8 underperformed badly at ~18h: Hanging Tag 159 views / 4.9s avg watch, Bold Blue 120 views / 3.0s, 1-2 shares, 0-1 saves (Day 7 had 1,443 views and 18s at a similar age). Likely causes: two Reels of the same script 45 min apart split reach, and a 3-5s avg watch says the first 2-3 s of the new HTML-engine videos lose viewers (old cairo Reels held 9-18s). Buffer metrics lag up to 24h, so recheck at 48h before judging themes. Day 7 still growing: 1,588 views, 36 saves, 21 shares. Until Day 9's 48h numbers are in: never post the same script twice, keep the payoff number on screen from frame 1. 9 DEC (metrics 07:54 UTC): Day 9 (Hisaab Receipt, 30s) 260 views / 7.4s avg watch / 1 save / 0 shares at 16h; Day 8 settled low at 41h (Hanging Tag 194 views 5.5s, Bold Blue 128 views 3.3s). All three HTML-engine Reels are at 130-260 views vs 650-1,600 for the cairo-engine Reels (Days 1-7), and avg watch is 3-7s vs 9-18s. Topic alone does not explain it (Day 9 was a How brands work topic, the strongest pillar). Suspects: the opening frames (animated-in boards look empty on frame 0 and as the cover), the 30s cap cutting the rupee build-up, and the switch away from the cairo look. Change from Day 10: set the Reel cover (thumbnailOffset) to the moment the full hook is on screen, not 0 s. Proposed to Saksham: A/B one upcoming day in the old cairo style to check whether the engine/look is the cause. 10 DEC: Day 10 (Split-Flap, 23s) 138 views / 4.7s avg watch / 0 saves at 15h: fourth HTML-engine Reel in a row under 300 views. Hook starts moved to 0 s from Day 11. 10 DEC (late scheduled run, 21:40 IST; Buffer data as of 06:54 UTC): Day 9 (Hisaab Receipt) settled at 334 views / 8.0s avg watch / 2 saves at 39h, the best of the five HTML-engine Reels so far but still well under the cairo Reels' 650-1,600. Days 1-8 are flat. SLOT REVIEW (after day 10, per playbook): no slot effect visible. With the cairo engine, 18:00 (Day 2, 660) and 21:00 (Day 4, 656) tied; the best posts went out off-slot (17:05, 21:59, 22:50), so topic matters far more. 21:00 is mixed up with the engine change (Days 8-10 there were all HTML engine). 19:30 has never actually gone out (Days 5 and 9 slipped), so Day 12 keeps 19:30 for one clean test; after that keep the better of 19:30/21:00 plus 18:00. Biggest lever is still the engine/look: 5 HTML-engine posts average ~200 views and 3-8s watch vs ~1,000 views and 9-18s for cairo. The A/B of one day in the old cairo style still needs Saksham's OK. 12 DEC: SAKSHAM DECISION: back to the previous video style ONLY (cairo engine reel.py, spec v1, look of Days 1-7); the HTML engine and all its themes are retired. Pre-rendered Split-Flap Days 13/15 will not be posted; those days get re-rendered in cairo. The scheduled task was on hold 11-12 Dec (Saksham's computer not connected), so no Reel went out on 11 Dec.",
+ "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. Saksham confirmed 0 AUDIT DMs as of 6 Dec, so no lead yet from any CTA. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO 350-450 chars / max 30s (Saksham, 6 Dec; avg watch is only 9-13s); lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees. CTA CHANGE (6 Dec, Saksham approved): from Day 8 the offer is 'DM \"AUDIT\" and we'll send 3 fixes for your page within 24 hours' in the last scene, the caption and the Reel's first comment. Track DMs against it. THEME TEST (7 Dec, Saksham): from Day 8 Reels use the new HTML engine (engine/web.py) and rotate the 10 approved themes one per day (Day 8 = 01-hype-drop … Day 17 = 10-runway-film); log the theme per post and rank them after Day 17. 7 Dec: Saksham did not like 01 Hype Drop; Day 8 posted twice (05 Hanging Tag 20:15, 04 Bold Blue 21:00), both in Inter Tight: a clean theme A/B on the same script. He wants a Helvetica-style font and a premium look; keep all 10 themes in the test. 7 DEC UPDATE (metrics 09:53 UTC): Day 7 Growth/drop plan hit 1,443 views in only 16.5h with the best saves (27), avg watch (18.2s, first above 14s) and 5.0% eng, despite being 57s. A numbered day-by-day plan opened by a rupee/number calc is the strongest save driver so far; reuse that 'hisaab + steps' shape (Day 11 launch budget, Day 12 brief-to-delivery, Day 13 conversion). Day 6 settled at 1,383 views at 41h. Older posts are flat. Still 0 comments; DMs not visible via Buffer. 7 Dec (later): Saksham likes only 02 Hisaab Receipt, 03 Editorial, 04 Kinetic (Bold Blue), 05 Studio Tag (Hanging Tag) and 09 Split-Flap (now white/Apple-like); the other five themes are out. Days 11-15 re-themed: 11=04, 12=05, 13=02, 14=09, 15=03. Later on 7 Dec: Split-Flap (white) goes 2-3 times a week in place of Editorial; Days 10, 13 and 15 now Split-Flap, Day 14 Hisaab Receipt. 7 Dec: Saksham approved the white Split-Flap sample (smooth motion, calm Epidemic Sound music): use it at least twice a week. Days 10, 13 and 15 are pre-rendered in that style (reels/ day10, day13, day15) and should be posted as is. 8 DEC (metrics 08:54 UTC): Day 8 underperformed badly at ~18h: Hanging Tag 159 views / 4.9s avg watch, Bold Blue 120 views / 3.0s, 1-2 shares, 0-1 saves (Day 7 had 1,443 views and 18s at a similar age). Likely causes: two Reels of the same script 45 min apart split reach, and a 3-5s avg watch says the first 2-3 s of the new HTML-engine videos lose viewers (old cairo Reels held 9-18s). Buffer metrics lag up to 24h, so recheck at 48h before judging themes. Day 7 still growing: 1,588 views, 36 saves, 21 shares. Until Day 9's 48h numbers are in: never post the same script twice, keep the payoff number on screen from frame 1. 9 DEC (metrics 07:54 UTC): Day 9 (Hisaab Receipt, 30s) 260 views / 7.4s avg watch / 1 save / 0 shares at 16h; Day 8 settled low at 41h (Hanging Tag 194 views 5.5s, Bold Blue 128 views 3.3s). All three HTML-engine Reels are at 130-260 views vs 650-1,600 for the cairo-engine Reels (Days 1-7), and avg watch is 3-7s vs 9-18s. Topic alone does not explain it (Day 9 was a How brands work topic, the strongest pillar). Suspects: the opening frames (animated-in boards look empty on frame 0 and as the cover), the 30s cap cutting the rupee build-up, and the switch away from the cairo look. Change from Day 10: set the Reel cover (thumbnailOffset) to the moment the full hook is on screen, not 0 s. Proposed to Saksham: A/B one upcoming day in the old cairo style to check whether the engine/look is the cause. 10 DEC: Day 10 (Split-Flap, 23s) 138 views / 4.7s avg watch / 0 saves at 15h: fourth HTML-engine Reel in a row under 300 views. Hook starts moved to 0 s from Day 11. 10 DEC (late scheduled run, 21:40 IST; Buffer data as of 06:54 UTC): Day 9 (Hisaab Receipt) settled at 334 views / 8.0s avg watch / 2 saves at 39h, the best of the five HTML-engine Reels so far but still well under the cairo Reels' 650-1,600. Days 1-8 are flat. SLOT REVIEW (after day 10, per playbook): no slot effect visible. With the cairo engine, 18:00 (Day 2, 660) and 21:00 (Day 4, 656) tied; the best posts went out off-slot (17:05, 21:59, 22:50), so topic matters far more. 21:00 is mixed up with the engine change (Days 8-10 there were all HTML engine). 19:30 has never actually gone out (Days 5 and 9 slipped), so Day 12 keeps 19:30 for one clean test; after that keep the better of 19:30/21:00 plus 18:00. Biggest lever is still the engine/look: 5 HTML-engine posts average ~200 views and 3-8s watch vs ~1,000 views and 9-18s for cairo. The A/B of one day in the old cairo style still needs Saksham's OK. 12 DEC: SAKSHAM DECISION: back to the previous video style ONLY (cairo engine reel.py, spec v1, look of Days 1-7); the HTML engine and all its themes are retired. Pre-rendered Split-Flap Days 13/15 will not be posted; those days get re-rendered in cairo. The scheduled task was on hold 11-12 Dec (Saksham's computer not connected), so no Reel went out on 11 Dec. 12 DEC (scheduled run, Buffer metrics as of 04:54 UTC): Day 11 (Bold Blue, last HTML-engine Reel) settled at 163 views / 2.8s avg watch at 37h, the weakest post yet; Day 10 155 views / 4.8s at 61h. All six HTML-engine Reels: 128-334 views, 2.8-8.0s watch; cairo Days 1-7: 285-1,594 views, 9-18s. The return to cairo is the right call; Day 12 (cairo, Inside ThrdAngl) is the first test, judge it at 48h (14 Dec). Day 13 converted to spec v1 and pre-rendered in cairo (bars funnel 1,000->10).",
  "posts": [
   {
    "day": 1,
@@ -15,22 +15,22 @@
    "buffer_reel_id": "6b0dae4dc338cfde970dafd6",
    "buffer_story_id": "6b0dae6186c725e82d48e476",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 229.7,
-    "views": 1124,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 275.6,
+    "views": 1125,
     "reach": 975,
     "likes": 14,
     "comments": 2,
     "saves": 4,
     "shares": 3,
     "eng_rate_pct": 2.46,
-    "avg_watch_s": 13.65,
-    "total_watch_min": 232,
     "story": {
      "views": 5,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 13.66,
+    "total_watch_min": 232.52
    },
    "instagram_url": "https://www.instagram.com/reel/DgX6rATslOr/"
   },
@@ -48,22 +48,22 @@
    "buffer_reel_id": "6b0ea33fce33e0c8b19cbd01",
    "buffer_story_id": "6b0ea340d5b3e86c01657654",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 210.4,
-    "views": 660,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 256.4,
+    "views": 661,
     "reach": 575,
     "likes": 4,
     "comments": 0,
     "saves": 10,
     "shares": 9,
     "eng_rate_pct": 4.17,
-    "avg_watch_s": 8.95,
-    "total_watch_min": 88.17,
     "story": {
      "views": 5,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 8.94,
+    "total_watch_min": 88.2
    },
    "note": "Made manually at 16:00 because the 10:47 run was skipped: Mac was not reachable."
   },
@@ -81,22 +81,22 @@
    "buffer_reel_id": "6b0ffaefb7370d9bdffc8dbb",
    "buffer_story_id": "6b0ffaf0b7370d9bdffc8e52",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 187.3,
-    "views": 1516,
-    "reach": 1292,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 233.3,
+    "views": 1520,
+    "reach": 1294,
     "likes": 12,
     "comments": 0,
     "saves": 14,
     "shares": 49,
-    "eng_rate_pct": 5.88,
-    "avg_watch_s": 11.93,
-    "total_watch_min": 266.31,
+    "eng_rate_pct": 5.87,
     "story": {
      "views": 2,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 11.95,
+    "total_watch_min": 267.29
    },
    "note": "Made in chat; the scheduled task was paused (Mac unreachable on Dec 1 10:47) and re-enabled at 16:26 Dec 2, after that day's run time.",
    "instagram_url": "https://www.instagram.com/reel/DgcdV16hkVQ/"
@@ -117,8 +117,8 @@
    "story_ist": "2026-12-03 21:40",
    "commit": "7b20727abb915816b7f55c89b861892e20a5e220",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 159.4,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 205.4,
     "views": 656,
     "reach": 595,
     "likes": 4,
@@ -126,13 +126,13 @@
     "saves": 3,
     "shares": 1,
     "eng_rate_pct": 1.51,
-    "avg_watch_s": 12.26,
-    "total_watch_min": 122.4,
     "story": {
      "views": 2,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 12.26,
+    "total_watch_min": 122.4
    },
    "note": "Run started 19:41 IST; Downloads folder access prompt had to be allowed on the Mac before the VO could be staged."
   },
@@ -152,8 +152,8 @@
    "story_ist": "2026-12-04 19:15",
    "commit": "5ca4b443cf752b332d487004fb74aa120a75bad1",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 137.7,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 183.7,
     "views": 285,
     "reach": 249,
     "likes": 3,
@@ -161,13 +161,13 @@
     "saves": 2,
     "shares": 0,
     "eng_rate_pct": 2.41,
-    "avg_watch_s": 10.73,
-    "total_watch_min": 46.69,
     "story": {
      "views": 1,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 10.73,
+    "total_watch_min": 46.69
    },
    "note": "Run started 18:28 IST (late), so 18:00 slot was missed; ElevenLabs credits 5,650 before VO (model Eleven v4). Promises a Part 2 (12 photos -> 1 month of content), not yet in topics.json. Saksham flagged that the story looked like 'tap to watch the reel' but linked to thrdngl.com/fashion; Day 5 story re-rendered with 'Tap the link to watch the Reel' and its link sticker now points to the live Reel.",
    "instagram_url": "https://www.instagram.com/reel/DghxvxZuS_l/",
@@ -191,8 +191,8 @@
    "story_link": "https://thrdngl.com/fashion",
    "commit": "d25c44e4e4c2f18941ff2e7b316dd1485216a7ac",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 110.4,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 156.4,
     "views": 1387,
     "reach": 1235,
     "likes": 18,
@@ -200,13 +200,13 @@
     "saves": 10,
     "shares": 5,
     "eng_rate_pct": 2.83,
-    "avg_watch_s": 12.4,
-    "total_watch_min": 258.82,
     "story": {
      "views": 4,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 12.4,
+    "total_watch_min": 258.82
    },
    "note": "Run started 21:51 IST (very late), first scheduled for 6 Dec 19:30, then published at 21:59 on 5 Dec on Saksham's request; story moved to 22:35. Rupee maths in scene 1-2 (₹1.5L sales - costs - ads = -₹25,000), break-even ROAS 2x at 50% margin. ElevenLabs credits 4,924 before VO, 4,165 after (Eleven v4). Story says 'Tap the link to work with us' to match its thrdngl.com/fashion link.",
    "instagram_url": "https://www.instagram.com/reel/DgktmSyh4Fp/"
@@ -228,8 +228,8 @@
    "story_link": "https://thrdngl.com/fashion",
    "commit": "6f6cda15cf3de1f2c579c3122691295c52cb4527",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 85.5,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 131.5,
     "views": 1594,
     "reach": 1408,
     "likes": 24,
@@ -237,13 +237,13 @@
     "saves": 36,
     "shares": 21,
     "eng_rate_pct": 5.89,
-    "avg_watch_s": 18.09,
-    "total_watch_min": 422.13,
     "story": {
      "views": 7,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 18.09,
+    "total_watch_min": 422.13
    },
    "note": "Run started 22:43 IST on 6 Dec, after the window; first scheduled for 7 Dec 21:00, then published at 22:50 on 6 Dec on Saksham's request; story moved to 23:25. Growth topic framed as numbers: 200 pieces / 10% waitlist conversion = 2,000 waitlist, then a day 1-30 plan and a stock countdown. ElevenLabs credits 4,165 before VO (Eleven v4, 795 chars).",
    "instagram_url": "https://www.instagram.com/reel/DgnYH2Wufl9/"
@@ -267,17 +267,17 @@
    "story_link": null,
    "commit": "1314daf7e7bce5a73b38919827fba5d69149aab4",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 64.2,
-    "views": 194,
-    "reach": 178,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 110.1,
+    "views": 195,
+    "reach": 179,
     "likes": 1,
     "comments": 0,
     "saves": 1,
     "shares": 1,
-    "eng_rate_pct": 2.25,
+    "eng_rate_pct": 2.23,
     "avg_watch_s": 5.48,
-    "total_watch_min": 16.44
+    "total_watch_min": 16.52
    },
    "note": "Same script and VO as the Bold Blue post (A/B of theme on one topic, on Saksham's request). No separate story.",
    "story_theme": null
@@ -301,8 +301,8 @@
    "story_link": "https://thrdngl.com/fashion",
    "commit": "1314daf7e7bce5a73b38919827fba5d69149aab4",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 63.1,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 109.1,
     "views": 128,
     "reach": 108,
     "likes": 1,
@@ -310,13 +310,13 @@
     "saves": 0,
     "shares": 1,
     "eng_rate_pct": 2.78,
-    "avg_watch_s": 3.22,
-    "total_watch_min": 6.13,
     "story": {
      "views": 5,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 3.22,
+    "total_watch_min": 6.13
    },
    "note": "First Reel on the HTML engine (theme 01) and first at the 30s cap. Rupee maths: ₹1,499 tee, ₹750 profit, 20% off = ₹300, ₹450 left (−40%), +67% orders for same profit. ElevenLabs credits 3,370 before VO. The 15:43 run could not reach the Mac or Chrome; finished in chat once the Mac was back. Buffer refused the first comment (paid plan only). Saksham disliked 01 Hype Drop, so it was not posted; he asked to post Day 8 in both Hanging Tag (05) and Bold Blue (04), with a Helvetica-style font (Inter Tight). This entry is the Bold Blue post.",
    "story_theme": "04-kinetic-color"
@@ -341,8 +341,8 @@
    "story_theme": "02-hisaab-receipt",
    "commit": "a710967f9450c113f36bc8936fde73cc9f5a75d4",
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 39.4,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 85.4,
     "views": 334,
     "reach": 292,
     "likes": 4,
@@ -350,13 +350,13 @@
     "saves": 2,
     "shares": 0,
     "eng_rate_pct": 2.4,
-    "avg_watch_s": 8.03,
-    "total_watch_min": 40.42,
     "story": {
      "views": 2,
      "reach": 0,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 8.03,
+    "total_watch_min": 40.42
    },
    "note": "Pre-made spec + VO (7 Dec batch), rendered in this run; no Mac needed. Versus stamp shortened to '5x daam.' so it no longer wrapped onto the source line. Sample prices marked on screen and in caption.",
    "instagram_url": null
@@ -382,22 +382,22 @@
    "commit": "fbbb8fc7774b2f969d16564653a505a35350534c",
    "thumbnail_offset_ms": 4000,
    "metrics": {
-    "as_of_utc": "2026-12-10T06:54",
-    "hours_after_post": 15.3,
-    "views": 138,
-    "reach": 115,
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 61.3,
+    "views": 155,
+    "reach": 129,
     "likes": 2,
     "comments": 0,
     "saves": 0,
     "shares": 0,
-    "eng_rate_pct": 2.61,
-    "avg_watch_s": 4.72,
-    "total_watch_min": 9.44,
+    "eng_rate_pct": 2.33,
     "story": {
      "views": 7,
      "reach": 7,
      "replies": 0
-    }
+    },
+    "avg_watch_s": 4.78,
+    "total_watch_min": 11
    },
    "note": "Pre-rendered and approved by Saksham (7 Dec batch); posted as is, no Mac needed. Cover set to 4.0 s (full '100 log. 2 second. 80 gaye.' board) instead of 0 s, because frame 0 of the Split-Flap is an almost empty board. Buffer upload_asset now asks for extra connector permissions; posting with the jsDelivr URL directly in assets still works.",
    "instagram_url": "https://www.instagram.com/reel/Dgu6FHDTFna/"
@@ -417,16 +417,28 @@
    "duration_s": 27.3,
    "buffer_reel_id": "6b1acbf677f57f7ee1e06828",
    "buffer_story_id": "6b1acc01b32f808e3e9071eb",
-   "story_ist": "2026-12-10 22:05",
+   "story_ist": null,
    "story_link": "https://thrdngl.com/fashion",
    "story_theme": "04-kinetic-color",
    "commit": "8ffc9dd4e3c0afb6bda68a7c3cce135d1a33e59e",
    "thumbnail_offset_ms": 500,
    "metrics": {
-    "as_of_utc": "2026-12-10T16:10",
-    "note": "published 15:58 UTC; Buffer has no metrics yet"
+    "as_of_utc": "2026-12-12T04:54",
+    "hours_after_post": 36.9,
+    "views": 163,
+    "reach": 146,
+    "likes": 1,
+    "comments": 0,
+    "saves": 2,
+    "shares": 1,
+    "eng_rate_pct": 3.42,
+    "story": {
+     "note": "story 6b1acc01b32f808e3e9071eb failed in Buffer (unknown error), never posted"
+    },
+    "avg_watch_s": 2.79,
+    "total_watch_min": 6.98
    },
-   "note": "Pre-made spec + VO (7 Dec batch), rendered in chat at 21:24 IST after Saksham asked 'todays reel ?'; no record of today's scheduled run. Hook kicker and first line moved to at=0 so '₹50,000 mein' is fully on screen by 0.2 s (was blank until ~0.5 s). Cover at 0.5 s. Budget adds to ₹50,000 (7k+27k+4k+8k+4k)."
+   "note": "Pre-made spec + VO (7 Dec batch), rendered in chat at 21:24 IST after Saksham asked 'todays reel ?'; no record of today's scheduled run. Hook kicker and first line moved to at=0 so '₹50,000 mein' is fully on screen by 0.2 s (was blank until ~0.5 s). Cover at 0.5 s. Budget adds to ₹50,000 (7k+27k+4k+8k+4k). Story 6b1acc01b32f808e3e9071eb failed in Buffer ('unknown error') and was never posted; not retried (stale by 12 Dec)."
   },
   {
    "day": 12,
@@ -447,7 +459,9 @@
    "story_link": "https://thrdngl.com/fashion",
    "commit": "470c149229a9e6ca43cc0ce79d114c165d9e7c64",
    "thumbnail_offset_ms": 2600,
-   "metrics": {},
+   "metrics": {
+    "note": "published 14:07 UTC 12 Dec; Buffer has no metrics yet"
+   },
    "note": "First Reel back in the old cairo style on Saksham's request (12 Dec, in chat). Pre-made VO (7 Dec batch); spec rewritten from v2 to v1 with the same say text. Cover at 2.6 s (coin at 10, both pills in).",
    "instagram_url": "https://www.instagram.com/reel/Dg2emVmAJIM/"
   }
@@ -530,6 +544,12 @@
    "run_ist": "19:22 (in chat)",
    "result": "Saksham: 'stick to previous video style only'. PLAYBOOK/SPEC switched to cairo only. Scheduled task had been on hold since 11 Dec (computer not connected); no Reel on 11 Dec. Day 12 made in cairo and scheduled: Reel 21:00, story 21:40; then published now at 19:33 on his request, story moved to 20:10.",
    "next": "Day 13 on 2026-12-13 at the 21:00 slot: convert the pre-made v2 spec to v1, re-render in cairo from specs/day13.mp3 (do NOT post the Split-Flap file)"
+  },
+  {
+   "date": "2026-12-12",
+   "run_ist": "19:36 (scheduled 15:43, fired ~4h late)",
+   "result": "No new Reel: Day 12 was already made in chat today and went live at 19:37 (switched to publish-now in Buffer), story 20:10. Metrics updated for Days 1-11 (Buffer data as of 04:54 UTC). Day 13 spec converted v2->v1 (same say text) and re-rendered in cairo from specs/day13.mp3 (23.1s, overwrites the retired Split-Flap file) plus story PNG; not scheduled. Day 11 story found in Buffer error state (never posted).",
+   "next": "Day 13 on 2026-12-13 at the 21:00 slot: cairo MP4 and story already in reels/ (cover ~2,400 ms); just write the caption and schedule. Day 16 is the first day with no pre-made VO: the 15 Dec run should do a VO batch on the Mac (credits were 732 on 7 Dec)."
   }
  ]
 }

@@ -2,25 +2,32 @@
  "day": 13,
  "slug": "day13-1000-visitors-10-orders",
  "topic": "Website pe 1,000 log aaye, 10 ne khareeda. Baaki 990 kahan gaye?",
- "theme": "09-split-flap",
+ "engine": "cairo",
+ "subtitles": true,
  "scenes": [
   {
-   "layout": "hook",
+   "heading": "1,000 visitors. 10 orders.",
    "say": "Hazaar log website pe aaye. Sirf das ne khareeda.",
+   "layout": "stat",
    "source": "Illustrative numbers",
-   "kicker": {
-    "text": "WEBSITE KA HISAAB",
-    "at": 0.05
-   },
-   "lines": [
-    {
-     "text": "1,000 visitors.",
-     "at": 0.1
-    }
-   ],
-   "punch": {
-    "text": "10 orders.",
-    "at": "Sirf das"
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 1000,
+    "count_dur": 0.8,
+    "label": "log website pe aaye",
+    "pills": [
+     {
+      "text": "Website ka hisaab",
+      "at": "Hazaar",
+      "color": "orange"
+     },
+     {
+      "text": "Sirf 10 ne khareeda",
+      "at": "Sirf das",
+      "color": "red"
+     }
+    ]
    },
    "subs": [
     {
@@ -34,38 +41,49 @@
    ]
   },
   {
-   "layout": "list",
+   "heading": "990 kahan gaye?",
    "say": "Teen sau product page tak pahunche. Sau ne cart mein daala. Chaalees checkout tak. Das ne pay kiya.",
+   "layout": "bars",
    "source": "Illustrative numbers",
-   "title": {
-    "text": "990 kahan gaye?",
-    "at": 0.05
-   },
-   "rows": [
-    {
-     "label": "Product page",
-     "value": "300",
-     "at": "Teen sau"
-    },
-    {
-     "label": "Add to cart",
-     "value": "100",
-     "at": "cart"
-    },
-    {
-     "label": "Checkout",
-     "value": "40",
-     "at": "Chaalees"
+   "params": {
+    "grow_at": 0.1,
+    "bars": [
+     {
+      "label": "Visitors",
+      "value": 1000,
+      "show": "1,000"
+     },
+     {
+      "label": "Product page",
+      "value": 300,
+      "show": "300",
+      "color": "yellow"
+     },
+     {
+      "label": "Cart",
+      "value": 100,
+      "show": "100",
+      "color": "orange"
+     },
+     {
+      "label": "Checkout",
+      "value": 40,
+      "show": "40",
+      "color": "purple"
+     },
+     {
+      "label": "Paid",
+      "value": 10,
+      "show": "10",
+      "color": "green"
+     }
+    ],
+    "highlight": {
+     "index": 4,
+     "text": "Sirf 1%",
+     "at": "pay kiya",
+     "color": "red"
     }
-   ],
-   "total": {
-    "label": "Paid",
-    "value": "10",
-    "at": "Das ne"
-   },
-   "stamp": {
-    "text": "1%",
-    "at": "pay kiya"
    },
    "subs": [
     {
@@ -87,29 +105,28 @@
    ]
   },
   {
-   "layout": "steps",
+   "heading": "Fix: yeh 3 cheezein",
    "say": "Fix: product page pe size chart aur asli photos. Cart chhodne walon ko WhatsApp reminder. Aur checkout pe COD.",
-   "title": {
-    "text": "Fix",
-    "at": 0.05
+   "layout": "checklist",
+   "params": {
+    "items": [
+     {
+      "text": "Size chart + asli photos",
+      "at": "size chart",
+      "kind": "check"
+     },
+     {
+      "text": "Cart chhoda? WhatsApp reminder",
+      "at": "WhatsApp",
+      "kind": "check"
+     },
+     {
+      "text": "Checkout pe COD option",
+      "at": "COD",
+      "kind": "check"
+     }
+    ]
    },
-   "steps": [
-    {
-     "title": "Size chart + asli photos",
-     "sub": "product page pe",
-     "at": "size chart"
-    },
-    {
-     "title": "Cart reminder",
-     "sub": "WhatsApp, 1 ghante mein",
-     "at": "WhatsApp"
-    },
-    {
-     "title": "COD option",
-     "sub": "checkout pe",
-     "at": "COD"
-    }
-   ],
    "subs": [
     {
      "text": "Size chart + asli photos",
@@ -126,27 +143,21 @@
    ]
   },
   {
-   "layout": "cta",
+   "heading": "Customers kho rahe ho?",
    "say": "Tumhari website kahan customers kho rahi hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
-   "kicker": {
-    "text": "Website customers kho rahi hai?",
-    "at": 0.05
-   },
-   "dm": {
-    "text": "DM",
-    "at": "DM karo"
-   },
-   "word": {
-    "text": "AUDIT",
-    "at": "AUDIT"
-   },
-   "offer": {
-    "text": "3 fixes for your page. In 24 hours.",
-    "at": "Chaubees"
-   },
-   "follow": {
-    "text": "Follow @thrdngl.explains",
-    "at": "teen fixes"
+   "layout": "cta",
+   "params": {
+    "follow_at": "Tumhari",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
    },
    "subs": [
     {
@@ -165,11 +176,9 @@
   }
  ],
  "story": {
-  "kicker": "NAYA REEL",
-  "cta": "Tap the link",
   "lines": [
    "1,000 visitors.",
-   "*10 orders.*"
+   "Sirf 10 orders."
   ]
  }
 }
