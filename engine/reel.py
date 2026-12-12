@@ -835,7 +835,8 @@ def story_frame(spec_path, out_png, cta="Tap the link to work with us"):
     hook = spec["scenes"][0]["heading"]
     text(ctx, "NAYA REEL", 540, 470, 40, ORANGE, align="center")
     y = 600
-    for ln in wrap(ctx, hook, 76, 900):
+    lines = spec.get("story", {}).get("lines") or wrap(ctx, hook, 76, 900)
+    for ln in lines:
         w_ = text_w(ctx, ln, 76)
         rrect(ctx, 540 - w_ / 2 - 16, y - 30, w_ + 32, 40, 10); rgb(ctx, YELLOW); ctx.fill()
         text(ctx, ln, 540, y, 76, align="center")

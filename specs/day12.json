@@ -2,157 +2,85 @@
  "day": 12,
  "slug": "day12-campaign-film-10-days",
  "topic": "Brief se delivery tak 10 din: campaign film kaise banti hai",
- "theme": "05-studio-tag",
+ "engine": "cairo",
+ "subtitles": true,
  "scenes": [
   {
-   "layout": "hook",
+   "heading": "1 campaign film. Sirf 10 din.",
    "say": "Ek campaign film. Das din. Ek din bhi zyada nahi.",
-   "kicker": {
-    "text": "INSIDE THRDANGL",
-    "at": 0.05
-   },
-   "lines": [
-    {
-     "text": "1 campaign film.",
-     "at": 0.1
-    }
-   ],
-   "punch": {
-    "text": "10 din.",
-    "at": "Das din"
-   },
-   "subs": [
-    {
-     "text": "1 campaign film",
-     "at": "Ek campaign"
-    },
-    {
-     "text": "10 din. Ek din bhi zyada nahi",
-     "at": "Das din"
-    }
-   ]
-  },
-  {
-   "layout": "steps",
-   "say": "Din ek se teen, brief aur moodboard. Din chaar, shoot. Din paanch se aath, edit, colour, sound. Din nau aur das, delivery.",
-   "title": {
-    "text": "Brief se delivery",
-    "at": 0.05
-   },
-   "steps": [
-    {
-     "title": "Din 1-3: Brief",
-     "sub": "moodboard, location, casting",
-     "at": "Din ek"
-    },
-    {
-     "title": "Din 4: Shoot",
-     "sub": "film + photos ek saath",
-     "at": "Din chaar"
-    },
-    {
-     "title": "Din 5-8: Edit",
-     "sub": "colour, sound, cuts",
-     "at": "Din paanch"
-    },
-    {
-     "title": "Din 9-10: Delivery",
-     "sub": "film, reels, photos",
-     "at": "Din nau"
-    }
-   ],
-   "subs": [
-    {
-     "text": "Din 1-3: brief, moodboard",
-     "at": "Din ek"
-    },
-    {
-     "text": "Din 4: shoot",
-     "at": "Din chaar"
-    },
-    {
-     "text": "Din 5-8: edit, colour, sound",
-     "at": "Din paanch"
-    },
-    {
-     "text": "Din 9-10: delivery",
-     "at": "Din nau"
-    }
-   ]
-  },
-  {
    "layout": "stat",
-   "say": "Aur ek shoot se nikalte hain pachchees se zyada content pieces.",
-   "source": "Typical project, for illustration",
-   "kicker": {
-    "text": "Ek shoot se",
-    "at": 0.05
-   },
-   "value": {
-    "text": "25+",
-    "at": "pachchees",
-    "count": {
-     "from": 0,
-     "to": 25,
-     "suffix": "+"
-    }
-   },
-   "label": {
-    "text": "content pieces",
-    "at": "content pieces"
+   "params": {
+    "at": 0.1,
+    "from": 1,
+    "to": 10,
+    "count_dur": 0.8,
+    "label": "din, brief se delivery tak",
+    "pills": [
+     {"text": "Inside ThrdAngl", "at": "Ek campaign", "color": "orange"},
+     {"text": "Ek din bhi zyada nahi", "at": "Ek din bhi", "color": "red"}
+    ]
    },
    "subs": [
-    {
-     "text": "Ek shoot se 25+ content pieces",
-     "at": "Aur ek shoot"
-    }
+    {"text": "1 campaign film", "at": "Ek campaign"},
+    {"text": "10 din. Ek din bhi zyada nahi", "at": "Das din"}
    ]
   },
   {
-   "layout": "cta",
-   "say": "Agla drop aa raha hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
-   "kicker": {
-    "text": "Agla drop aa raha hai?",
-    "at": 0.05
-   },
-   "dm": {
-    "text": "DM",
-    "at": "DM karo"
-   },
-   "word": {
-    "text": "AUDIT",
-    "at": "AUDIT"
-   },
-   "offer": {
-    "text": "3 fixes for your page. In 24 hours.",
-    "at": "Chaubees"
-   },
-   "follow": {
-    "text": "Follow @thrdngl.explains",
-    "at": "teen fixes"
+   "heading": "Brief se delivery: din-ba-din",
+   "say": "Din ek se teen, brief aur moodboard. Din chaar, shoot. Din paanch se aath, edit, colour, sound. Din nau aur das, delivery.",
+   "layout": "steps",
+   "params": {
+    "steps": [
+     {"title": "Din 1-3: Brief", "sub": "moodboard, location, casting", "at": "Din ek", "num": "1"},
+     {"title": "Din 4: Shoot", "sub": "film + photos ek saath", "at": "Din chaar", "num": "2", "color": "purple"},
+     {"title": "Din 5-8: Edit", "sub": "colour, sound, cuts", "at": "Din paanch", "num": "3", "color": "blue"},
+     {"title": "Din 9-10: Delivery", "sub": "film, reels, photos", "at": "Din nau", "num": "4", "color": "green"}
+    ]
    },
    "subs": [
-    {
-     "text": "Agla drop aa raha hai?",
-     "at": "Agla"
-    },
-    {
-     "text": "DM \"AUDIT\"",
-     "at": "DM karo"
-    },
-    {
-     "text": "24 hrs mein 3 page fixes",
-     "at": "Chaubees"
-    }
+    {"text": "Din 1-3: brief, moodboard", "at": "Din ek"},
+    {"text": "Din 4: shoot", "at": "Din chaar"},
+    {"text": "Din 5-8: edit, colour, sound", "at": "Din paanch"},
+    {"text": "Din 9-10: delivery", "at": "Din nau"}
+   ]
+  },
+  {
+   "heading": "Ek shoot se kitna content?",
+   "say": "Aur ek shoot se nikalte hain pachchees se zyada content pieces.",
+   "layout": "stat",
+   "source": "Typical project, for illustration",
+   "params": {
+    "at": "ek shoot",
+    "from": 0,
+    "to": 25,
+    "suffix": "+",
+    "count_dur": 1.0,
+    "label": "content pieces",
+    "pills": [
+     {"text": "Film + reels + photos", "at": "content pieces", "color": "yellow"}
+    ]
+   },
+   "subs": [
+    {"text": "Ek shoot se 25+ content pieces", "at": "Aur ek shoot"}
+   ]
+  },
+  {
+   "heading": "Agla drop aa raha hai?",
+   "say": "Agla drop aa raha hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Agla drop",
+    "lines": [
+     {"text": "3 fixes for your page. In 24 hours.", "at": "Chaubees"}
+    ],
+    "dm": {"text": "DM \"AUDIT\" = 3 fixes in 24 hrs", "at": "DM karo"}
+   },
+   "subs": [
+    {"text": "Agla drop aa raha hai?", "at": "Agla"},
+    {"text": "DM \"AUDIT\"", "at": "DM karo"},
+    {"text": "24 hrs mein 3 page fixes", "at": "Chaubees"}
    ]
   }
  ],
- "story": {
-  "kicker": "NAYA REEL",
-  "cta": "Tap the link",
-  "lines": [
-   "1 campaign film.",
-   "*10 din.*"
-  ]
- }
+ "story": {"lines": ["1 campaign film.", "Sirf 10 din."]}
 }
