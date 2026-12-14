@@ -2,29 +2,33 @@
  "day": 14,
  "slug": "day14-product-photos",
  "topic": "Tumhare product photos tumhari sales gira rahe hain",
- "theme": "02-hisaab-receipt",
+ "engine": "cairo",
+ "subtitles": true,
  "scenes": [
   {
-   "layout": "hook",
+   "heading": "Same tee. 3x sales.",
    "say": "Same tee, do photos. Ek se teen guna zyada sales.",
+   "layout": "stat",
    "source": "Illustrative conversion rates",
-   "kicker": {
-    "text": "PRODUCT PHOTOS",
-    "at": 0.05
-   },
-   "lines": [
-    {
-     "text": "Same tee.",
-     "at": 0.1
-    },
-    {
-     "text": "Do photos.",
-     "at": "do photos"
-    }
-   ],
-   "punch": {
-    "text": "3x sales",
-    "at": "teen guna"
+   "params": {
+    "at": 0.1,
+    "from": 1,
+    "to": 3,
+    "suffix": "x",
+    "count_dur": 0.8,
+    "label": "zyada sales, same tee",
+    "pills": [
+     {
+      "text": "Product photos ka hisaab",
+      "at": "Same tee",
+      "color": "orange"
+     },
+     {
+      "text": "Sirf photo badli",
+      "at": "teen guna",
+      "color": "green"
+     }
+    ]
    },
    "subs": [
     {
@@ -38,29 +42,29 @@
    ]
   },
   {
-   "layout": "versus",
+   "heading": "Flat lay vs model",
    "say": "Flat lay pe sau mein se ek kharidta hai. Model pe, sau mein se teen.",
+   "layout": "versus",
    "source": "Illustrative conversion rates",
-   "title": {
-    "text": "Flat lay vs model",
-    "at": 0.05
-   },
-   "left": {
-    "title": "Flat lay",
-    "value": "1%",
-    "sub": "100 mein 1",
-    "at": "Flat lay"
-   },
-   "right": {
-    "title": "Model pe",
-    "value": "3%",
-    "sub": "100 mein 3",
-    "at": "Model pe",
-    "accent": true
-   },
-   "result": {
-    "text": "Same kapda, 3x orders",
-    "at": "sau mein se teen"
+   "params": {
+    "left": {
+     "title": "Flat lay",
+     "value": "1%",
+     "sub": "100 mein 1",
+     "at": "Flat lay"
+    },
+    "right": {
+     "title": "Model pe",
+     "value": "3%",
+     "sub": "100 mein 3",
+     "at": "Model pe",
+     "color": "green"
+    },
+    "result": {
+     "text": "Same kapda, 3x orders",
+     "at": "sau mein se teen",
+     "color": "green"
+    }
    },
    "subs": [
     {
@@ -74,29 +78,33 @@
    ]
   },
   {
-   "layout": "steps",
+   "heading": "Har product, 3 photos",
    "say": "Har product ke liye teen photos. Model pe fit, kapde ka close-up, aur size ke saath model ki height.",
-   "title": {
-    "text": "Har product, 3 photos",
-    "at": 0.05
+   "layout": "steps",
+   "params": {
+    "steps": [
+     {
+      "title": "Model pe fit",
+      "sub": "aage, peeche, side",
+      "at": "Model pe fit",
+      "num": "1"
+     },
+     {
+      "title": "Fabric close-up",
+      "sub": "stitching, texture",
+      "at": "close-up",
+      "num": "2",
+      "color": "purple"
+     },
+     {
+      "title": "Size + height",
+      "sub": "model 5'10\", wears M",
+      "at": "size ke saath",
+      "num": "3",
+      "color": "green"
+     }
+    ]
    },
-   "steps": [
-    {
-     "title": "Model pe fit",
-     "sub": "aage, peeche, side",
-     "at": "Model pe fit"
-    },
-    {
-     "title": "Fabric close-up",
-     "sub": "stitching, texture",
-     "at": "close-up"
-    },
-    {
-     "title": "Size + height",
-     "sub": "model 5'10\", wears M",
-     "at": "size ke saath"
-    }
-   ],
    "subs": [
     {
      "text": "Har product, 3 photos",
@@ -117,27 +125,21 @@
    ]
   },
   {
-   "layout": "cta",
+   "heading": "Photos se sales gir rahi?",
    "say": "Tumhari photos sales gira rahi hain? DM karo AUDIT. Chaubees ghante mein teen fixes.",
-   "kicker": {
-    "text": "Photos sales gira rahi hain?",
-    "at": 0.05
-   },
-   "dm": {
-    "text": "DM",
-    "at": "DM karo"
-   },
-   "word": {
-    "text": "AUDIT",
-    "at": "AUDIT"
-   },
-   "offer": {
-    "text": "3 fixes for your page. In 24 hours.",
-    "at": "Chaubees"
-   },
-   "follow": {
-    "text": "Follow @thrdngl.explains",
-    "at": "teen fixes"
+   "layout": "cta",
+   "params": {
+    "follow_at": "Tumhari",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
    },
    "subs": [
     {
@@ -156,12 +158,9 @@
   }
  ],
  "story": {
-  "kicker": "NAYA REEL",
-  "cta": "Tap the link",
   "lines": [
-   "Same tee.",
-   "Do photos.",
-   "*3x sales.*"
+   "Same tee. Do photos.",
+   "3x sales."
   ]
  }
 }
