@@ -595,6 +595,12 @@
    "run_ist": "16:49 (scheduled 15:43, fired ~1h late)",
    "result": "No run on 13 Dec (no commit, nothing in Buffer), so Day 13 goes today. Day 13 (cairo, pre-rendered 12 Dec) scheduled: Reel 21:00, story 21:40, caption B. Metrics updated for Days 1-12 (Buffer data as of 14 Dec 02:55 UTC). Day 12 (first cairo Reel back) weak at 36.8h: 80 views, 3.6s avg watch. Day 14 spec converted v2->v1 and pre-rendered in cairo from specs/day14.mp3 (23.2s) plus story PNG; not scheduled.",
    "next": "Day 14 on 2026-12-15 at the 18:00 slot (rotation [(14-2)%3]): cairo MP4 and story already in reels/ (cover ~3,000 ms, once the 'Sirf photo badli' pill is in); write the caption (variant A) and schedule. Day 14 run also writes the week-2 review. Day 15: re-render in cairo from specs/day15.mp3 (convert spec v2->v1). Day 16 has no pre-made VO: needs the Mac for a VO batch (credits were 732 on 7 Dec, likely too few for 7 VOs; month resets)."
+  },
+  {
+   "date": "2026-12-14",
+   "run_ist": "16:55 (manual re-run of the scheduled task)",
+   "result": "No new Reel: Day 13 already scheduled today (Reel 21:00, story 21:40, checked in Buffer). Buffer metrics unchanged since 14 Dec 02:55 UTC (already logged). Prep: Day 15 spec converted v2->v1 and re-rendered in cairo from specs/day15.mp3 (18.9s, cover 1,500 ms, overwrites the retired Split-Flap file) plus story PNG. Mac reachable: ElevenLabs had only 480 credits, so no 7-day batch; Day 16 (GSM, How brands work) written in spec v1, VO generated (396 chars, 26.1s; credits 480 -> 84), rendered in cairo (27.7s, cover 1,500 ms) plus story PNG. Not scheduled. Credits (9,916/10,000 used) cannot cover Day 17+ until the monthly reset; any upgrade is Saksham's call.",
+   "next": "Day 14 on 2026-12-15 at the 18:00 slot (cover ~3,000 ms, caption A; also write the week-2 review). Day 15 on 16 Dec at 19:30 (cover 1,500 ms), Day 16 on 17 Dec at 21:00 (cover 1,500 ms): MP4s and story PNGs already in reels/, just caption and schedule. Day 17 (18 Dec) has no VO and ElevenLabs has 84 credits: blocked unless credits reset or Saksham upgrades."
   }
  ]
 }

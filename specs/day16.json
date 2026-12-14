@@ -1,0 +1,80 @@
+{
+ "day": 16,
+ "slug": "day16-fabric-gsm",
+ "topic": "Fabric GSM kya hai, aur customer iske liye zyada kyun deta hai",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹499 vs ₹1,499. Farak? GSM.",
+   "say": "Do black tees. Ek chaar sau ninyaanve ki, doosri chaudah sau ninyaanve ki. Farak? GSM.",
+   "layout": "versus",
+   "source": "Sample prices for illustration",
+   "params": {
+    "left": {"title": "Tee A", "value": "₹499", "sub": "180 GSM", "at": 0.0, "color": "red"},
+    "right": {"title": "Tee B", "value": "₹1,499", "sub": "240 GSM", "at": 0.4, "color": "green"},
+    "result": {"text": "Farak: GSM", "at": "Farak", "color": "yellow"}
+   },
+   "subs": [
+    {"text": "Do black tees", "at": "Do black"},
+    {"text": "Ek ₹499 ki", "at": "Ek chaar"},
+    {"text": "Doosri ₹1,499 ki", "at": "doosri"},
+    {"text": "Farak? GSM.", "at": "Farak"}
+   ]
+  },
+  {
+   "heading": "GSM = kapde ka wazan",
+   "say": "GSM matlab ek square meter kapde ka wazan. Ek sau assi GSM, patli tee. Do sau chaalis GSM, heavy aur behtar fall.",
+   "layout": "bars",
+   "params": {
+    "grow_at": "Ek sau assi",
+    "bars": [
+     {"label": "Patli tee", "value": 180, "show": "180 GSM", "color": "red"},
+     {"label": "Heavy tee", "value": 240, "show": "240 GSM", "color": "green"}
+    ],
+    "highlight": {"index": 1, "text": "Mota kapda, behtar fall", "at": "behtar fall", "color": "green"}
+   },
+   "subs": [
+    {"text": "GSM = 1 sq meter kapde ka wazan", "at": "GSM matlab"},
+    {"text": "180 GSM: patli tee", "at": "Ek sau assi"},
+    {"text": "240 GSM: heavy, behtar fall", "at": "Do sau chaalis"}
+   ]
+  },
+  {
+   "heading": "Customer GSM dekh nahi sakta",
+   "say": "Par customer GSM dekh nahi sakta. Toh dikhao: fabric close-up, fall ka video, aur GSM caption mein likho.",
+   "layout": "checklist",
+   "params": {
+    "items": [
+     {"text": "Fabric ka close-up", "at": "close-up", "kind": "check"},
+     {"text": "Fall ka video", "at": "fall ka", "kind": "check"},
+     {"text": "GSM caption mein likho", "at": "caption", "kind": "check"}
+    ]
+   },
+   "subs": [
+    {"text": "Customer GSM dekh nahi sakta", "at": "Par customer"},
+    {"text": "Toh dikhao: fabric close-up", "at": "Toh dikhao"},
+    {"text": "Fall ka video", "at": "fall ka"},
+    {"text": "GSM caption mein likho", "at": "aur GSM"}
+   ]
+  },
+  {
+   "heading": "Apna fabric aise dikhana hai?",
+   "say": "Apna fabric aise dikhana hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Apna",
+    "lines": [
+     {"text": "3 fixes for your page. In 24 hours.", "at": "Chaubees"}
+    ],
+    "dm": {"text": "DM \"AUDIT\" = 3 fixes in 24 hrs", "at": "DM karo"}
+   },
+   "subs": [
+    {"text": "Apna fabric aise dikhana hai?", "at": "Apna"},
+    {"text": "DM \"AUDIT\"", "at": "DM karo"},
+    {"text": "24 hrs mein 3 page fixes", "at": "Chaubees"}
+   ]
+  }
+ ],
+ "story": {"lines": ["₹499 vs ₹1,499.", "Farak? GSM."]}
+}
