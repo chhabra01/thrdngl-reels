@@ -6,7 +6,7 @@ Goal: one explainer Reel a day that gets clothing brand founders to DM "AUDIT" o
 
 - Instagram: @thrdngl.explains, posted through Buffer. Organization "My organization" (id 6b0da4c4cacd91e236d6e34f), Instagram channel id 6b0da9e18541f09ecbf89739. Timezone Asia/Kolkata.
 - VO: ElevenLabs web app (free plan, 10,000 credits a month) in the Claude desktop app's built-in browser on Saksham's Mac. Voice: "Vikas - Natural Indian Male". Type the whole VO as ONE paragraph with " ... " between scenes (pressing Enter breaks the editor). Download Generation 1, then stage it from ~/Downloads.
-- Hosting: commit the MP4 and story PNG to `reels/` in this repo, push, then use `https://cdn.jsdelivr.net/gh/chhabra01/thrdngl-reels@<commit sha>/reels/<file>` as the asset URL in Buffer. jsDelivr refuses files over 20 MB, so keep the MP4 under 20 MB (cairo Reels are about 1-3 MB; check with `ls -l`).
+- Hosting: commit the MP4 and story PNG to `reels/` in this repo, push, then pass `https://cdn.jsdelivr.net/gh/chhabra01/thrdngl-reels@<commit sha>/reels/<file>` to Buffer `upload_asset` (url) and attach the returned asset id in `create_post` (from 15 Dec Buffer refuses a URL as the asset id). jsDelivr refuses files over 20 MB, so keep the MP4 under 20 MB (cairo Reels are about 1-3 MB; check with `ls -l`).
 - Never name real clients. Mark illustrative numbers on screen.
 - **Video style (Saksham, 12 Dec): the previous style ONLY**, i.e. the cairo engine `engine/reel.py` with spec v1 (the hand-drawn look of Days 1-7: yellow-highlight headings, coins, stick figure, city skyline). The HTML engine (`web.py`) and all its themes (Hisaab Receipt, Studio Tag, Bold Blue, Split-Flap, Editorial, …) are retired: Days 8-11 in those styles got ~130-330 views and 3-8 s avg watch vs ~650-1,600 views and 9-18 s for Days 1-7. Never use `web.py` unless Saksham asks again.
 
@@ -34,6 +34,7 @@ Every caption must work in these words, as text and/or hashtags (Saksham's reque
 Rotate variants so we learn what works; record the variant in `log.json`.
 - **A (short):** hook line, one line of value, CTA line, 4 to 5 hashtags.
 - **B (value):** hook line, 3 to 5 short lines that summarise the lesson, CTA line, 4 to 5 hashtags.
+- From Day 15 (week-2 review): rotate B, B, A (B won on views and saves in weeks 1-2).
 Main CTA (from 7 Dec, Saksham approved; 0 DMs on the vague "free brand audit" after ~5,600 views): `DM "AUDIT" and we'll send 3 fixes for your page within 24 hours`. Use it in every caption, and add `Save this for your next drop` as a second line when the topic suits it. (Buffer's free plan refuses `firstComment`, so don't set it.) Do not use "Comment AUDIT" (0 comments so far).
 Always include #clothingbrand #streetwear #content #productionhouse #videography #editing, plus 0 to 2 from the pool: #streetwearbrand #fashionbusiness #indianstreetwear #brandbuilding #startyourbrand #fashionmarketing #contentstrategy #clothingbusiness #d2cbrand.
 
