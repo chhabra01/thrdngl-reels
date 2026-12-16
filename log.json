@@ -585,6 +585,32 @@
     "note": "scheduled 17 Dec 19:30 IST; no metrics yet"
    },
    "note": "Pre-made VO (7 Dec batch), spec converted v2->v1 and re-rendered in cairo on 14 Dec. Stat 1->30 -> receipt 8+6+10+6=30 -> sticky lesson -> CTA. Cover 1.5 s. jsDelivr answered 403 to Buffer for the MP4 (PNG was fine), so the video was uploaded from raw.githubusercontent.com at the same commit instead."
+  },
+  {
+   "day": 16,
+   "slug": "day16-fabric-gsm",
+   "pillar": "How brands work",
+   "theme": null,
+   "engine": "cairo",
+   "hook": "₹499 vs ₹1,499. Farak? GSM.",
+   "posted_ist": "2026-12-18 21:00 (scheduled)",
+   "slot": "21:00 on 18 Dec (17 Dec already taken by Day 15; scheduled ahead by the manual re-run on 16 Dec 22:15 IST)",
+   "caption_variant": "B+keywords",
+   "cta": "DM AUDIT, 3 fixes in 24 hrs + Save this",
+   "vo_chars": 396,
+   "duration_s": 27.7,
+   "buffer_reel_id": "6b22c03e3fd99e01e599c0af",
+   "buffer_story_id": "6b22c03f3fd99e01e599c0b0",
+   "buffer_video_asset_id": "6b22c03186068fc8f8307aa7",
+   "buffer_story_asset_id": "6b22c03203301673a32e9d41",
+   "story_ist": "2026-12-18 21:40",
+   "story_link": "https://thrdngl.com/fashion",
+   "commit": "6ae1e060843a27c53f04c830dff2908ecaea90d2",
+   "thumbnail_offset_ms": 1500,
+   "metrics": {
+    "note": "scheduled 18 Dec 21:00 IST; no metrics yet"
+   },
+   "note": "VO made 14 Dec (credits 480->84), rendered in cairo 14 Dec. Versus ₹499/180 GSM vs ₹1,499/240 GSM -> bars 180 vs 240 -> checklist (close-up, fall video, GSM in caption) -> CTA. Cover 1.5 s (both price cards in). MP4 uploaded to Buffer from raw.githubusercontent.com (jsDelivr 403'd the Day 15 MP4), story PNG from jsDelivr."
   }
  ],
  "runs": [
@@ -695,6 +721,12 @@
    "run_ist": "21:50 (scheduled 15:43, fired ~6h late)",
    "result": "Fired after the 18:00-21:00 window, nothing scheduled for today, so Day 15 (cairo, pre-rendered) scheduled for 17 Dec: Reel 19:30, story 20:10, caption B. Metrics updated for Days 1-14 (Buffer data as of 16 Dec 00:55 UTC). Day 13 at 33h: 205 views, 6.3s avg watch, 4 saves, 3 shares (best cairo post since Day 7 but still under 350). Day 14 at 12h: 125 views, 4.3s. Mac reachable; ElevenLabs still 9,916/10,000 credits used (84 left), no reset yet, so no VO batch. jsDelivr refused Buffer's fetch of the MP4 (403); raw.githubusercontent.com URL worked.",
    "next": "Day 16 (GSM) on 18 Dec at the 21:00 slot: MP4 + story in reels/ (cover 1,500 ms), caption B, upload via upload_asset (if jsDelivr 403s, use raw.githubusercontent.com/<sha>). Day 17 (19 Dec) has no VO and ElevenLabs has 84 credits: blocked unless credits reset or Saksham upgrades. Pending Saksham: OK for one 40-50s length test (30s cap is his rule)."
+  },
+  {
+   "date": "2026-12-16",
+   "run_ist": "22:15 (manual re-run of the scheduled task)",
+   "result": "Today's 18:00-21:00 window had passed and Day 15 was already scheduled for 17 Dec 19:30 by the 21:50 run, so no Reel for today. Day 16 (GSM, cairo, pre-rendered 14 Dec) scheduled ahead for the next free day: Reel 18 Dec 21:00, story 21:40, caption B. Buffer metrics unchanged since 16 Dec 00:55 UTC (already logged). ElevenLabs not rechecked (84 credits at 21:50 IST today).",
+   "next": "17 Dec run: Day 15 already scheduled 19:30, just update metrics (Day 14 at 48h, Day 13 at 72h). 18 Dec run: Day 16 already scheduled 21:00, metrics only. Day 17 (Influencer ₹20k, Money) on 19 Dec at the 18:00 slot ([(17-2)%3]=0), caption A: no VO yet and ElevenLabs has 84 credits, so blocked unless credits reset or Saksham upgrades. Pending Saksham: OK for one 40-50s length test, and the AUDIT DM count."
   }
  ]
 }
