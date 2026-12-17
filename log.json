@@ -567,7 +567,7 @@
    "theme": null,
    "engine": "cairo",
    "hook": "1 shoot. 30 din ka content.",
-   "posted_ist": "2026-12-17 19:30 (scheduled)",
+   "posted_ist": "2026-12-17 19:37 (scheduled 19:30, sent 14:07 UTC)",
    "slot": "19:30 on 17 Dec (run fired 21:50 IST on 16 Dec, after the window; per timing rule moved to next day)",
    "caption_variant": "B+keywords",
    "cta": "DM AUDIT, 3 fixes in 24 hrs + Save this",
@@ -577,14 +577,15 @@
    "buffer_story_id": "6b22baa6035811b39f952057",
    "buffer_video_asset_id": "6b22ba95dc31d5e6d5fb07de",
    "buffer_story_asset_id": "6b22ba8ce1b5aa6940c1cb7d",
-   "story_ist": "2026-12-17 20:10",
+   "story_ist": "2026-12-17 20:10 (sent)",
    "story_link": "https://thrdngl.com/fashion",
    "commit": "a1c7f41fd28e58860e1f6612832dd46bc066f3fc",
    "thumbnail_offset_ms": 1500,
    "metrics": {
-    "note": "scheduled 17 Dec 19:30 IST; no metrics yet"
+    "note": "sent 17 Dec 19:37 IST; Buffer metrics not refreshed yet (last refresh 16 Dec 23:55 UTC)"
    },
-   "note": "Pre-made VO (7 Dec batch), spec converted v2->v1 and re-rendered in cairo on 14 Dec. Stat 1->30 -> receipt 8+6+10+6=30 -> sticky lesson -> CTA. Cover 1.5 s. jsDelivr answered 403 to Buffer for the MP4 (PNG was fine), so the video was uploaded from raw.githubusercontent.com at the same commit instead."
+   "note": "Pre-made VO (7 Dec batch), spec converted v2->v1 and re-rendered in cairo on 14 Dec. Stat 1->30 -> receipt 8+6+10+6=30 -> sticky lesson -> CTA. Cover 1.5 s. jsDelivr answered 403 to Buffer for the MP4 (PNG was fine), so the video was uploaded from raw.githubusercontent.com at the same commit instead.",
+   "instagram_url": "https://www.instagram.com/reel/DhDWfI4tFTo/"
   },
   {
    "day": 16,
@@ -733,6 +734,12 @@
    "run_ist": "16:31 (scheduled 15:43, fired ~50 min late)",
    "result": "No new Reel: Day 15 already scheduled for today (Reel 19:30, story 20:10, both checked 'scheduled' in Buffer); Day 16 scheduled 18 Dec 21:00 / 21:40 (checked). Metrics updated for Days 1-14 (Buffer data as of 16 Dec 23:55 UTC); Day 14 at 35h 125 views / 4.3s, Day 13 206 / 6.3s. Mac reachable; ElevenLabs still 84 credits (9,916/10,000), so no VO. Day 17 spec (influencer ₹20k, Money) written in spec v1 and layout-checked with a silent-audio preview (all 4 frames clean, story PNG hook fits on two lines); not rendered (no VO).",
    "next": "18 Dec run: Day 16 already scheduled 21:00, metrics only (Day 15 at ~24h). Day 17 on 19 Dec at the 18:00 slot ([(17-2)%3]=0), caption A: specs/day17.json is ready; needs the VO (421 chars) once ElevenLabs credits reset or Saksham upgrades, then render, commit and schedule. Without credits, 19 Dec gets no Reel. Pending Saksham: credits decision, OK for one 40-50s length test, AUDIT DM count."
+  },
+  {
+   "date": "2026-12-17",
+   "run_ist": "21:21 (manual re-run of the scheduled task)",
+   "result": "No new Reel: today's 18:00-21:00 window has passed and Day 15 already went out today (Reel sent 19:37 IST, https://www.instagram.com/reel/DhDWfI4tFTo/; story sent 20:10). Day 16 still scheduled 18 Dec 21:00 / story 21:40 (checked). Buffer metrics unchanged since 16 Dec 23:55 UTC (already logged), so no metric updates. Mac reachable; ElevenLabs rechecked: still 84 credits, so Day 17 VO not generated.",
+   "next": "18 Dec run: Day 16 already scheduled 21:00, metrics only (Day 15 at ~24h). Day 17 on 19 Dec at the 18:00 slot, caption A: specs/day17.json ready, needs the VO (421 chars) once ElevenLabs credits reset or Saksham upgrades. Without credits, 19 Dec gets no Reel. Pending Saksham: credits decision, OK for one 40-50s length test, AUDIT DM count."
   }
  ]
 }
