@@ -1,0 +1,90 @@
+{
+ "day": 17,
+ "slug": "day17-influencer-20k-3-sales",
+ "topic": "Influencer ko ₹20k diye, 3 sales aayi. Galti kahan hui?",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹20,000 diye. Sirf 3 sales.",
+   "say": "Influencer ko bees hazaar diye. Sales aayi sirf teen.",
+   "layout": "stat",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 20000,
+    "rupee": true,
+    "count_dur": 0.8,
+    "label": "influencer ki fees",
+    "pills": [
+     {"text": "1 collab ka hisaab", "at": "Influencer", "color": "orange"},
+     {"text": "Sirf 3 sales", "at": "sirf teen", "color": "red"}
+    ]
+   },
+   "subs": [
+    {"text": "Influencer ko ₹20,000 diye", "at": "Influencer"},
+    {"text": "Sales aayi sirf 3", "at": "Sales aayi"}
+   ]
+  },
+  {
+   "heading": "1 order = ₹6,667",
+   "say": "Fees bees hazaar. Teen orders, chaudah sau ninyaanve ke. Wapas aaye lagbhag paintaalis sau. Har order pada chhiyaasath sau ka.",
+   "layout": "receipt",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "title": "1 COLLAB",
+    "card_at": 0.1,
+    "rows": [
+     {"label": "Fees", "value": "−₹20,000", "at": "Fees"},
+     {"label": "Orders", "value": "3 × ₹1,499", "at": "Teen orders"},
+     {"label": "Wapas aaye", "value": "₹4,497", "at": "Wapas aaye"}
+    ],
+    "total": {"label": "HAR ORDER", "value": "₹6,667", "at": "Har order", "color": "red"}
+   },
+   "subs": [
+    {"text": "Fees ₹20,000", "at": "Fees"},
+    {"text": "3 orders × ₹1,499", "at": "Teen orders"},
+    {"text": "Wapas aaye ~₹4,500", "at": "Wapas aaye"},
+    {"text": "Har order: ₹6,667 ka", "at": "Har order"}
+   ]
+  },
+  {
+   "heading": "Galti kahan hui? 3 jagah.",
+   "say": "Galti ek: uske followers tumhare buyers nahi the. Do: koi brief nahi, product sirf teen second dikha. Teen: na code, na link, toh tracking zero.",
+   "layout": "checklist",
+   "params": {
+    "items": [
+     {"text": "Audience match nahi", "at": "buyers nahi", "kind": "x"},
+     {"text": "Brief nahi: product 3 sec", "at": "koi brief", "kind": "x"},
+     {"text": "Na code, na link: tracking 0", "at": "na code", "kind": "x"}
+    ]
+   },
+   "subs": [
+    {"text": "1: followers, buyers nahi", "at": "Galti ek"},
+    {"text": "2: koi brief nahi", "at": "Do: koi"},
+    {"text": "Product sirf 3 second", "at": "product sirf"},
+    {"text": "3: na code, na link", "at": "Teen: na"},
+    {"text": "Tracking zero", "at": "toh tracking"}
+   ]
+  },
+  {
+   "heading": "Agla collab flop nahi hoga",
+   "say": "Agla collab flop nahi hona chahiye? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Agla",
+    "lines": [
+     {"text": "3 fixes for your page. In 24 hours.", "at": "Chaubees"}
+    ],
+    "dm": {"text": "DM \"AUDIT\" = 3 fixes in 24 hrs", "at": "DM karo"}
+   },
+   "subs": [
+    {"text": "Agla collab flop nahi hona chahiye?", "at": "Agla"},
+    {"text": "DM \"AUDIT\"", "at": "DM karo"},
+    {"text": "24 hrs mein 3 page fixes", "at": "Chaubees"}
+   ]
+  }
+ ],
+ "story": {"lines": ["₹20,000 influencer ko.", "Sirf 3 sales."]}
+}
