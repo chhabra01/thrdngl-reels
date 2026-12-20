@@ -1,0 +1,172 @@
+{
+ "day": 18,
+ "slug": "day18-10-minute-audit",
+ "topic": "Hum kisi bhi brand ka Instagram 10 minute mein kaise judge karte hain",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "10 min. 5 checks. Pass?",
+   "say": "Kisi bhi clothing brand ka Instagram, hum das minute mein judge karte hain. Sirf paanch checks.",
+   "layout": "stat",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 10,
+    "suffix": " min",
+    "count_dur": 0.8,
+    "label": "ek page ka audit",
+    "pills": [
+     {
+      "text": "Inside ThrdAngl",
+      "at": "Kisi bhi",
+      "color": "orange"
+     },
+     {
+      "text": "Sirf 5 checks",
+      "at": "paanch checks",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Kisi bhi clothing brand ka Insta",
+     "at": "Kisi bhi"
+    },
+    {
+     "text": "Hum 10 minute mein judge karte hain",
+     "at": "hum das"
+    },
+    {
+     "text": "Sirf 5 checks",
+     "at": "Sirf paanch"
+    }
+   ]
+  },
+  {
+   "heading": "Check 1-3: pehli nazar",
+   "say": "Ek: pehli teen reels ke pehle do second. Do: bio padh ke samajh aata hai kya bechte ho? Teen: price aur size dikhte hain?",
+   "layout": "checklist",
+   "params": {
+    "items": [
+     {
+      "text": "Reels ke pehle 2 second",
+      "at": "pehle do second",
+      "kind": "check"
+     },
+     {
+      "text": "Bio: kya bechte ho, saaf?",
+      "at": "bio padh",
+      "kind": "check"
+     },
+     {
+      "text": "Price + size dikhte hain?",
+      "at": "price aur size",
+      "kind": "check"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "1: pehli 3 reels",
+     "at": "Ek: pehli"
+    },
+    {
+     "text": "Pehle 2 second",
+     "at": "pehle do"
+    },
+    {
+     "text": "2: bio se samajh aata hai?",
+     "at": "Do: bio"
+    },
+    {
+     "text": "3: price aur size dikhte hain?",
+     "at": "Teen: price"
+    }
+   ]
+  },
+  {
+   "heading": "Check 4-5: kapda aur rhythm",
+   "say": "Chaar: kapda insaan pe dikhta hai, ya sirf flat lay? Paanch: hafte mein kitni posts, fixed din pe? Har check ka ek point.",
+   "layout": "icons",
+   "params": {
+    "items": [
+     {
+      "icon": "tee",
+      "text": "Kapda insaan pe?",
+      "at": "kapda insaan",
+      "color": "white"
+     },
+     {
+      "icon": "calendar",
+      "text": "Fixed din, har hafte",
+      "at": "hafte mein",
+      "color": "white"
+     }
+    ],
+    "highlight": {
+     "text": "Score: ? / 5",
+     "at": "Har check",
+     "color": "yellow"
+    }
+   },
+   "subs": [
+    {
+     "text": "4: kapda insaan pe dikhta hai?",
+     "at": "Chaar"
+    },
+    {
+     "text": "Ya sirf flat lay?",
+     "at": "ya sirf"
+    },
+    {
+     "text": "5: hafte mein kitni posts?",
+     "at": "Paanch: hafte"
+    },
+    {
+     "text": "Har check = 1 point",
+     "at": "Har check"
+    }
+   ]
+  },
+  {
+   "heading": "Tumhara score kitna hai?",
+   "say": "Tumhara score jaanna hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Tumhara",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Tumhara score jaanna hai?",
+     "at": "Tumhara"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "10 minute. 5 checks.",
+   "Tumhara page pass hoga?"
+  ]
+ }
+}
