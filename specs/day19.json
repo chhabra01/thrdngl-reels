@@ -1,0 +1,172 @@
+{
+ "day": 19,
+ "slug": "day19-packaging-40-rupees",
+ "topic": "Packaging pe ₹40 zyada lagao, returns aur UGC dono badlenge",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹40 extra box pe. Worth it?",
+   "say": "Packaging pe chaalees rupaye zyada. Sau orders pe chaar hazaar ka kharcha. Badle mein kya milta hai?",
+   "layout": "stat",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 40,
+    "rupee": true,
+    "count_dur": 0.8,
+    "label": "extra har order pe",
+    "pills": [
+     {
+      "text": "100 orders = ₹4,000",
+      "at": "Sau orders",
+      "color": "orange"
+     },
+     {
+      "text": "Badle mein kya?",
+      "at": "Badle mein",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Packaging pe ₹40 zyada",
+     "at": "Packaging pe"
+    },
+    {
+     "text": "100 orders pe ₹4,000 kharcha",
+     "at": "Sau orders"
+    },
+    {
+     "text": "Badle mein kya milta hai?",
+     "at": "Badle mein"
+    }
+   ],
+   "source": "Sample numbers for illustration"
+  },
+  {
+   "heading": "Plain box vs achha box",
+   "say": "Plain box pe, sau mein se do log unboxing post karte hain. Achhe box pe, aath. Matlab aath free reels, customers se.",
+   "layout": "bars",
+   "params": {
+    "grow_at": "Plain box",
+    "bars": [
+     {
+      "label": "Plain box",
+      "value": 2,
+      "show": "2 posts",
+      "color": "red"
+     },
+     {
+      "label": "Achha box",
+      "value": 8,
+      "show": "8 posts",
+      "color": "green"
+     }
+    ],
+    "highlight": {
+     "index": 1,
+     "text": "8 free reels (UGC)",
+     "at": "aath free",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "Plain box: 100 mein se 2 post",
+     "at": "Plain box"
+    },
+    {
+     "text": "Achha box: 8",
+     "at": "Achhe box"
+    },
+    {
+     "text": "8 free reels, customers se",
+     "at": "Matlab aath"
+    }
+   ],
+   "source": "Sample numbers for illustration"
+  },
+  {
+   "heading": "Box mein kya daalo?",
+   "say": "Box mein daalo: haath se likha thank you card, size exchange ka QR, taaki return nahi exchange ho, aur ek line: humein tag karo.",
+   "layout": "checklist",
+   "params": {
+    "items": [
+     {
+      "text": "Haath se likha thank you card",
+      "at": "thank you",
+      "kind": "check"
+     },
+     {
+      "text": "Size exchange QR: return nahi",
+      "at": "size exchange",
+      "kind": "check"
+     },
+     {
+      "text": "Ek line: \"Humein tag karo\"",
+      "at": "humein tag",
+      "kind": "check"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Thank you card, haath se likha",
+     "at": "haath se"
+    },
+    {
+     "text": "Size exchange ka QR",
+     "at": "size exchange"
+    },
+    {
+     "text": "Return nahi, exchange",
+     "at": "taaki return"
+    },
+    {
+     "text": "\"Humein tag karo\"",
+     "at": "humein tag"
+    }
+   ]
+  },
+  {
+   "heading": "Tumhara unboxing pass?",
+   "say": "Tumhara unboxing kaisa dikhta hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Tumhara",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Tumhara unboxing kaisa hai?",
+     "at": "Tumhara"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "₹40 extra box pe.",
+   "4x zyada UGC?"
+  ]
+ }
+}
