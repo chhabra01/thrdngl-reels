@@ -1,0 +1,180 @@
+{
+ "day": 20,
+ "slug": "day20-5-hooks-2-seconds",
+ "topic": "Pehle 2 second: 5 hooks jo clothing brands ke liye kaam karte hain",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "Naya hook. 4x log ruke.",
+   "say": "Same reel. Sirf pehle do second badle, aur chaar guna zyada log ruke.",
+   "layout": "stat",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 1,
+    "to": 4,
+    "suffix": "x",
+    "count_dur": 0.8,
+    "label": "zyada log ruke",
+    "pills": [
+     {
+      "text": "Same tee, same reel",
+      "at": "Same reel",
+      "color": "orange"
+     },
+     {
+      "text": "Sirf pehle 2 second badle",
+      "at": "Sirf pehle",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Same reel",
+     "at": "Same reel"
+    },
+    {
+     "text": "Sirf pehle 2 second badle",
+     "at": "Sirf pehle"
+    },
+    {
+     "text": "4x zyada log ruke",
+     "at": "chaar guna"
+    }
+   ]
+  },
+  {
+   "heading": "5 hooks. Pehle 2 second.",
+   "say": "Ek, price pehle. Do, sawaal: yeh tee chaudah sau ninyaanve ki kyun? Teen, before after. Chaar, fabric close-up, awaaz ke saath. Paanch, galti: yeh mat pehno.",
+   "layout": "steps",
+   "params": {
+    "steps": [
+     {
+      "title": "Price pehle",
+      "sub": "₹1,499 frame 1 pe",
+      "at": "price pehle",
+      "num": "1"
+     },
+     {
+      "title": "Sawaal",
+      "sub": "\"Yeh tee ₹1,499 ki kyun?\"",
+      "at": "sawaal",
+      "num": "2",
+      "color": "purple"
+     },
+     {
+      "title": "Before / after",
+      "sub": "plain tee vs styled look",
+      "at": "before after",
+      "num": "3",
+      "color": "blue"
+     },
+     {
+      "title": "Fabric close-up",
+      "sub": "awaaz ke saath (ASMR)",
+      "at": "fabric",
+      "num": "4",
+      "color": "orange"
+     },
+     {
+      "title": "Galti",
+      "sub": "\"Yeh mat pehno\"",
+      "at": "galti",
+      "num": "5",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "1. Price pehle",
+     "at": "Ek, price"
+    },
+    {
+     "text": "2. \"Yeh tee ₹1,499 ki kyun?\"",
+     "at": "Do, sawaal"
+    },
+    {
+     "text": "3. Before / after",
+     "at": "Teen"
+    },
+    {
+     "text": "4. Fabric close-up, awaaz ke saath",
+     "at": "Chaar"
+    },
+    {
+     "text": "5. Galti: \"Yeh mat pehno\"",
+     "at": "Paanch"
+    }
+   ]
+  },
+  {
+   "heading": "Ek line ki seekh",
+   "say": "Aur haan, kabhi bhi logo se shuru mat karo.",
+   "layout": "sticky",
+   "params": {
+    "at": 0.1,
+    "lines": [
+     {
+      "text": "Logo se shuru mat karo.",
+      "at": "logo se"
+     },
+     {
+      "text": "Number ya sawaal se karo.",
+      "at": "shuru mat"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "point",
+    "label": "BRAND"
+   },
+   "subs": [
+    {
+     "text": "Kabhi logo se shuru mat karo",
+     "at": "Aur haan"
+    }
+   ]
+  },
+  {
+   "heading": "Tumhara hook pass?",
+   "say": "Tumhari reels ka hook kaisa hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Tumhari",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Tumhara hook kaisa hai?",
+     "at": "Tumhari"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "5 hooks.",
+   "Pehle 2 second."
+  ]
+ }
+}

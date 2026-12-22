@@ -1,5 +1,5 @@
 {
- "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. Saksham confirmed 0 AUDIT DMs as of 6 Dec, so no lead yet from any CTA. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO 350-450 chars / max 30s (Saksham, 6 Dec; avg watch is only 9-13s); lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees. CTA CHANGE (6 Dec, Saksham approved): from Day 8 the offer is 'DM \"AUDIT\" and we'll send 3 fixes for your page within 24 hours' in the last scene, the caption and the Reel's first comment. Track DMs against it. THEME TEST (7 Dec, Saksham): from Day 8 Reels use the new HTML engine (engine/web.py) and rotate the 10 approved themes one per day (Day 8 = 01-hype-drop … Day 17 = 10-runway-film); log the theme per post and rank them after Day 17. 7 Dec: Saksham did not like 01 Hype Drop; Day 8 posted twice (05 Hanging Tag 20:15, 04 Bold Blue 21:00), both in Inter Tight: a clean theme A/B on the same script. He wants a Helvetica-style font and a premium look; keep all 10 themes in the test. 7 DEC UPDATE (metrics 09:53 UTC): Day 7 Growth/drop plan hit 1,443 views in only 16.5h with the best saves (27), avg watch (18.2s, first above 14s) and 5.0% eng, despite being 57s. A numbered day-by-day plan opened by a rupee/number calc is the strongest save driver so far; reuse that 'hisaab + steps' shape (Day 11 launch budget, Day 12 brief-to-delivery, Day 13 conversion). Day 6 settled at 1,383 views at 41h. Older posts are flat. Still 0 comments; DMs not visible via Buffer. 7 Dec (later): Saksham likes only 02 Hisaab Receipt, 03 Editorial, 04 Kinetic (Bold Blue), 05 Studio Tag (Hanging Tag) and 09 Split-Flap (now white/Apple-like); the other five themes are out. Days 11-15 re-themed: 11=04, 12=05, 13=02, 14=09, 15=03. Later on 7 Dec: Split-Flap (white) goes 2-3 times a week in place of Editorial; Days 10, 13 and 15 now Split-Flap, Day 14 Hisaab Receipt. 7 Dec: Saksham approved the white Split-Flap sample (smooth motion, calm Epidemic Sound music): use it at least twice a week. Days 10, 13 and 15 are pre-rendered in that style (reels/ day10, day13, day15) and should be posted as is. 8 DEC (metrics 08:54 UTC): Day 8 underperformed badly at ~18h: Hanging Tag 159 views / 4.9s avg watch, Bold Blue 120 views / 3.0s, 1-2 shares, 0-1 saves (Day 7 had 1,443 views and 18s at a similar age). Likely causes: two Reels of the same script 45 min apart split reach, and a 3-5s avg watch says the first 2-3 s of the new HTML-engine videos lose viewers (old cairo Reels held 9-18s). Buffer metrics lag up to 24h, so recheck at 48h before judging themes. Day 7 still growing: 1,588 views, 36 saves, 21 shares. Until Day 9's 48h numbers are in: never post the same script twice, keep the payoff number on screen from frame 1. 9 DEC (metrics 07:54 UTC): Day 9 (Hisaab Receipt, 30s) 260 views / 7.4s avg watch / 1 save / 0 shares at 16h; Day 8 settled low at 41h (Hanging Tag 194 views 5.5s, Bold Blue 128 views 3.3s). All three HTML-engine Reels are at 130-260 views vs 650-1,600 for the cairo-engine Reels (Days 1-7), and avg watch is 3-7s vs 9-18s. Topic alone does not explain it (Day 9 was a How brands work topic, the strongest pillar). Suspects: the opening frames (animated-in boards look empty on frame 0 and as the cover), the 30s cap cutting the rupee build-up, and the switch away from the cairo look. Change from Day 10: set the Reel cover (thumbnailOffset) to the moment the full hook is on screen, not 0 s. Proposed to Saksham: A/B one upcoming day in the old cairo style to check whether the engine/look is the cause. 10 DEC: Day 10 (Split-Flap, 23s) 138 views / 4.7s avg watch / 0 saves at 15h: fourth HTML-engine Reel in a row under 300 views. Hook starts moved to 0 s from Day 11. 10 DEC (late scheduled run, 21:40 IST; Buffer data as of 06:54 UTC): Day 9 (Hisaab Receipt) settled at 334 views / 8.0s avg watch / 2 saves at 39h, the best of the five HTML-engine Reels so far but still well under the cairo Reels' 650-1,600. Days 1-8 are flat. SLOT REVIEW (after day 10, per playbook): no slot effect visible. With the cairo engine, 18:00 (Day 2, 660) and 21:00 (Day 4, 656) tied; the best posts went out off-slot (17:05, 21:59, 22:50), so topic matters far more. 21:00 is mixed up with the engine change (Days 8-10 there were all HTML engine). 19:30 has never actually gone out (Days 5 and 9 slipped), so Day 12 keeps 19:30 for one clean test; after that keep the better of 19:30/21:00 plus 18:00. Biggest lever is still the engine/look: 5 HTML-engine posts average ~200 views and 3-8s watch vs ~1,000 views and 9-18s for cairo. The A/B of one day in the old cairo style still needs Saksham's OK. 12 DEC: SAKSHAM DECISION: back to the previous video style ONLY (cairo engine reel.py, spec v1, look of Days 1-7); the HTML engine and all its themes are retired. Pre-rendered Split-Flap Days 13/15 will not be posted; those days get re-rendered in cairo. The scheduled task was on hold 11-12 Dec (Saksham's computer not connected), so no Reel went out on 11 Dec. 12 DEC (scheduled run, Buffer metrics as of 04:54 UTC): Day 11 (Bold Blue, last HTML-engine Reel) settled at 163 views / 2.8s avg watch at 37h, the weakest post yet; Day 10 155 views / 4.8s at 61h. All six HTML-engine Reels: 128-334 views, 2.8-8.0s watch; cairo Days 1-7: 285-1,594 views, 9-18s. The return to cairo is the right call; Day 12 (cairo, Inside ThrdAngl) is the first test, judge it at 48h (14 Dec). Day 13 converted to spec v1 and pre-rendered in cairo (bars funnel 1,000->10). 14 DEC (metrics 02:55 UTC): Day 12 (cairo, Inside ThrdAngl, 22.7s) only 80 views / 3.6s avg watch / 1 save at 36.8h, the lowest of any Reel. So the return to the cairo look alone has not brought reach back. Since Day 8 every Reel is at or under 30s and at 80-335 views; Days 1-7 ran 45-60s with 650-1,600 views and 9-18s avg watch. Two things changed together on Day 8 (engine and the 30s cap), and Day 12 separates them a little: cairo at 23s is still low, which points at the short format (less rupee build-up, fewer seconds watched) or at account-level reach falling, not only the look. Day 12 is one post and the weakest pillar (Inside ThrdAngl, cf. Day 5 285 views), so judge again on Day 13 (Growth, cairo, 23s) at 48h before changing anything. If Day 13 also stays under ~350 views, propose to Saksham: one 40-50s Reel in the Day 7 shape (rupee hook + day-by-day steps) as a length test, since the 30s cap is his rule. Stories stay at 2-7 views. 15 DEC WEEK-2 REVIEW (day 14 run; Buffer metrics as of 15 Dec 01:55 UTC). Week 2 (Days 8-13, 7 Reels): Day 9 How brands work 335 views / 8.0s; Day 8 Tag 195 / 5.5s; Day 11 Money 163 / 2.8s; Day 10 Content 155 / 4.8s; Day 8 Blue 128 / 3.2s; Day 13 Growth 122 / 6.5s at only 10h (cairo); Day 12 Inside ThrdAngl 80 / 3.6s at 60h. Week 2 averaged ~170 views vs ~1,030 in week 1. Best pillar: still How brands work and Money (Day 9 best of week 2); Inside ThrdAngl weakest again (Day 12, cf. Day 5). Best slot: no slot signal; 21:00 has the week's best (Day 9) and Day 13; keep 18:00/19:30/21:00 rotation for now, the slot effect is much smaller than topic and format. Best caption: week 2 B posts (Days 8 Tag, 9, 11, 13) avg ~204 views vs A posts (Days 8 Blue, 10, 12) ~121; small, confounded sample, but B also won week 1 saves. Change from Day 15: rotate B, B, A (B twice as often) instead of strict alternation. Best CTA: DM AUDIT (3 fixes in 24 hrs) is the only CTA; still 0 comments since Day 1 (other than Day 1's 2) and DMs are not visible via Buffer, ask Saksham for the AUDIT DM count. Early signal: Day 13 (first cairo Reel with a rupee/number funnel in scene 1, Growth) has 6.5s avg watch at 10h, the best watch since Day 9 and nearly double Day 12; judge it at 48h (16 Dec run) before proposing the 40-50s length test. Stories stay at 1-7 views. Week 3 plan: Days 15 (Content) and 16 (How brands work) are pre-rendered; Day 17+ need ElevenLabs credits (84 left). Keep scene 1 a number/rupee calc, keep at least one Inside ThrdAngl (Day 18 audit topic doubles as the AUDIT pitch). BUFFER CHANGE (15 Dec): create_post no longer accepts the jsDelivr URL as the asset id ('Invalid AssetId format'); upload_asset with the jsDelivr url first, then attach the returned id. Works for MP4 and PNG. 16 DEC (metrics 00:55 UTC): Day 13 (cairo Growth funnel, 23s) at 33h: 205 views / 6.3s avg watch / 4 saves / 3 shares / 5.8% eng: best post since Day 7 on saves+shares, but still under the ~350 bar, so per the 14 Dec plan the 40-50s length test (Day 7 shape: rupee hook + day-by-day steps) is proposed to Saksham. Day 14 (Mistakes, 23s) 125 views / 4.3s at 12h. Pattern since Day 8: every <=30s Reel lands at 80-335 views; avg watch tracks how much rupee/number build-up there is (funnel Day 13 6.3s vs one-stat Day 12 3.6s). 17 DEC (Buffer metrics as of 16 Dec 23:55 UTC): Day 14 (Mistakes, 23s) at 35h: 125 views / 4.3s avg watch / 0 saves / 1 share, flat since 12h. Day 13 settled at 206 views / 6.3s / 4 saves / 3 shares. Days 1-12 flat. No new signal: the <=30s cairo Reels stay at 80-206 views; the Day 15 (19s) and Day 16 (28s) results will be the last data before the length-test decision. Day 17 (Money, influencer ₹20k -> 3 sales) written ahead in spec v1: stat ₹20,000 -> receipt (₹6,667 per order) -> 3 mistakes checklist -> CTA, 421 chars (~27s), rupee calc in scene 1 per the week-2 plan. ElevenLabs still 9,916/10,000 credits used on 17 Dec. 21 DEC (scheduled run 00:49 IST; Buffer metrics as of 20 Dec 16:55 UTC): no runs logged on 18-20 Dec and nothing was posted on 19 or 20 Dec (Day 16 went out 18 Dec 21:03). Day 16 (How brands work, GSM, 28s) at 49h: 204 views / 7.3s avg watch (best watch since Day 9) / 0 saves / 0 shares / 1.1% eng. Day 15 (Content, 19s, shortest Reel yet) at 75h: 128 views / 4.5s / 0 saves. Day 13 settled at 208 / 6.3s, Day 12 81 / 3.6s. Pattern holds: How brands work and number-led Reels (Day 13 funnel, Day 16 GSM) hold watch best (6-7s) among the short Reels, the 19s Content Reel the worst; nothing since Day 8 tops 335 views. Still 0 comments since Day 1; Day 16 got 0 saves despite the 'Save this' line. Length test (40-50s, Day 7 shape) still waits on Saksham's OK. BLOCKER: ElevenLabs free plan still 9,916/10,000 credits used (84 left) on 21 Dec; no reset date shown on the page (first VO ~1 Dec, so reset likely around 30 Dec-1 Jan). Day 17 (421 chars) and Day 18 (425 chars) specs are ready; each needs ~430 credits. Day 18 (Inside ThrdAngl, 10-minute 5-point audit, doubles as the AUDIT pitch) written and layout-checked with a stand-in voice. 21 DEC (15:43 run; Buffer metrics as of 20 Dec 19:56 UTC): every post flat since the 00:49 run (Day 16 204 / 7.3s at 52h, Day 15 128 / 4.5s). Still blocked on ElevenLabs: 9,916/10,000 credits on the free plan, no reset date on the subscription page. Day 19 (Growth, ₹40 packaging -> 2 vs 8 unboxing posts -> box checklist -> CTA, 441 chars) written ahead and layout-checked with an espeak stand-in. Specs for Days 17, 18, 19 are ready; each only needs its VO.",
+ "whats_working": "WEEK 1 REVIEW (day 7, metrics 6 Dec 16:46 UTC). Views: Day 3 How brands work/MOQ 1,510 (101h, 49 shares, 13 saves, 5.8% eng); Day 6 Money/ROAS 1,380 at only 24h (11 saves, 5 shares, 2.9% eng, posted 21:59); Day 1 Money 1,121; Day 2 Mistakes 658 (best save+share rate after Day 3); Day 4 Content 655; Day 5 Inside ThrdAngl 282. Best pillar: Money and How brands work, i.e. a founder's own rupee maths in scene 1-2 (Day 1, 3, 6 all >1,100); Content and Inside ThrdAngl get ~11-12s watch but few shares. Best slot: no clear winner yet; topic matters far more than time (21:59 and 17:05 posts led, 18:00 and 21:00 both ~655). Keep rotating 18:00/19:30/21:00 until day 10. Best caption: B+keywords (Day 3) and A+keywords (Day 6) both strong; keep alternating. Best CTA: DM AUDIT with 'Save this' support. 'Comment AUDIT' got 0 comments; 0 comments on all CTAs since Day 1. Saksham confirmed 0 AUDIT DMs as of 6 Dec, so no lead yet from any CTA. Stories: 1-5 views each, low priority. WEEK 2 PLAN: open every Reel with a rupee or number calculation (payoff number in scene 1-2), VO 350-450 chars / max 30s (Saksham, 6 Dec; avg watch is only 9-13s); lean into Money and How brands work; frame Growth, Mistakes and Content topics as numbers (Day 8 discounts: show the margin lost per ₹100 sale; Day 10 reels: seconds-watched maths); keep Day 12 Inside ThrdAngl but frame it as days and rupees. CTA CHANGE (6 Dec, Saksham approved): from Day 8 the offer is 'DM \"AUDIT\" and we'll send 3 fixes for your page within 24 hours' in the last scene, the caption and the Reel's first comment. Track DMs against it. THEME TEST (7 Dec, Saksham): from Day 8 Reels use the new HTML engine (engine/web.py) and rotate the 10 approved themes one per day (Day 8 = 01-hype-drop … Day 17 = 10-runway-film); log the theme per post and rank them after Day 17. 7 Dec: Saksham did not like 01 Hype Drop; Day 8 posted twice (05 Hanging Tag 20:15, 04 Bold Blue 21:00), both in Inter Tight: a clean theme A/B on the same script. He wants a Helvetica-style font and a premium look; keep all 10 themes in the test. 7 DEC UPDATE (metrics 09:53 UTC): Day 7 Growth/drop plan hit 1,443 views in only 16.5h with the best saves (27), avg watch (18.2s, first above 14s) and 5.0% eng, despite being 57s. A numbered day-by-day plan opened by a rupee/number calc is the strongest save driver so far; reuse that 'hisaab + steps' shape (Day 11 launch budget, Day 12 brief-to-delivery, Day 13 conversion). Day 6 settled at 1,383 views at 41h. Older posts are flat. Still 0 comments; DMs not visible via Buffer. 7 Dec (later): Saksham likes only 02 Hisaab Receipt, 03 Editorial, 04 Kinetic (Bold Blue), 05 Studio Tag (Hanging Tag) and 09 Split-Flap (now white/Apple-like); the other five themes are out. Days 11-15 re-themed: 11=04, 12=05, 13=02, 14=09, 15=03. Later on 7 Dec: Split-Flap (white) goes 2-3 times a week in place of Editorial; Days 10, 13 and 15 now Split-Flap, Day 14 Hisaab Receipt. 7 Dec: Saksham approved the white Split-Flap sample (smooth motion, calm Epidemic Sound music): use it at least twice a week. Days 10, 13 and 15 are pre-rendered in that style (reels/ day10, day13, day15) and should be posted as is. 8 DEC (metrics 08:54 UTC): Day 8 underperformed badly at ~18h: Hanging Tag 159 views / 4.9s avg watch, Bold Blue 120 views / 3.0s, 1-2 shares, 0-1 saves (Day 7 had 1,443 views and 18s at a similar age). Likely causes: two Reels of the same script 45 min apart split reach, and a 3-5s avg watch says the first 2-3 s of the new HTML-engine videos lose viewers (old cairo Reels held 9-18s). Buffer metrics lag up to 24h, so recheck at 48h before judging themes. Day 7 still growing: 1,588 views, 36 saves, 21 shares. Until Day 9's 48h numbers are in: never post the same script twice, keep the payoff number on screen from frame 1. 9 DEC (metrics 07:54 UTC): Day 9 (Hisaab Receipt, 30s) 260 views / 7.4s avg watch / 1 save / 0 shares at 16h; Day 8 settled low at 41h (Hanging Tag 194 views 5.5s, Bold Blue 128 views 3.3s). All three HTML-engine Reels are at 130-260 views vs 650-1,600 for the cairo-engine Reels (Days 1-7), and avg watch is 3-7s vs 9-18s. Topic alone does not explain it (Day 9 was a How brands work topic, the strongest pillar). Suspects: the opening frames (animated-in boards look empty on frame 0 and as the cover), the 30s cap cutting the rupee build-up, and the switch away from the cairo look. Change from Day 10: set the Reel cover (thumbnailOffset) to the moment the full hook is on screen, not 0 s. Proposed to Saksham: A/B one upcoming day in the old cairo style to check whether the engine/look is the cause. 10 DEC: Day 10 (Split-Flap, 23s) 138 views / 4.7s avg watch / 0 saves at 15h: fourth HTML-engine Reel in a row under 300 views. Hook starts moved to 0 s from Day 11. 10 DEC (late scheduled run, 21:40 IST; Buffer data as of 06:54 UTC): Day 9 (Hisaab Receipt) settled at 334 views / 8.0s avg watch / 2 saves at 39h, the best of the five HTML-engine Reels so far but still well under the cairo Reels' 650-1,600. Days 1-8 are flat. SLOT REVIEW (after day 10, per playbook): no slot effect visible. With the cairo engine, 18:00 (Day 2, 660) and 21:00 (Day 4, 656) tied; the best posts went out off-slot (17:05, 21:59, 22:50), so topic matters far more. 21:00 is mixed up with the engine change (Days 8-10 there were all HTML engine). 19:30 has never actually gone out (Days 5 and 9 slipped), so Day 12 keeps 19:30 for one clean test; after that keep the better of 19:30/21:00 plus 18:00. Biggest lever is still the engine/look: 5 HTML-engine posts average ~200 views and 3-8s watch vs ~1,000 views and 9-18s for cairo. The A/B of one day in the old cairo style still needs Saksham's OK. 12 DEC: SAKSHAM DECISION: back to the previous video style ONLY (cairo engine reel.py, spec v1, look of Days 1-7); the HTML engine and all its themes are retired. Pre-rendered Split-Flap Days 13/15 will not be posted; those days get re-rendered in cairo. The scheduled task was on hold 11-12 Dec (Saksham's computer not connected), so no Reel went out on 11 Dec. 12 DEC (scheduled run, Buffer metrics as of 04:54 UTC): Day 11 (Bold Blue, last HTML-engine Reel) settled at 163 views / 2.8s avg watch at 37h, the weakest post yet; Day 10 155 views / 4.8s at 61h. All six HTML-engine Reels: 128-334 views, 2.8-8.0s watch; cairo Days 1-7: 285-1,594 views, 9-18s. The return to cairo is the right call; Day 12 (cairo, Inside ThrdAngl) is the first test, judge it at 48h (14 Dec). Day 13 converted to spec v1 and pre-rendered in cairo (bars funnel 1,000->10). 14 DEC (metrics 02:55 UTC): Day 12 (cairo, Inside ThrdAngl, 22.7s) only 80 views / 3.6s avg watch / 1 save at 36.8h, the lowest of any Reel. So the return to the cairo look alone has not brought reach back. Since Day 8 every Reel is at or under 30s and at 80-335 views; Days 1-7 ran 45-60s with 650-1,600 views and 9-18s avg watch. Two things changed together on Day 8 (engine and the 30s cap), and Day 12 separates them a little: cairo at 23s is still low, which points at the short format (less rupee build-up, fewer seconds watched) or at account-level reach falling, not only the look. Day 12 is one post and the weakest pillar (Inside ThrdAngl, cf. Day 5 285 views), so judge again on Day 13 (Growth, cairo, 23s) at 48h before changing anything. If Day 13 also stays under ~350 views, propose to Saksham: one 40-50s Reel in the Day 7 shape (rupee hook + day-by-day steps) as a length test, since the 30s cap is his rule. Stories stay at 2-7 views. 15 DEC WEEK-2 REVIEW (day 14 run; Buffer metrics as of 15 Dec 01:55 UTC). Week 2 (Days 8-13, 7 Reels): Day 9 How brands work 335 views / 8.0s; Day 8 Tag 195 / 5.5s; Day 11 Money 163 / 2.8s; Day 10 Content 155 / 4.8s; Day 8 Blue 128 / 3.2s; Day 13 Growth 122 / 6.5s at only 10h (cairo); Day 12 Inside ThrdAngl 80 / 3.6s at 60h. Week 2 averaged ~170 views vs ~1,030 in week 1. Best pillar: still How brands work and Money (Day 9 best of week 2); Inside ThrdAngl weakest again (Day 12, cf. Day 5). Best slot: no slot signal; 21:00 has the week's best (Day 9) and Day 13; keep 18:00/19:30/21:00 rotation for now, the slot effect is much smaller than topic and format. Best caption: week 2 B posts (Days 8 Tag, 9, 11, 13) avg ~204 views vs A posts (Days 8 Blue, 10, 12) ~121; small, confounded sample, but B also won week 1 saves. Change from Day 15: rotate B, B, A (B twice as often) instead of strict alternation. Best CTA: DM AUDIT (3 fixes in 24 hrs) is the only CTA; still 0 comments since Day 1 (other than Day 1's 2) and DMs are not visible via Buffer, ask Saksham for the AUDIT DM count. Early signal: Day 13 (first cairo Reel with a rupee/number funnel in scene 1, Growth) has 6.5s avg watch at 10h, the best watch since Day 9 and nearly double Day 12; judge it at 48h (16 Dec run) before proposing the 40-50s length test. Stories stay at 1-7 views. Week 3 plan: Days 15 (Content) and 16 (How brands work) are pre-rendered; Day 17+ need ElevenLabs credits (84 left). Keep scene 1 a number/rupee calc, keep at least one Inside ThrdAngl (Day 18 audit topic doubles as the AUDIT pitch). BUFFER CHANGE (15 Dec): create_post no longer accepts the jsDelivr URL as the asset id ('Invalid AssetId format'); upload_asset with the jsDelivr url first, then attach the returned id. Works for MP4 and PNG. 16 DEC (metrics 00:55 UTC): Day 13 (cairo Growth funnel, 23s) at 33h: 205 views / 6.3s avg watch / 4 saves / 3 shares / 5.8% eng: best post since Day 7 on saves+shares, but still under the ~350 bar, so per the 14 Dec plan the 40-50s length test (Day 7 shape: rupee hook + day-by-day steps) is proposed to Saksham. Day 14 (Mistakes, 23s) 125 views / 4.3s at 12h. Pattern since Day 8: every <=30s Reel lands at 80-335 views; avg watch tracks how much rupee/number build-up there is (funnel Day 13 6.3s vs one-stat Day 12 3.6s). 17 DEC (Buffer metrics as of 16 Dec 23:55 UTC): Day 14 (Mistakes, 23s) at 35h: 125 views / 4.3s avg watch / 0 saves / 1 share, flat since 12h. Day 13 settled at 206 views / 6.3s / 4 saves / 3 shares. Days 1-12 flat. No new signal: the <=30s cairo Reels stay at 80-206 views; the Day 15 (19s) and Day 16 (28s) results will be the last data before the length-test decision. Day 17 (Money, influencer ₹20k -> 3 sales) written ahead in spec v1: stat ₹20,000 -> receipt (₹6,667 per order) -> 3 mistakes checklist -> CTA, 421 chars (~27s), rupee calc in scene 1 per the week-2 plan. ElevenLabs still 9,916/10,000 credits used on 17 Dec. 21 DEC (scheduled run 00:49 IST; Buffer metrics as of 20 Dec 16:55 UTC): no runs logged on 18-20 Dec and nothing was posted on 19 or 20 Dec (Day 16 went out 18 Dec 21:03). Day 16 (How brands work, GSM, 28s) at 49h: 204 views / 7.3s avg watch (best watch since Day 9) / 0 saves / 0 shares / 1.1% eng. Day 15 (Content, 19s, shortest Reel yet) at 75h: 128 views / 4.5s / 0 saves. Day 13 settled at 208 / 6.3s, Day 12 81 / 3.6s. Pattern holds: How brands work and number-led Reels (Day 13 funnel, Day 16 GSM) hold watch best (6-7s) among the short Reels, the 19s Content Reel the worst; nothing since Day 8 tops 335 views. Still 0 comments since Day 1; Day 16 got 0 saves despite the 'Save this' line. Length test (40-50s, Day 7 shape) still waits on Saksham's OK. BLOCKER: ElevenLabs free plan still 9,916/10,000 credits used (84 left) on 21 Dec; no reset date shown on the page (first VO ~1 Dec, so reset likely around 30 Dec-1 Jan). Day 17 (421 chars) and Day 18 (425 chars) specs are ready; each needs ~430 credits. Day 18 (Inside ThrdAngl, 10-minute 5-point audit, doubles as the AUDIT pitch) written and layout-checked with a stand-in voice. 21 DEC (15:43 run; Buffer metrics as of 20 Dec 19:56 UTC): every post flat since the 00:49 run (Day 16 204 / 7.3s at 52h, Day 15 128 / 4.5s). Still blocked on ElevenLabs: 9,916/10,000 credits on the free plan, no reset date on the subscription page. Day 19 (Growth, ₹40 packaging -> 2 vs 8 unboxing posts -> box checklist -> CTA, 441 chars) written ahead and layout-checked with an espeak stand-in. Specs for Days 17, 18, 19 are ready; each only needs its VO. 23 DEC (scheduled run 03:09 IST; Buffer metrics as of 22 Dec 17:56 UTC): no Reels since Day 16 (18 Dec); all posts flat (Day 2 +2 views to 664, Day 10 +2 to 157, rest unchanged). Still blocked on ElevenLabs: 9,916/10,000 credits on the free plan, no reset date on the subscription page. Day 20 (Content, 5 hooks for the first 2 seconds: stat 4x -> 5-step hooks -> sticky 'logo se shuru mat karo' -> CTA, 364 chars) written ahead and layout-checked with an espeak stand-in. Specs for Days 17-20 are ready; each needs only its VO. Five days without a post on a page this young will cost reach; the fastest fix is a small ElevenLabs top-up or another voice source, which is Saksham's call.",
  "posts": [
   {
    "day": 1,
@@ -15,8 +15,8 @@
    "buffer_reel_id": "6b0dae4dc338cfde970dafd6",
    "buffer_story_id": "6b0dae6186c725e82d48e476",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 482.7,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 528.7,
     "views": 1125,
     "reach": 975,
     "likes": 13,
@@ -48,9 +48,9 @@
    "buffer_reel_id": "6b0ea33fce33e0c8b19cbd01",
    "buffer_story_id": "6b0ea340d5b3e86c01657654",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 463.4,
-    "views": 662,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 509.4,
+    "views": 664,
     "reach": 575,
     "likes": 4,
     "comments": 0,
@@ -58,7 +58,7 @@
     "shares": 9,
     "eng_rate_pct": 4,
     "avg_watch_s": 8.98,
-    "total_watch_min": 88.75,
+    "total_watch_min": 88.89,
     "story": {
      "views": 5,
      "reach": 0,
@@ -81,8 +81,8 @@
    "buffer_reel_id": "6b0ffaefb7370d9bdffc8dbb",
    "buffer_story_id": "6b0ffaf0b7370d9bdffc8e52",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 440.4,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 486.3,
     "views": 1522,
     "reach": 1294,
     "likes": 12,
@@ -117,8 +117,8 @@
    "story_ist": "2026-12-03 21:40",
    "commit": "7b20727abb915816b7f55c89b861892e20a5e220",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 412.4,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 458.4,
     "views": 656,
     "reach": 595,
     "likes": 4,
@@ -152,8 +152,8 @@
    "story_ist": "2026-12-04 19:15",
    "commit": "5ca4b443cf752b332d487004fb74aa120a75bad1",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 390.8,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 436.8,
     "views": 285,
     "reach": 249,
     "likes": 3,
@@ -191,8 +191,8 @@
    "story_link": "https://thrdngl.com/fashion",
    "commit": "d25c44e4e4c2f18941ff2e7b316dd1485216a7ac",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 363.4,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 409.4,
     "views": 1388,
     "reach": 1236,
     "likes": 18,
@@ -228,8 +228,8 @@
    "story_link": "https://thrdngl.com/fashion",
    "commit": "6f6cda15cf3de1f2c579c3122691295c52cb4527",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 338.6,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 384.6,
     "views": 1596,
     "reach": 1410,
     "likes": 24,
@@ -267,8 +267,8 @@
    "story_link": null,
    "commit": "1314daf7e7bce5a73b38919827fba5d69149aab4",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 317.2,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 363.2,
     "views": 195,
     "reach": 179,
     "likes": 1,
@@ -301,8 +301,8 @@
    "story_link": "https://thrdngl.com/fashion",
    "commit": "1314daf7e7bce5a73b38919827fba5d69149aab4",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 316.4,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 362.2,
     "views": 128,
     "reach": 108,
     "likes": 1,
@@ -341,8 +341,8 @@
    "story_theme": "02-hisaab-receipt",
    "commit": "a710967f9450c113f36bc8936fde73cc9f5a75d4",
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 292.4,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 338.4,
     "views": 335,
     "reach": 292,
     "likes": 4,
@@ -382,17 +382,17 @@
    "commit": "fbbb8fc7774b2f969d16564653a505a35350534c",
    "thumbnail_offset_ms": 4000,
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 268.4,
-    "views": 155,
-    "reach": 129,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 314.4,
+    "views": 157,
+    "reach": 130,
     "likes": 2,
     "comments": 0,
     "saves": 0,
     "shares": 0,
-    "eng_rate_pct": 2.33,
-    "avg_watch_s": 4.76,
-    "total_watch_min": 11.04,
+    "eng_rate_pct": 2.31,
+    "avg_watch_s": 4.78,
+    "total_watch_min": 11.16,
     "story": {
      "views": 7,
      "reach": 7,
@@ -423,8 +423,8 @@
    "commit": "8ffc9dd4e3c0afb6bda68a7c3cce135d1a33e59e",
    "thumbnail_offset_ms": 500,
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 244.0,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 290.0,
     "views": 163,
     "reach": 146,
     "likes": 1,
@@ -460,8 +460,8 @@
    "commit": "470c149229a9e6ca43cc0ce79d114c165d9e7c64",
    "thumbnail_offset_ms": 2600,
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 197.8,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 243.8,
     "views": 81,
     "reach": 71,
     "likes": 1,
@@ -500,8 +500,8 @@
    "commit": "81086aade3d0d2ae0227a3016f47e1825dbe0f84",
    "thumbnail_offset_ms": 2400,
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 148.4,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 194.4,
     "views": 208,
     "reach": 175,
     "likes": 2,
@@ -541,8 +541,8 @@
    "commit": "c17a0a4660a2a291fcfc832160c19e9c820abeef",
    "thumbnail_offset_ms": 3000,
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 127.4,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 173.4,
     "views": 125,
     "reach": 113,
     "likes": 1,
@@ -582,8 +582,8 @@
    "commit": "a1c7f41fd28e58860e1f6612832dd46bc066f3fc",
    "thumbnail_offset_ms": 1500,
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 77.8,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 123.8,
     "views": 128,
     "reach": 112,
     "likes": 1,
@@ -624,8 +624,8 @@
    "commit": "6ae1e060843a27c53f04c830dff2908ecaea90d2",
    "thumbnail_offset_ms": 1500,
    "metrics": {
-    "as_of_utc": "2026-12-20T19:56",
-    "hours_after_post": 52.4,
+    "as_of_utc": "2026-12-22T17:56",
+    "hours_after_post": 98.4,
     "views": 204,
     "reach": 185,
     "likes": 1,
@@ -782,6 +782,12 @@
    "run_ist": "15:43 (scheduled)",
    "result": "No Reel: ElevenLabs rechecked on the Mac, still 84 credits (9,916/10,000, free plan; page shows no reset date), so Day 17's VO (421 chars) cannot be made; nothing posted, nothing half-finished. Buffer: nothing scheduled; only the old Day 11 story sits in error. Metrics refreshed for Days 1-16 (Buffer data as of 20 Dec 19:56 UTC), no changes in numbers. Day 19 spec (₹40 packaging, Growth) written and layout-checked with an espeak stand-in (no MP3 committed).",
    "next": "Day 17 (influencer ₹20k, Money) at the next run's slot (18:00), caption A; then Day 18 (19:30, caption B), Day 19 (21:00, caption B). Specs ready; each needs a ~430-char VO. Blocked until ElevenLabs credits reset (likely ~30 Dec-1 Jan) or Saksham upgrades. Pending Saksham: credits decision, OK for one 40-50s length test, AUDIT DM count."
+  },
+  {
+   "date": "2026-12-23",
+   "run_ist": "03:09 (scheduled task fired 21:39 UTC on 22 Dec)",
+   "result": "No Reel: ElevenLabs rechecked on the Mac, still 84 credits (9,916/10,000, free plan, no reset date shown), so Day 17's VO (421 chars) cannot be made; nothing posted, nothing half-finished. Buffer: nothing scheduled; only the old Day 11 story sits in error. No runs logged on 22 Dec. Metrics refreshed for Days 1-16 (Buffer data as of 22 Dec 17:56 UTC): only Day 2 (664) and Day 10 (157) moved, +2 views each. Day 20 spec (5 hooks, Content) written and layout-checked with an espeak stand-in (no MP3 committed).",
+   "next": "Day 17 (influencer ₹20k, Money) at the next run's slot (18:00), caption A; then Day 18 (19:30, caption B), Day 19 (21:00, caption B), Day 20 (18:00, caption A). Specs ready; each needs a ~350-440-char VO. Blocked until ElevenLabs credits reset (likely ~30 Dec-1 Jan) or Saksham tops up. Pending Saksham: credits decision, OK for one 40-50s length test, AUDIT DM count."
   }
  ]
 }
