@@ -1,0 +1,173 @@
+{
+ "day": 22,
+ "slug": "day22-trend-reels-2-orders",
+ "topic": "Har trend pe reel banana tumhara brand khatam kar raha hai",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "20 trend reels. 40,000 views. 2 orders.",
+   "say": "Bees trend reels. Chaalees hazaar views. Orders? Sirf do.",
+   "layout": "stat",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 40000,
+    "count_dur": 1.0,
+    "label": "views, 20 trend reels se",
+    "pills": [
+     {
+      "text": "20 trend reels",
+      "at": "Bees trend",
+      "color": "purple"
+     },
+     {
+      "text": "Orders: sirf 2",
+      "at": "Sirf do",
+      "color": "red"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "20 trend reels",
+     "at": "Bees trend"
+    },
+    {
+     "text": "40,000 views",
+     "at": "Chaalees"
+    },
+    {
+     "text": "Orders? Sirf 2",
+     "at": "Orders"
+    }
+   ]
+  },
+  {
+   "heading": "Trend reel vs brand reel",
+   "say": "Trend reel pe log gaana dekhte hain, kapda nahi. Brand reel ke views kam the, par orders nau guna.",
+   "layout": "versus",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "left": {
+     "title": "TREND REEL",
+     "value": "2",
+     "sub": "orders · 40,000 views",
+     "at": "Trend reel",
+     "color": "red"
+    },
+    "right": {
+     "title": "BRAND REEL",
+     "value": "18",
+     "sub": "orders · 6,000 views",
+     "at": "Brand reel",
+     "color": "green"
+    },
+    "result": {
+     "text": "Kam views. 9x orders.",
+     "at": "nau guna",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "Trend reel: log gaana dekhte hain",
+     "at": "Trend reel"
+    },
+    {
+     "text": "kapda nahi",
+     "at": "kapda nahi"
+    },
+    {
+     "text": "Brand reel: views kam",
+     "at": "Brand reel"
+    },
+    {
+     "text": "par orders 9x",
+     "at": "par orders"
+    }
+   ]
+  },
+  {
+   "heading": "Trend lo, brand mat chhodo",
+   "say": "Trend chhodna nahi hai. Trend ka audio lo, par frame mein tumhara kapda aur tumhara look. Har trend pe koodna band karo.",
+   "layout": "checklist",
+   "params": {
+    "items": [
+     {
+      "text": "Trend ka audio, apna kapda",
+      "at": "Trend ka audio",
+      "kind": "check"
+     },
+     {
+      "text": "Har frame mein tumhara look",
+      "at": "tumhara look",
+      "kind": "check"
+     },
+     {
+      "text": "Har trend pe koodna",
+      "at": "Har trend",
+      "kind": "x"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Trend chhodna nahi hai",
+     "at": "Trend chhodna"
+    },
+    {
+     "text": "Trend ka audio lo",
+     "at": "Trend ka audio"
+    },
+    {
+     "text": "frame mein tumhara kapda",
+     "at": "par frame"
+    },
+    {
+     "text": "Har trend pe koodna band",
+     "at": "Har trend"
+    }
+   ]
+  },
+  {
+   "heading": "Tumhari reels trend ya brand?",
+   "say": "Tumhari reels trend bana rahi hain ya brand? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Tumhari reels",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Reels trend bana rahi hain ya brand?",
+     "at": "Tumhari reels"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "40,000 views.",
+   "Sirf 2 orders."
+  ]
+ }
+}
