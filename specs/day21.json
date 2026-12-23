@@ -1,0 +1,219 @@
+{
+ "day": 21,
+ "slug": "day21-monthly-hisaab-2-lakh",
+ "topic": "Ek clothing brand ka mahine ka kharcha: rent se Meta ads tak",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹2 lakh sales. Bacha ₹18,000.",
+   "say": "Mahine ki sales do lakh. Haath mein bache sirf athaarah hazaar.",
+   "layout": "stat",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 200000,
+    "to": 18000,
+    "rupee": true,
+    "count_dur": 0.9,
+    "label": "mahine ka asli profit",
+    "pills": [
+     {
+      "text": "Sales: ₹2,00,000",
+      "at": "Mahine ki",
+      "color": "orange"
+     },
+     {
+      "text": "Bacha sirf ₹18,000",
+      "at": "sirf athaarah",
+      "color": "red"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Mahine ki sales ₹2 lakh",
+     "at": "Mahine ki"
+    },
+    {
+     "text": "Haath mein sirf ₹18,000",
+     "at": "Haath mein"
+    }
+   ]
+  },
+  {
+   "heading": "Paisa kahan gaya?",
+   "say": "Do lakh mein se maal assi hazaar. Meta ads pachaas. Rent aur team tees. Shipping aur returns solah. Content chhe. Bacha athaarah hazaar.",
+   "layout": "equation",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "start": {
+     "label": "Sales",
+     "value": 200000,
+     "at": "Do lakh"
+    },
+    "coin_at": "Do lakh",
+    "minus": [
+     {
+      "label": "maal",
+      "value": 80000,
+      "at": "maal"
+     },
+     {
+      "label": "Meta ads",
+      "value": 50000,
+      "at": "Meta ads"
+     },
+     {
+      "label": "rent + team",
+      "value": 30000,
+      "at": "Rent aur"
+     },
+     {
+      "label": "ship + returns",
+      "value": 16000,
+      "at": "Shipping"
+     },
+     {
+      "label": "content",
+      "value": 6000,
+      "at": "Content chhe"
+     }
+    ],
+    "result": {
+     "at": "Bacha",
+     "display": "₹18,000",
+     "small": "sirf 9%"
+    }
+   },
+   "subs": [
+    {
+     "text": "₹2,00,000 − maal ₹80,000",
+     "at": "Do lakh"
+    },
+    {
+     "text": "− Meta ads ₹50,000",
+     "at": "Meta ads"
+    },
+    {
+     "text": "− rent + team ₹30,000",
+     "at": "Rent aur"
+    },
+    {
+     "text": "− shipping + returns ₹16,000",
+     "at": "Shipping"
+    },
+    {
+     "text": "− content ₹6,000",
+     "at": "Content chhe"
+    },
+    {
+     "text": "Bacha: ₹18,000",
+     "at": "Bacha"
+    }
+   ]
+  },
+  {
+   "heading": "Ads ₹50,000. Content ₹6,000.",
+   "say": "Maal ke baad sabse bada kharcha ads. Aur content pe sirf chhe hazaar. Jab content scroll rokta hai, wahi ads sasta padta hai.",
+   "layout": "bars",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "grow_at": 0.1,
+    "bars": [
+     {
+      "label": "Maal",
+      "value": 80,
+      "show": "₹80k"
+     },
+     {
+      "label": "Ads",
+      "value": 50,
+      "show": "₹50k",
+      "color": "red"
+     },
+     {
+      "label": "Team",
+      "value": 30,
+      "show": "₹30k",
+      "color": "purple"
+     },
+     {
+      "label": "Shipping",
+      "value": 16,
+      "show": "₹16k",
+      "color": "orange"
+     },
+     {
+      "label": "Content",
+      "value": 6,
+      "show": "₹6k",
+      "color": "green"
+     }
+    ],
+    "highlight": {
+     "index": 1,
+     "text": "Sabse bada kharcha",
+     "at": "sabse bada",
+     "color": "red"
+    }
+   },
+   "subs": [
+    {
+     "text": "Maal ke baad: ads ₹50,000",
+     "at": "Maal ke"
+    },
+    {
+     "text": "Content pe sirf ₹6,000",
+     "at": "Aur content"
+    },
+    {
+     "text": "Content scroll roke",
+     "at": "Jab content"
+    },
+    {
+     "text": "toh ads sasta padta hai",
+     "at": "wahi ads"
+    }
+   ]
+  },
+  {
+   "heading": "Tumhara hisaab kahan leak?",
+   "say": "Tumhara paisa kahan leak ho raha hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Tumhara",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Paisa kahan leak ho raha hai?",
+     "at": "Tumhara"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "₹2 lakh sales.",
+   "Bacha sirf ₹18,000."
+  ]
+ }
+}

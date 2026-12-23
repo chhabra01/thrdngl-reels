@@ -291,7 +291,7 @@ def L_equation(ctx, t, P, A, fig):
     lp(70, 520, f"{st['label']} {rupee(st['value'])}", 40, "green", A(st["at"]))
     bal = st["value"]
     for i, m in enumerate(P["minus"]):
-        lp(100, 625 + i * 100, f"− ₹{m['value']}  {m['label']}", 34, "white", A(m["at"]))
+        lp(100, 625 + i * 100, f"− {rupee(m['value'])}  {m['label']}", 34, "white", A(m["at"]))
         bal -= m["value"] * ease_in_out(prog(t, A(m["at"]) + 0.2, 0.55))
     res = P.get("result", {})
     done_t = A(res["at"]) if "at" in res else 1e9
