@@ -1,0 +1,175 @@
+{
+ "day": 23,
+ "slug": "day23-ugc-3k-30k",
+ "topic": "UGC kya hai, aur brands creators ko kitna dete hain",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹3,000 ka video. ₹30,000 ki sales.",
+   "say": "Ek creator ko teen hazaar diye. Uske ek video se tees hazaar ki sales aayi.",
+   "layout": "stat",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 30000,
+    "rupee": true,
+    "count_dur": 1.0,
+    "label": "sales, 1 creator video se",
+    "pills": [
+     {
+      "text": "Creator fee: ₹3,000",
+      "at": "teen hazaar",
+      "color": "orange"
+     },
+     {
+      "text": "10x wapas",
+      "at": "tees hazaar",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Creator ko ₹3,000 diye",
+     "at": "Ek creator"
+    },
+    {
+     "text": "1 video se ₹30,000 ki sales",
+     "at": "Uske ek"
+    }
+   ]
+  },
+  {
+   "heading": "UGC = asli log, asli phone",
+   "say": "Isko kehte hain UGC. Asli log, apne phone pe, tumhara kapda pehen ke. Ad nahi lagta, isliye log bharosa karte hain.",
+   "layout": "icons",
+   "params": {
+    "items": [
+     {
+      "icon": "people",
+      "text": "Asli log",
+      "at": "Asli log",
+      "color": "purple"
+     },
+     {
+      "icon": "phone",
+      "text": "Apne phone pe",
+      "at": "apne phone",
+      "color": "blue"
+     },
+     {
+      "icon": "tee",
+      "text": "Tumhara kapda pehen ke",
+      "at": "tumhara kapda",
+      "color": "orange"
+     }
+    ],
+    "highlight": {
+     "text": "Ad nahi lagta = bharosa",
+     "at": "bharosa",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "Isko kehte hain UGC",
+     "at": "Isko kehte"
+    },
+    {
+     "text": "Asli log, apne phone pe",
+     "at": "Asli log"
+    },
+    {
+     "text": "tumhara kapda pehen ke",
+     "at": "tumhara kapda"
+    },
+    {
+     "text": "Ad nahi lagta, toh bharosa",
+     "at": "Ad nahi"
+    }
+   ],
+   "no_figure": true
+  },
+  {
+   "heading": "1 bada creator ya 5 chhote?",
+   "say": "Ek bada creator, bees hazaar mein ek video. Ya paanch chhote creators, chaar hazaar har ek, paanch videos.",
+   "layout": "versus",
+   "source": "Sample rates for illustration",
+   "params": {
+    "left": {
+     "title": "1 BADA CREATOR",
+     "value": "1",
+     "sub": "video · ₹20,000",
+     "at": "Ek bada",
+     "color": "red"
+    },
+    "right": {
+     "title": "5 CHHOTE CREATORS",
+     "value": "5",
+     "sub": "videos · ₹4,000 har ek",
+     "at": "paanch chhote",
+     "color": "green"
+    },
+    "result": {
+     "text": "Same ₹20,000. 5x content.",
+     "at": "paanch videos",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "1 bada creator: ₹20,000, 1 video",
+     "at": "Ek bada"
+    },
+    {
+     "text": "Ya 5 chhote creators",
+     "at": "paanch chhote"
+    },
+    {
+     "text": "₹4,000 har ek, 5 videos",
+     "at": "chaar hazaar"
+    }
+   ]
+  },
+  {
+   "heading": "Creators ke liye brief chahiye?",
+   "say": "Creators ke liye brief chahiye? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Creators ke liye",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Creators ke liye brief chahiye?",
+     "at": "Creators ke liye"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "₹3,000 ka video.",
+   "₹30,000 ki sales."
+  ]
+ }
+}
