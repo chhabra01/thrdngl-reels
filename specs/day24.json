@@ -1,0 +1,92 @@
+{
+ "day": 24,
+ "slug": "day24-studio-day-3-sets",
+ "topic": "ThrdAngl studio ke andar ek din",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "1 din. 3 sets. 40 looks.",
+   "say": "Ek din, teen sets, chaalees looks. Yeh hai ThrdAngl studio ka ek din.",
+   "layout": "stat",
+   "source": "Typical studio day, for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 40,
+    "count_dur": 1.0,
+    "label": "looks, ek studio day mein",
+    "pills": [
+     {"text": "3 sets: black · white · grey", "at": "teen sets", "color": "yellow"},
+     {"text": "Inside ThrdAngl", "at": "ThrdAngl studio", "color": "orange"}
+    ]
+   },
+   "subs": [
+    {"text": "1 din, 3 sets, 40 looks", "at": "Ek din"},
+    {"text": "ThrdAngl studio ka ek din", "at": "Yeh hai"}
+   ]
+  },
+  {
+   "heading": "Black, white, grey: kyun?",
+   "say": "Black set pe premium hero shots. White set pe saaf product photos. Grey set pe reels aur behind the scenes.",
+   "layout": "icons",
+   "params": {
+    "items": [
+     {"icon": "camera", "text": "Black set: hero shots", "at": "Black set", "color": "purple"},
+     {"icon": "tee", "text": "White set: product photos", "at": "White set", "color": "blue"},
+     {"icon": "reel", "text": "Grey set: reels + BTS", "at": "Grey set", "color": "orange"}
+    ],
+    "highlight": {"text": "Ek studio, 3 alag looks", "at": "behind the scenes", "color": "green"}
+   },
+   "subs": [
+    {"text": "Black set: premium hero shots", "at": "Black set"},
+    {"text": "White set: saaf product photos", "at": "White set"},
+    {"text": "Grey set: reels aur BTS", "at": "Grey set"}
+   ],
+   "no_figure": true
+  },
+  {
+   "heading": "Subah 9 se shaam 7",
+   "say": "Nau baje styling. Gyaarah se chaar, har set pe shoot. Chaar baje BTS reels. Saat baje selects tumhare paas.",
+   "layout": "steps",
+   "source": "Typical studio day, for illustration",
+   "params": {
+    "steps": [
+     {"title": "9:00 Styling", "sub": "steam, fit check, looks line up", "at": "Nau baje", "num": "1"},
+     {"title": "11:00-4:00 Shoot", "sub": "3 sets, ek ke baad ek", "at": "Gyaarah se", "num": "2", "color": "purple"},
+     {"title": "4:00 BTS reels", "sub": "grey set pe", "at": "Chaar baje", "num": "3", "color": "blue"},
+     {"title": "7:00 Selects", "sub": "same din, tumhare phone pe", "at": "Saat baje", "num": "4", "color": "green"}
+    ]
+   },
+   "subs": [
+    {"text": "9 baje: styling", "at": "Nau baje"},
+    {"text": "11 se 4: har set pe shoot", "at": "Gyaarah se"},
+    {"text": "4 baje: BTS reels", "at": "Chaar baje"},
+    {"text": "7 baje: selects tumhare paas", "at": "Saat baje"}
+   ]
+  },
+  {
+   "heading": "Apne drop ka shoot plan karna hai?",
+   "say": "Apne drop ka shoot plan karna hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Apne drop",
+    "lines": [
+     {"text": "3 fixes for your page. In 24 hours.", "at": "Chaubees"}
+    ],
+    "dm": {"text": "DM \"AUDIT\" = 3 fixes in 24 hrs", "at": "DM karo"}
+   },
+   "subs": [
+    {"text": "Drop ka shoot plan karna hai?", "at": "Apne drop"},
+    {"text": "DM \"AUDIT\"", "at": "DM karo"},
+    {"text": "24 hrs mein 3 page fixes", "at": "Chaubees"}
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "1 din. 3 sets.",
+   "40 looks."
+  ]
+ }
+}
