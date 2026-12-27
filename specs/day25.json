@@ -1,0 +1,187 @@
+{
+ "day": 25,
+ "slug": "day25-0-to-10k-90-days",
+ "topic": "0 se 10k followers: ek clothing brand ka 90 din ka content system",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "0 se 10k followers. 90 din.",
+   "say": "Zero se das hazaar followers, nabbe din mein. Viral reel nahi, ek system.",
+   "layout": "stat",
+   "source": "Sample plan for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 10000,
+    "count_dur": 1.2,
+    "label": "followers, 90 din mein",
+    "pills": [
+     {
+      "text": "Viral reel nahi",
+      "at": "Viral reel",
+      "color": "red"
+     },
+     {
+      "text": "Ek system",
+      "at": "ek system",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "0 se 10,000 followers",
+     "at": "Zero se"
+    },
+    {
+     "text": "90 din mein",
+     "at": "nabbe din"
+    },
+    {
+     "text": "Viral reel nahi, ek system",
+     "at": "Viral reel"
+    }
+   ]
+  },
+  {
+   "heading": "Pehle hisaab: kitne posts?",
+   "say": "Hisaab simple hai. Hafte mein teen reels, ek carousel, ek post. Terah hafte, matlab painsath posts.",
+   "layout": "receipt",
+   "source": "Sample plan for illustration",
+   "params": {
+    "title": "90 DIN KA HISAAB",
+    "card_at": 0.1,
+    "rows": [
+     {
+      "label": "Reels: 3/hafta x 13",
+      "value": "39",
+      "at": "teen reels"
+     },
+     {
+      "label": "Carousels: 1/hafta x 13",
+      "value": "13",
+      "at": "ek carousel"
+     },
+     {
+      "label": "Posts: 1/hafta x 13",
+      "value": "13",
+      "at": "ek post"
+     }
+    ],
+    "total": {
+     "label": "TOTAL",
+     "value": "65 posts",
+     "at": "painsath",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "Hisaab simple hai",
+     "at": "Hisaab"
+    },
+    {
+     "text": "Hafte mein 3 reels",
+     "at": "Hafte mein"
+    },
+    {
+     "text": "1 carousel, 1 post",
+     "at": "ek carousel"
+    },
+    {
+     "text": "13 hafte = 65 posts",
+     "at": "Terah hafte"
+    }
+   ]
+  },
+  {
+   "heading": "System ke 3 rules",
+   "say": "Teen rules. Chaar pillars rotate karo: product, process, customer, hisaab. Fixed din pe post karo. Aur har Sunday numbers dekho, jo chala, woh dobara banao.",
+   "layout": "checklist",
+   "params": {
+    "items": [
+     {
+      "text": "4 pillars rotate karo",
+      "at": "Chaar pillars",
+      "kind": "check"
+     },
+     {
+      "text": "Fixed din pe post",
+      "at": "Fixed din",
+      "kind": "check"
+     },
+     {
+      "text": "Har Sunday: jo chala, dobara",
+      "at": "har Sunday",
+      "kind": "check"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "3 rules",
+     "at": "Teen rules"
+    },
+    {
+     "text": "4 pillars rotate karo",
+     "at": "Chaar pillars"
+    },
+    {
+     "text": "Product, process, customer, hisaab",
+     "at": "product, process"
+    },
+    {
+     "text": "Fixed din pe post karo",
+     "at": "Fixed din"
+    },
+    {
+     "text": "Har Sunday numbers dekho",
+     "at": "har Sunday"
+    },
+    {
+     "text": "Jo chala, woh dobara banao",
+     "at": "jo chala"
+    }
+   ]
+  },
+  {
+   "heading": "Tumhare brand ka content system?",
+   "say": "Apne brand ka content system chahiye? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Apne brand",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Content system chahiye?",
+     "at": "Apne brand"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "0 se 10k followers.",
+   "90 din."
+  ]
+ }
+}
