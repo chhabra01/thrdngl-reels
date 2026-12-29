@@ -1,0 +1,187 @@
+{
+ "day": 27,
+ "slug": "day27-editor-ya-agency",
+ "topic": "Agency ya in-house editor? Hisaab lagao",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "Editor ₹35,000. Asli kharcha?",
+   "say": "Editor ki salary paintees hazaar. Par mahine ka asli kharcha? Baawan hazaar.",
+   "layout": "stat",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 35000,
+    "to": 52000,
+    "rupee": true,
+    "count_dur": 1.0,
+    "label": "in-house editor / mahina",
+    "pills": [
+     {
+      "text": "Salary: ₹35,000",
+      "at": "Editor ki salary",
+      "color": "orange"
+     },
+     {
+      "text": "Asli: ₹52,000",
+      "at": "Baawan hazaar",
+      "color": "red"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Editor ki salary ₹35,000",
+     "at": "Editor ki salary"
+    },
+    {
+     "text": "Mahine ka asli kharcha?",
+     "at": "Par mahine"
+    },
+    {
+     "text": "₹52,000",
+     "at": "Baawan hazaar"
+    }
+   ]
+  },
+  {
+   "heading": "Baaki ₹17,000 kahan gaye?",
+   "say": "Laptop aur software, paanch hazaar. Har mahine ka shoot, baarah hazaar. Aur idea, script, planning? Woh tumhara time.",
+   "layout": "receipt",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "title": "IN-HOUSE / MAHINA",
+    "card_at": 0.1,
+    "rows": [
+     {
+      "label": "Salary",
+      "value": "₹35,000",
+      "at": 0.2
+     },
+     {
+      "label": "Laptop + software",
+      "value": "₹5,000",
+      "at": "Laptop aur software"
+     },
+     {
+      "label": "Monthly shoot",
+      "value": "₹12,000",
+      "at": "Har mahine ka shoot"
+     }
+    ],
+    "total": {
+     "label": "TOTAL",
+     "value": "₹52,000",
+     "at": "baarah hazaar+0.4",
+     "color": "red"
+    },
+    "note": {
+     "text": "+ idea, script, planning = tumhara time",
+     "at": "Aur idea"
+    }
+   },
+   "subs": [
+    {
+     "text": "Laptop + software: ₹5,000",
+     "at": "Laptop aur software"
+    },
+    {
+     "text": "Har mahine shoot: ₹12,000",
+     "at": "Har mahine ka shoot"
+    },
+    {
+     "text": "Idea, script, planning?",
+     "at": "Aur idea"
+    },
+    {
+     "text": "Woh tumhara time",
+     "at": "Woh tumhara time"
+    }
+   ]
+  },
+  {
+   "heading": "Kab editor, kab agency?",
+   "say": "Agency mein shoot, edit aur plan, lagbhag paintaalees hazaar. Mahine mein bees se zyada reels? Editor rakho. Usse kam? Agency sasti padti hai.",
+   "layout": "versus",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "left": {
+     "title": "IN-HOUSE",
+     "value": "₹52k",
+     "sub": "20+ reels a month",
+     "at": "Editor rakho",
+     "color": "orange"
+    },
+    "right": {
+     "title": "AGENCY",
+     "value": "₹45k",
+     "sub": "shoot · edit · plan",
+     "at": "Agency mein shoot",
+     "color": "blue"
+    },
+    "result": {
+     "text": "Volume dekho, phir decide karo",
+     "at": "Agency sasti",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "Agency: shoot + edit + plan",
+     "at": "Agency mein shoot"
+    },
+    {
+     "text": "Lagbhag ₹45,000",
+     "at": "lagbhag paintaalees"
+    },
+    {
+     "text": "20+ reels a month? Editor rakho",
+     "at": "Mahine mein bees"
+    },
+    {
+     "text": "Usse kam? Agency sasti",
+     "at": "Usse kam"
+    }
+   ]
+  },
+  {
+   "heading": "Tumhare liye kya sahi hai?",
+   "say": "Tumhare liye kya sahi hai? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Tumhare liye",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Tumhare liye kya sahi hai?",
+     "at": "Tumhare liye"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "Editor ₹35,000.",
+   "Asli kharcha?"
+  ]
+ }
+}
