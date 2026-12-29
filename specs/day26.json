@@ -1,0 +1,188 @@
+{
+ "day": 26,
+ "slug": "day26-film-ya-reels",
+ "topic": "Campaign film ya reels: tumhare brand ko kya chahiye?",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "₹1.2 lakh: 1 film ya 20 reels?",
+   "say": "Ek lakh bees hazaar ka budget. Ek campaign film banao, ya bees reels?",
+   "layout": "stat",
+   "source": "Sample budget for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 0,
+    "to": 120000,
+    "rupee": true,
+    "count_dur": 1.0,
+    "label": "content budget",
+    "pills": [
+     {
+      "text": "1 campaign film?",
+      "at": "Ek campaign film",
+      "color": "purple"
+     },
+     {
+      "text": "Ya 20 reels?",
+      "at": "ya bees reels",
+      "color": "blue"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "₹1,20,000 ka budget",
+     "at": "Ek lakh"
+    },
+    {
+     "text": "1 campaign film banao",
+     "at": "Ek campaign film"
+    },
+    {
+     "text": "Ya 20 reels?",
+     "at": "ya bees reels"
+    }
+   ]
+  },
+  {
+   "heading": "Film vs reels: kaam alag",
+   "say": "Dono ka kaam alag hai. Film brand ki duniya banati hai, launch aur ads ke liye. Reels roz dikhti hain, followers aur trust ke liye.",
+   "layout": "versus",
+   "source": "Sample budget for illustration",
+   "params": {
+    "left": {
+     "title": "FILM",
+     "value": "1",
+     "sub": "launch · ads · website",
+     "at": "Film brand",
+     "color": "purple"
+    },
+    "right": {
+     "title": "REELS",
+     "value": "20",
+     "sub": "roz · followers · trust",
+     "at": "Reels roz",
+     "color": "blue"
+    },
+    "result": {
+     "text": "Ek nahi, dono chahiye",
+     "at": "followers aur trust",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "Dono ka kaam alag hai",
+     "at": "Dono ka kaam"
+    },
+    {
+     "text": "Film: brand ki duniya",
+     "at": "Film brand"
+    },
+    {
+     "text": "launch aur ads ke liye",
+     "at": "launch aur ads"
+    },
+    {
+     "text": "Reels: roz dikhti hain",
+     "at": "Reels roz"
+    },
+    {
+     "text": "followers aur trust ke liye",
+     "at": "followers aur trust"
+    }
+   ]
+  },
+  {
+   "heading": "Smart tareeka: 1 shoot, dono",
+   "say": "Smart tareeka? Ek hi shoot. Ek chhoti film launch ke liye, aur usi footage se pandrah reels. Budget ek, content dono.",
+   "layout": "icons",
+   "source": "Sample budget for illustration",
+   "params": {
+    "items": [
+     {
+      "icon": "camera",
+      "text": "1 shoot, 1 din",
+      "at": "Ek hi shoot",
+      "color": "orange"
+     },
+     {
+      "icon": "megaphone",
+      "text": "1 film: launch + ads",
+      "at": "chhoti film",
+      "color": "purple"
+     },
+     {
+      "icon": "reel",
+      "text": "15 reels: same footage",
+      "at": "pandrah reels",
+      "color": "blue"
+     }
+    ],
+    "highlight": {
+     "text": "Budget ek, content dono",
+     "at": "Budget ek",
+     "color": "green"
+    }
+   },
+   "subs": [
+    {
+     "text": "Smart tareeka? Ek hi shoot",
+     "at": "Smart tareeka"
+    },
+    {
+     "text": "1 chhoti film launch ke liye",
+     "at": "chhoti film"
+    },
+    {
+     "text": "Usi footage se 15 reels",
+     "at": "usi footage"
+    },
+    {
+     "text": "Budget ek, content dono",
+     "at": "Budget ek"
+    }
+   ],
+   "no_figure": true
+  },
+  {
+   "heading": "Tumhe film chahiye ya reels?",
+   "say": "Film chahiye ya reels? DM karo AUDIT. Chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Film chahiye",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "Chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Film chahiye ya reels?",
+     "at": "Film chahiye"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "Chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "₹1.2 lakh:",
+   "1 film ya 20 reels?"
+  ]
+ }
+}
