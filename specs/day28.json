@@ -1,0 +1,174 @@
+{
+ "day": 28,
+ "slug": "day28-26-drops-a-year",
+ "topic": "Zara jaise brands har 2 hafte naya collection kaise laate hain",
+ "engine": "cairo",
+ "subtitles": true,
+ "scenes": [
+  {
+   "heading": "Bade brands: 26 drops. Tum: 2?",
+   "say": "Bade fashion brands saal mein chhabbees drops karte hain. Tum? Shayad do.",
+   "layout": "stat",
+   "source": "Sample numbers for illustration",
+   "params": {
+    "at": 0.1,
+    "from": 2,
+    "to": 26,
+    "suffix": " drops",
+    "count_dur": 1.0,
+    "label": "drops / saal",
+    "pills": [
+     {
+      "text": "Bade brands: 26",
+      "at": "chhabbees drops",
+      "color": "orange"
+     },
+     {
+      "text": "Tum: 2",
+      "at": "Shayad do",
+      "color": "red"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Bade brands: 26 drops a year",
+     "at": "Bade fashion"
+    },
+    {
+     "text": "Tum? Shayad 2",
+     "at": "Tum"
+    }
+   ]
+  },
+  {
+   "heading": "Chhote brand ka drop calendar",
+   "say": "Chhote brand ka calendar: har do mahine ek bada drop. Beech mein har do hafte ek mini drop. Naya colour, restock, ya ek limited piece.",
+   "layout": "steps",
+   "params": {
+    "steps": [
+     {
+      "title": "Bada drop",
+      "sub": "har 2 mahine",
+      "at": "ek bada drop",
+      "color": "orange"
+     },
+     {
+      "title": "Mini drop",
+      "sub": "har 2 hafte",
+      "at": "ek mini drop",
+      "color": "blue"
+     },
+     {
+      "title": "Naya colour / restock",
+      "sub": "ya ek limited piece",
+      "at": "Naya colour",
+      "color": "green"
+     }
+    ]
+   },
+   "subs": [
+    {
+     "text": "Har 2 mahine: 1 bada drop",
+     "at": "har do mahine"
+    },
+    {
+     "text": "Har 2 hafte: 1 mini drop",
+     "at": "Beech mein"
+    },
+    {
+     "text": "Naya colour, restock,",
+     "at": "Naya colour"
+    },
+    {
+     "text": "ya ek limited piece",
+     "at": "ya ek limited"
+    }
+   ]
+  },
+  {
+   "heading": "Saal ka hisaab: 26 moments",
+   "say": "Saal mein chhe bade, bees chhote. Total chhabbees launch moments. Aur har drop ke saath teaser, shoot aur teen reels.",
+   "layout": "receipt",
+   "source": "Sample plan for illustration",
+   "params": {
+    "title": "DROP PLAN / SAAL",
+    "card_at": 0.1,
+    "rows": [
+     {
+      "label": "Bade drops (har 2 mahine)",
+      "value": "6",
+      "at": "chhe bade"
+     },
+     {
+      "label": "Mini drops (har 2 hafte)",
+      "value": "20",
+      "at": "bees chhote"
+     }
+    ],
+    "total": {
+     "label": "LAUNCH MOMENTS",
+     "value": "26",
+     "at": "Total chhabbees",
+     "color": "green"
+    },
+    "note": {
+     "text": "Har drop = teaser + shoot + 3 reels",
+     "at": "har drop ke saath"
+    }
+   },
+   "subs": [
+    {
+     "text": "6 bade + 20 chhote",
+     "at": "Saal mein"
+    },
+    {
+     "text": "Total: 26 launch moments",
+     "at": "Total chhabbees"
+    },
+    {
+     "text": "Har drop: teaser, shoot, 3 reels",
+     "at": "har drop ke saath"
+    }
+   ]
+  },
+  {
+   "heading": "Save karo yeh plan",
+   "say": "Save karo yeh plan. Aur DM karo AUDIT, chaubees ghante mein teen fixes.",
+   "layout": "cta",
+   "params": {
+    "follow_at": "Save karo",
+    "lines": [
+     {
+      "text": "3 fixes for your page. In 24 hours.",
+      "at": "chaubees"
+     }
+    ],
+    "dm": {
+     "text": "DM \"AUDIT\" = 3 fixes in 24 hrs",
+     "at": "DM karo"
+    }
+   },
+   "subs": [
+    {
+     "text": "Save karo yeh plan",
+     "at": "Save karo"
+    },
+    {
+     "text": "DM \"AUDIT\"",
+     "at": "DM karo"
+    },
+    {
+     "text": "24 hrs mein 3 page fixes",
+     "at": "chaubees"
+    }
+   ]
+  }
+ ],
+ "story": {
+  "lines": [
+   "Bade brands: 26 drops.",
+   "Tum: 2?"
+  ]
+ }
+}
